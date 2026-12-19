@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Umay Kaya — Product Designer</title>
+<meta name="description" content="Umay Kaya, product designer in Istanbul. Design systems, UI/UX redesigns and case studies.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>html,body{margin:0;background:#0D0D0D}</style>
+<script src="dc.js" defer></script>
+</head>
+<body>
+<template id="v-desktop">
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;600;700&amp;family=Lacquer&amp;family=Inter:ital,wght@0,300;0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-snap-type:y mandatory}
+body{margin:0;background:#0D0D0D}
+.snap{position:absolute;left:0;width:1px;height:100vh;scroll-snap-align:start;scroll-snap-stop:always;pointer-events:none}
+.panel{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(100%, calc(100vh * 1440 / 1024));container-type:inline-size;overflow:hidden;opacity:0;visibility:hidden;pointer-events:none;background:transparent}
+.panel.on{pointer-events:auto}
+a{color:#FFFFFF}a:hover{color:#C9C9C9}
+.mm{font-family:'Martian Mono',ui-monospace,monospace;font-weight:700;text-transform:uppercase;line-height:1;color:#FFFFFF}
+.hw{font-family:'Lacquer',cursive;font-size:1.6667cqw;line-height:1.6667cqw;letter-spacing:-0.0500cqw;color:#FFFFFF;text-wrap:balance}
+.it{font-family:'Inter',sans-serif;font-style:italic;font-size:1.6667cqw;letter-spacing:-0.0500cqw;color:#FFFFFF}
+.wd{display:inline-block}.lt{visibility:hidden}
+.pc{transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+.pc:hover{transform:translateY(-1.6667cqw)}
+.btn{display:inline-block;box-sizing:border-box;min-width:8.3333cqw;padding:0.8333cqw 1.1111cqw;border:1px solid #FFFFFF;font-family:'Inter',sans-serif;font-weight:400;font-size:1.3889cqw;letter-spacing:-0.0417cqw;line-height:1.2;color:#FFFFFF;text-align:center;text-decoration:none;white-space:nowrap;transition:background .2s ease,color .2s ease}
+.btn:hover{background:#FFFFFF;color:#0D0D0D}
+.lnk{display:inline-block;padding:0.2778cqw;border-bottom:1px solid #FFFFFF;font-family:'Inter',sans-serif;font-weight:400;font-size:1.1111cqw;letter-spacing:-0.0333cqw;line-height:1.2;color:#FFFFFF;text-decoration:none;white-space:nowrap}
+.mi{display:flex;align-items:center;gap:0.6944cqw;padding:0.6944cqw;font-family:'Martian Mono',monospace;font-weight:700;font-size:1.25cqw;letter-spacing:-0.0625cqw;line-height:1;text-transform:uppercase;color:#FFFFFF;text-decoration:none}
+.mi .dot{width:0.7133cqw;height:0.7133cqw;border-radius:50%;background:transparent;transition:background .2s ease}
+.mi:hover .dot:first-child{background:#D11F3F}
+.mi:hover{color:#FFFFFF}
+.cur,.cur *{cursor:none}
+.dcard{cursor:grab;touch-action:none;user-select:none;will-change:transform}
+.dcard:active{cursor:grabbing}
+.free .dcard{cursor:grab}
+.ballc{pointer-events:none}
+.ballp{pointer-events:auto;cursor:grab;touch-action:none}
+.ballp:active{cursor:grabbing}
+@media (hover: none){.cur,.cur *{cursor:auto}}
+</style>
+</helmet>
+<div ref="{{ setRoot }}" class="{{ rootClass }}" onMouseLeave="{{ hideCursor }}" style="position: relative; container-type: inline-size; width: 100%; background: #0D0D0D; color: #FFFFFF">
+<header aria-label="Üst menü" style="position: sticky; top: 0; height: 0; z-index: 40">
+<div style="position: absolute; left: 0; top: 0; width: 100%; height: 7.0833cqw; box-sizing: border-box; padding: 1.6667cqw 4.1667cqw 2.2222cqw; display: flex; align-items: center; justify-content: space-between; background: linear-gradient(180deg, #0D0D0D 0%, rgba(13,13,13,0) 100%)">
+<div style="display: flex; flex-direction: column; gap: 0.1389cqw; width: 12.7778cqw"><p style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 700; font-size: 1.3889cqw; letter-spacing: -0.0694cqw; line-height: 1; color: #FFFFFF; text-transform: uppercase">umay kaya</p><p class="it" style="margin: 0; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; text-transform: capitalize">product designer</p></div>
+<nav aria-label="Ana menü" style="display: flex; align-items: center; gap: 3.1944cqw"><a href="#hikaye" onClick="{{ navAbout }}" class="mi"><span class="dot"></span>About<span class="dot"></span></a><a href="#musteriler" onClick="{{ navClients }}" class="mi"><span class="dot"></span>clients<span class="dot"></span></a><a href="#isler" onClick="{{ navWorks }}" class="mi"><span class="dot"></span>works<span class="dot"></span></a><a href="#iletisim" onClick="{{ navContact }}" class="mi"><span class="dot"></span>contact<span class="dot"></span></a></nav>
+</div>
+</header>
+<div ref="{{ setTrack }}" style="position: relative; height: 700vh">
+<div id="top" class="snap" aria-hidden="true" style="top: 0vh"></div><div id="hikaye" class="snap" aria-hidden="true" style="top: 100vh"></div><div id="deneyim" class="snap" aria-hidden="true" style="top: 200vh"></div><div id="musteriler" class="snap" aria-hidden="true" style="top: 300vh"></div><div id="isler" class="snap" aria-hidden="true" style="top: 400vh"></div><div id="ekstra" class="snap" aria-hidden="true" style="top: 500vh"></div><div id="iletisim" class="snap" aria-hidden="true" style="top: 600vh"></div>
+<div ref="{{ setStage }}" style="position: sticky; top: 0; height: 100vh; overflow: hidden; background: #0D0D0D">
+<svg ref="{{ setCursor }}" class="{{ ballClass }}" onPointerDown="{{ grabBall }}" aria-hidden="true" viewBox="0 0 88 92" style="position: absolute; left: 0; top: 0; width: 48px; height: 50px; z-index: 50; opacity: 0; transition: opacity .2s ease"><path d="M37.0069 5.57392C38.3846 -1.85799 49.0335 -1.85799 50.4112 5.57391V5.57391C51.3967 10.8902 57.8831 12.9978 61.8053 9.27607V9.27607C67.2882 4.07332 75.9034 10.3326 72.6496 17.1549V17.1549C70.322 22.0351 74.3309 27.5528 79.6915 26.8473V26.8473C87.1854 25.861 90.4761 35.9887 83.8336 39.5956V39.5956C79.0821 42.1756 79.0821 48.9959 83.8336 51.576V51.576C90.4761 55.1828 87.1854 65.3105 79.6915 64.3242V64.3242C74.3309 63.6187 70.322 69.1364 72.6496 74.0166V74.0166C75.9034 80.8389 67.2882 87.0982 61.8053 81.8954V81.8954C57.8831 78.1738 51.3967 80.2813 50.4112 85.5976V85.5976C49.0335 93.0295 38.3846 93.0295 37.0069 85.5976V85.5976C36.0214 80.2813 29.535 78.1738 25.6128 81.8954V81.8954C20.1299 87.0982 11.5147 80.8389 14.7685 74.0166V74.0166C17.096 69.1364 13.0872 63.6187 7.7266 64.3242V64.3242C0.232716 65.3105 -3.05799 55.1828 3.58444 51.576V51.576C8.33598 48.9959 8.33598 42.1756 3.58444 39.5956V39.5956C-3.05798 35.9887 0.232716 25.861 7.7266 26.8473V26.8473C13.0872 27.5528 17.096 22.0351 14.7685 17.1549V17.1549C11.5147 10.3326 20.1299 4.07332 25.6128 9.27607V9.27607C29.535 12.9978 36.0214 10.8902 37.0069 5.57392V5.57392Z" style="fill: {{ cursorColor }}; transition: fill .35s ease"></path></svg>
+<sc-for list="{{ pile }}" as="p" hint-placeholder-count="0"><svg ref="{{ p.ref }}" class="ballp" onPointerDown="{{ p.grab }}" aria-hidden="true" viewBox="0 0 88 92" style="position: absolute; left: 0; top: 0; width: 48px; height: 50px; z-index: 49; transform: translate3d(-200px,-200px,0)"><path d="M37.0069 5.57392C38.3846 -1.85799 49.0335 -1.85799 50.4112 5.57391V5.57391C51.3967 10.8902 57.8831 12.9978 61.8053 9.27607V9.27607C67.2882 4.07332 75.9034 10.3326 72.6496 17.1549V17.1549C70.322 22.0351 74.3309 27.5528 79.6915 26.8473V26.8473C87.1854 25.861 90.4761 35.9887 83.8336 39.5956V39.5956C79.0821 42.1756 79.0821 48.9959 83.8336 51.576V51.576C90.4761 55.1828 87.1854 65.3105 79.6915 64.3242V64.3242C74.3309 63.6187 70.322 69.1364 72.6496 74.0166V74.0166C75.9034 80.8389 67.2882 87.0982 61.8053 81.8954V81.8954C57.8831 78.1738 51.3967 80.2813 50.4112 85.5976V85.5976C49.0335 93.0295 38.3846 93.0295 37.0069 85.5976V85.5976C36.0214 80.2813 29.535 78.1738 25.6128 81.8954V81.8954C20.1299 87.0982 11.5147 80.8389 14.7685 74.0166V74.0166C17.096 69.1364 13.0872 63.6187 7.7266 64.3242V64.3242C0.232716 65.3105 -3.05799 55.1828 3.58444 51.576V51.576C8.33598 48.9959 8.33598 42.1756 3.58444 39.5956V39.5956C-3.05798 35.9887 0.232716 25.861 7.7266 26.8473V26.8473C13.0872 27.5528 17.096 22.0351 14.7685 17.1549V17.1549C11.5147 10.3326 20.1299 4.07332 25.6128 9.27607V9.27607C29.535 12.9978 36.0214 10.8902 37.0069 5.57392V5.57392Z" style="fill: {{ p.color }}"></path></svg></sc-for>
+<section ref="{{ setS1 }}" class="panel" data-seq="hero" data-bg="#0D0D0D" aria-label="Giriş" style="aspect-ratio: 1440 / 1024">
+<div style="position: absolute; left: 29.5319cqw; top: 17.5535cqw; width: 40.9368cqw; height: 34.0931cqw; overflow: hidden">
+<img src="images/bfe36bbf32dec0ddac824b22ae0b2699.jpg" alt="Umay Kaya göz kırpıp zafer işareti yapıyor" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+<h1 class="mm" style="position: absolute; margin: 0; left: 50%; top: 11.1111cqw; transform: translateX(-50%); font-size: 4.3140cqw; letter-spacing: -0.2157cqw; text-align: center; white-space: nowrap">paınfully<br>observant</h1>
+<p class="mm" style="position: absolute; margin: 0; left: 50%; top: 49.9715cqw; transform: translateX(-50%); font-size: 4.3140cqw; letter-spacing: -0.2157cqw; text-align: center; white-space: nowrap">Recoverıng<br>perfectıonıst</p>
+<a href="#iletisim" onClick="{{ navContact }}" class="btn" style="position: absolute; left: 50%; top: 60.8042cqw; transform: translateX(-50%)">get in touch</a>
+<svg data-draw="1" data-id="v341" aria-hidden="true" viewBox="0 0 291 20" fill="none" style="position: absolute; left: 42.1382cqw; top: 19.3333cqw; width: 20.2083cqw; height: 1.3889cqw; overflow: visible"><path d="M1 17.6208C3.61483 14.9918 10.0217 8.2552 13.2677 8.54089C15.6507 8.75062 16.7684 15.0361 20.0523 15.7839C28.2843 17.6584 34.8823 7.59583 39.3933 6.9273C47.2546 5.76226 49.0056 18.2304 51.6396 18.7703C62.5234 21.0011 64.5535 5.16229 66.1876 4.71561C68.6926 4.0309 70.7825 11.3073 75.3942 14.7876C87.747 24.1096 102.108 2.50029 104.429 4.61095C106.464 6.46135 106.185 12.7156 106.884 15.1647C107.582 17.6139 108.23 16.7896 109.852 14.3996C111.474 12.0095 114.05 8.07861 116.437 4.90546C118.825 1.73231 120.946 -0.563976 123.583 2.31506C126.221 5.19411 129.31 13.3181 134.672 13.5464C140.034 13.7747 147.576 5.86123 151.931 4.24408C157.781 2.07183 158.654 14.149 159.964 16.1869C162.346 19.89 172.083 9.58525 178.469 5.20014C179.97 4.1696 182.101 2.79975 183.535 2.46015C185.618 1.96685 189.489 9.55206 196.411 14.9941C199.396 17.3412 204.448 7.3503 207.281 5.50607C211.036 3.06096 213.397 12.3972 214.794 14.7717C215.963 16.7589 227.254 9.63604 237.044 6.50691C239.882 5.59995 241.024 14.4422 245.173 13.947C249.323 13.4518 255.346 6.75452 258.753 3.7619C262.159 0.769277 262.767 1.68426 264.098 4.1948C267.564 10.7323 270.484 16.3669 272.344 18.0244C273.809 19.3306 278.304 12.5309 283.464 7.26519C285.494 6.00097 286.331 7.59526 287.206 8.19916C288.082 8.80306 288.97 8.36825 289.886 7.46961" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path></svg>
+<svg data-draw="1" data-id="q89" aria-hidden="true" viewBox="481 713 449 25" fill="none" style="position: absolute; left: 33.4028cqw; top: 49.5139cqw; width: 31.1806cqw; height: 1.7361cqw; overflow: visible"><g transform="translate(481.07 713.36)"><path d="M10.227 1.00012C8.6867 3.5312 7.14645 6.06228 5.60069 8.64955C4.05494 11.2368 2.55036 13.8036 1.00018 16.6273" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path></g><g transform="translate(492.59 715.43)"><path d="M5.36182 1.00012C5.48007 1.96648 5.05475 3.70486 4.09325 6.00856C3.16846 7.9198 2.4158 9.56425 1.93894 11.3145C1.75158 12.294 1.67512 13.4591 1.00018 16.9393" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path></g><g transform="translate(894.42 718.49)"><path d="M1.00006 1.00006C1.96642 2.313 2.93277 3.62594 6.06208 6.18863C9.19138 8.75133 14.4544 12.524 20.7788 16.9485" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path></g><g transform="translate(904.66 714.63)"><path d="M1.00012 1.00012C2.16627 2.80439 5.27465 6.08452 10.1373 10.4055C12.4923 12.3759 14.6187 13.8948 16.8094 15.7042C19.0001 17.5136 21.1907 19.5677 23.4477 21.6839" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path></g></svg>
+<div class="hw" style="position: absolute; left: 69.3924cqw; top: 19.9356cqw; width: 14.5257cqw; transform: translate(-50%, -50%) rotate(2.98deg); text-align: center"><span class="wd" data-n="n88"><span class="lt">Y</span><span class="lt">e</span><span class="lt">s</span><span class="lt">,</span></span> <span class="wd" data-n="n88"><span class="lt">I</span></span> <span class="wd" data-n="n88"><span class="lt">n</span><span class="lt">o</span><span class="lt">t</span><span class="lt">i</span><span class="lt">c</span><span class="lt">e</span></span> <span class="wd" data-n="n88"><span class="lt">2</span></span> <span class="wd" data-n="n88"><span class="lt">p</span><span class="lt">x</span></span> <span class="wd" data-n="n88"><span class="lt">m</span><span class="lt">i</span><span class="lt">s</span><span class="lt">a</span><span class="lt">l</span><span class="lt">i</span><span class="lt">g</span><span class="lt">n</span><span class="lt">m</span><span class="lt">e</span><span class="lt">n</span><span class="lt">t</span><span class="lt">s</span><span class="lt">.</span></span> <span class="wd" data-n="n88"><span class="lt">N</span><span class="lt">o</span><span class="lt">,</span></span> <span class="wd" data-n="n88"><span class="lt">i</span><span class="lt">t</span><span class="lt">’</span><span class="lt">s</span></span> <span class="wd" data-n="n88"><span class="lt">n</span><span class="lt">o</span><span class="lt">t</span></span> <span class="wd" data-n="n88"><span class="lt">a</span></span> <span class="wd" data-n="n88"><span class="lt">f</span><span class="lt">l</span><span class="lt">e</span><span class="lt">x</span><span class="lt">.</span></span></div>
+<div class="hw" style="position: absolute; left: 34.4050cqw; top: 32.6148cqw; width: 14.5257cqw; transform: translate(-50%, -50%) rotate(-7.61deg); text-align: left"><span class="wd" data-n="n86"><span class="lt">b</span><span class="lt">t</span><span class="lt">w</span></span> <span class="wd" data-n="n86"><span class="lt">t</span><span class="lt">h</span><span class="lt">i</span><span class="lt">s</span></span> <span class="wd" data-n="n86"><span class="lt">i</span><span class="lt">s</span></span> <span class="wd" data-n="n86"><span class="lt">a</span><span class="lt">i</span><span class="lt">.</span></span><br><span class="wd" data-n="n86"><span class="lt">i</span><span class="lt">’</span><span class="lt">m</span></span> <span class="wd" data-n="n86"><span class="lt">c</span><span class="lt">h</span><span class="lt">a</span><span class="lt">n</span><span class="lt">d</span><span class="lt">l</span><span class="lt">e</span><span class="lt">r</span></span> <span class="wd" data-n="n86"><span class="lt">b</span><span class="lt">i</span><span class="lt">n</span><span class="lt">g</span></span> <span class="wd" data-n="n86"><span class="lt">a</span><span class="lt">r</span><span class="lt">o</span><span class="lt">u</span><span class="lt">n</span><span class="lt">d</span></span> <span class="wd" data-n="n86"><span class="lt">c</span><span class="lt">a</span><span class="lt">m</span><span class="lt">e</span><span class="lt">r</span><span class="lt">a</span><span class="lt">s</span><span class="lt">.</span></span></div>
+<div class="hw" style="position: absolute; left: 74.3606cqw; top: 38.5726cqw; width: 14.5257cqw; transform: translate(-50%, -50%) rotate(4.2deg); text-align: left"><span class="wd" data-n="n87"><span class="lt">w</span><span class="lt">h</span><span class="lt">y</span></span> <span class="wd" data-n="n87"><span class="lt">a</span><span class="lt">r</span><span class="lt">e</span></span> <span class="wd" data-n="n87"><span class="lt">y</span><span class="lt">o</span><span class="lt">u</span></span> <span class="wd" data-n="n87"><span class="lt">s</span><span class="lt">t</span><span class="lt">ı</span><span class="lt">l</span><span class="lt">l</span></span> <span class="wd" data-n="n87"><span class="lt">h</span><span class="lt">e</span><span class="lt">r</span><span class="lt">e</span><span class="lt">.</span><span class="lt">.</span><span class="lt">.</span></span> <span class="wd" data-n="n87"><span class="lt">s</span><span class="lt">c</span><span class="lt">r</span><span class="lt">o</span><span class="lt">l</span><span class="lt">l</span><span class="lt">.</span></span></div>
+<div class="hw" style="position: absolute; left: 33.2403cqw; top: 61.7072cqw; width: 14.5257cqw; transform: translate(-50%, -50%) rotate(0.24deg); text-align: center"><span class="wd" data-n="n89"><span class="lt">R</span><span class="lt">e</span><span class="lt">l</span><span class="lt">a</span><span class="lt">p</span><span class="lt">s</span><span class="lt">e</span><span class="lt">d</span></span> <span class="wd" data-n="n89"><span class="lt">m</span><span class="lt">u</span><span class="lt">l</span><span class="lt">t</span><span class="lt">ı</span><span class="lt">p</span><span class="lt">l</span><span class="lt">e</span></span> <span class="wd" data-n="n89"><span class="lt">t</span><span class="lt">ı</span><span class="lt">m</span><span class="lt">e</span><span class="lt">s</span></span> <span class="wd" data-n="n89"><span class="lt">w</span><span class="lt">h</span><span class="lt">i</span><span class="lt">l</span><span class="lt">e</span></span> <span class="wd" data-n="n89"><span class="lt">m</span><span class="lt">a</span><span class="lt">k</span><span class="lt">i</span><span class="lt">n</span><span class="lt">g</span></span> <span class="wd" data-n="n89"><span class="lt">t</span><span class="lt">h</span><span class="lt">i</span><span class="lt">s</span></span> <span class="wd" data-n="n89"><span class="lt">p</span><span class="lt">o</span><span class="lt">r</span><span class="lt">t</span><span class="lt">f</span><span class="lt">o</span><span class="lt">l</span><span class="lt">i</span><span class="lt">o</span><span class="lt">.</span></span></div>
+</section>
+<section ref="{{ setS2 }}" class="panel" data-seq="story" data-bg="#0D0D0D" aria-label="Hikâyem" style="aspect-ratio: 1440 / 1024">
+<div style="position: absolute; left: 0; top: 16.3542cqw; width: 100%; height: 38.4028cqw">
+<p class="mm" data-h="1" style="position: absolute; margin: 0; left: 50.0000cqw; top: 12.3132cqw; width: 76.1111cqw; transform: translateX(-50%); font-size: 4.3140cqw; letter-spacing: -0.2157cqw; text-align: center; text-wrap: pretty"><span class="ch">e</span><span class="ch">v</span><span class="ch">e</span><span class="ch">r</span><span class="ch"> </span><span class="ch">s</span><span class="ch">ı</span><span class="ch">n</span><span class="ch">c</span><span class="ch">e</span><span class="ch"> </span><span class="ch">ı</span><span class="ch"> </span><span class="ch">w</span><span class="ch">a</span><span class="ch">s</span><span class="ch"> </span><span class="ch">b</span><span class="ch">o</span><span class="ch">r</span><span class="ch">n</span><span class="ch">,</span><span class="ch"> </span><span class="ch">ı</span><span class="ch"> </span><span class="ch">k</span><span class="ch">n</span><span class="ch">e</span><span class="ch">w</span><span class="ch"> </span><span class="ch">ı</span><span class="ch"> </span><span class="ch">w</span><span class="ch">a</span><span class="ch">n</span><span class="ch">t</span><span class="ch">e</span><span class="ch">d</span><span class="ch"> </span><span class="ch">t</span><span class="ch">o</span><span class="ch"> </span><span class="ch">s</span><span class="ch">o</span><span class="ch">l</span><span class="ch">v</span><span class="ch">e</span><span class="ch"> </span><span class="ch">p</span><span class="ch">r</span><span class="ch">o</span><span class="ch">b</span><span class="ch">l</span><span class="ch">e</span><span class="ch">m</span><span class="ch">s</span><span class="ch"> </span><span class="ch">ı</span><span class="ch"> </span><span class="ch">d</span><span class="ch">ı</span><span class="ch">d</span><span class="ch">n</span><span class="ch">’</span><span class="ch">t</span><span class="ch"> </span><span class="ch">c</span><span class="ch">r</span><span class="ch">e</span><span class="ch">a</span><span class="ch">t</span><span class="ch">e</span><span class="ch">.</span></p>
+<p class="mm" data-h="2" style="position: absolute; margin: 0; left: 50.0000cqw; top: 12.3132cqw; width: 76.1111cqw; transform: translateX(-50%); font-size: 4.3140cqw; letter-spacing: -0.2157cqw; text-align: center; text-wrap: pretty"><span class="ch" style="visibility: hidden">y</span><span class="ch" style="visibility: hidden">e</span><span class="ch" style="visibility: hidden">t</span><span class="ch" style="visibility: hidden"> </span><span class="ch" style="visibility: hidden">i</span><span class="ch" style="visibility: hidden"> </span><span class="ch" style="visibility: hidden">f</span><span class="ch" style="visibility: hidden">o</span><span class="ch" style="visibility: hidden">u</span><span class="ch" style="visibility: hidden">n</span><span class="ch" style="visibility: hidden">d</span><span class="ch" style="visibility: hidden"> </span><span class="ch" style="visibility: hidden">m</span><span class="ch" style="visibility: hidden">y</span><span class="ch" style="visibility: hidden">s</span><span class="ch" style="visibility: hidden">e</span><span class="ch" style="visibility: hidden">l</span><span class="ch" style="visibility: hidden">f</span><span class="ch" style="visibility: hidden"> </span><span class="ch" style="visibility: hidden">t</span><span class="ch" style="visibility: hidden">o</span><span class="ch" style="visibility: hidden">r</span><span class="ch" style="visibility: hidden">n</span><span class="ch" style="visibility: hidden"> </span><span class="ch" style="visibility: hidden">b</span><span class="ch" style="visibility: hidden">e</span><span class="ch" style="visibility: hidden">t</span><span class="ch" style="visibility: hidden">w</span><span class="ch" style="visibility: hidden">e</span><span class="ch" style="visibility: hidden">e</span><span class="ch" style="visibility: hidden">n</span><span class="ch" style="visibility: hidden"> </span><span class="ch" style="visibility: hidden">t</span><span class="ch" style="visibility: hidden">w</span><span class="ch" style="visibility: hidden">o</span><span class="ch" style="visibility: hidden"> </span><span class="ch" style="visibility: hidden">c</span><span class="ch" style="visibility: hidden">o</span><span class="ch" style="visibility: hidden">m</span><span class="ch" style="visibility: hidden">p</span><span class="ch" style="visibility: hidden">l</span><span class="ch" style="visibility: hidden">e</span><span class="ch" style="visibility: hidden">t</span><span class="ch" style="visibility: hidden">e</span><span class="ch" style="visibility: hidden">l</span><span class="ch" style="visibility: hidden">y</span><span class="ch" style="visibility: hidden"> </span><span class="ch" style="visibility: hidden">d</span><span class="ch" style="visibility: hidden">ı</span><span class="ch" style="visibility: hidden">f</span><span class="ch" style="visibility: hidden">f</span><span class="ch" style="visibility: hidden">e</span><span class="ch" style="visibility: hidden">r</span><span class="ch" style="visibility: hidden">e</span><span class="ch" style="visibility: hidden">n</span><span class="ch" style="visibility: hidden">t</span><span class="ch" style="visibility: hidden"> </span><span class="ch" style="visibility: hidden">w</span><span class="ch" style="visibility: hidden">o</span><span class="ch" style="visibility: hidden">r</span><span class="ch" style="visibility: hidden">l</span><span class="ch" style="visibility: hidden">d</span><span class="ch" style="visibility: hidden">s</span><span class="ch" style="visibility: hidden">.</span></p>
+<div class="hw" style="position: absolute; left: 57.2243cqw; top: 7.7778cqw; width: 37.7743cqw; transform: translate(-50%, -50%) rotate(0deg); text-align: left; "><span class="wd" data-n="n96"><span class="lt">o</span><span class="lt">r</span></span> <span class="wd" data-n="n96"><span class="lt">m</span><span class="lt">a</span><span class="lt">y</span><span class="lt">b</span><span class="lt">e</span></span> <span class="wd" data-n="n96"><span class="lt">a</span><span class="lt">f</span><span class="lt">t</span><span class="lt">e</span><span class="lt">r</span></span> <span class="wd" data-n="n96"><span class="lt">g</span><span class="lt">r</span><span class="lt">a</span><span class="lt">d</span><span class="lt">u</span><span class="lt">a</span><span class="lt">t</span><span class="lt">ı</span><span class="lt">n</span><span class="lt">g</span></span> <span class="wd" data-n="n96"><span class="lt">f</span><span class="lt">r</span><span class="lt">o</span><span class="lt">m</span></span> <span class="wd" data-n="n96"><span class="lt">s</span><span class="lt">o</span><span class="lt">f</span><span class="lt">t</span><span class="lt">w</span><span class="lt">a</span><span class="lt">r</span><span class="lt">e</span></span> <span class="wd" data-n="n96"><span class="lt">e</span><span class="lt">n</span><span class="lt">g</span><span class="lt">ı</span><span class="lt">n</span><span class="lt">e</span><span class="lt">e</span><span class="lt">r</span><span class="lt">ı</span><span class="lt">n</span><span class="lt">g</span><span class="lt">.</span></span> <span class="wd" data-n="n96"><span class="lt">y</span><span class="lt">e</span><span class="lt">s</span><span class="lt">.</span><span class="lt">.</span><span class="lt">.</span></span> <span class="wd" data-n="n96"><span class="lt">ı</span></span> <span class="wd" data-n="n96"><span class="lt">g</span><span class="lt">e</span><span class="lt">t</span></span> <span class="wd" data-n="n96"><span class="lt">a</span><span class="lt">l</span><span class="lt">o</span><span class="lt">n</span><span class="lt">g</span></span> <span class="wd" data-n="n96"><span class="lt">w</span><span class="lt">ı</span><span class="lt">t</span><span class="lt">h</span></span> <span class="wd" data-n="n96"><span class="lt">d</span><span class="lt">e</span><span class="lt">v</span><span class="lt">s</span><span class="lt">.</span></span> <span class="wd" data-n="n96"><span class="lt">a</span><span class="lt">s</span></span> <span class="wd" data-n="n96"><span class="lt">a</span><span class="lt">n</span></span> <span class="wd" data-n="n96"><span class="lt">u</span><span class="lt">n</span><span class="lt">d</span><span class="lt">e</span><span class="lt">r</span><span class="lt">c</span><span class="lt">o</span><span class="lt">v</span><span class="lt">e</span><span class="lt">r</span></span> <span class="wd" data-n="n96"><span class="lt">a</span><span class="lt">g</span><span class="lt">e</span><span class="lt">n</span><span class="lt">t</span><span class="lt">.</span></span></div>
+<div class="hw" style="position: absolute; left: 48.3924cqw; top: 9.1528cqw; width: 21.9514cqw; transform: translate(-50%, -50%); text-align: center"><span class="wd" data-n="n97"><span class="lt">p</span><span class="lt">i</span><span class="lt">v</span><span class="lt">o</span><span class="lt">t</span><span class="lt">e</span><span class="lt">d</span></span> <span class="wd" data-n="n97"><span class="lt">m</span><span class="lt">y</span></span> <span class="wd" data-n="n97"><span class="lt">c</span><span class="lt">a</span><span class="lt">r</span><span class="lt">e</span><span class="lt">e</span><span class="lt">r</span></span> <span class="wd" data-n="n97"><span class="lt">b</span><span class="lt">e</span><span class="lt">c</span><span class="lt">a</span><span class="lt">u</span><span class="lt">s</span><span class="lt">e</span></span> <span class="wd" data-n="n97"><span class="lt">I</span></span> <span class="wd" data-n="n97"><span class="lt">f</span><span class="lt">e</span><span class="lt">l</span><span class="lt">l</span></span> <span class="wd" data-n="n97"><span class="lt">i</span><span class="lt">n</span></span> <span class="wd" data-n="n97"><span class="lt">l</span><span class="lt">o</span><span class="lt">v</span><span class="lt">e</span></span> <span class="wd" data-n="n97"><span class="lt">w</span><span class="lt">i</span><span class="lt">t</span><span class="lt">h</span></span> <span class="wd" data-n="n97"><span class="lt">d</span><span class="lt">e</span><span class="lt">s</span><span class="lt">ı</span><span class="lt">g</span><span class="lt">n</span></span> <span class="wd" data-n="n97"><span class="lt">a</span><span class="lt">n</span><span class="lt">d</span></span> <span class="wd" data-n="n97"><span class="lt">c</span><span class="lt">r</span><span class="lt">a</span><span class="lt">f</span><span class="lt">t</span><span class="lt">i</span><span class="lt">n</span><span class="lt">g</span></span> <span class="wd" data-n="n97"><span class="lt">b</span><span class="lt">e</span><span class="lt">t</span><span class="lt">t</span><span class="lt">e</span><span class="lt">r</span></span> <span class="wd" data-n="n97"><span class="lt">e</span><span class="lt">x</span><span class="lt">p</span><span class="lt">e</span><span class="lt">r</span><span class="lt">i</span><span class="lt">e</span><span class="lt">n</span><span class="lt">c</span><span class="lt">e</span><span class="lt">s</span></span></div>
+<div class="hw" style="position: absolute; left: 66.2292cqw; top: 27.4236cqw; width: 17.4444cqw; transform: translate(-50%, -50%); text-align: center"><span class="wd" data-n="n98"><span class="lt">m</span><span class="lt">o</span><span class="lt">d</span><span class="lt">e</span><span class="lt">r</span><span class="lt">n</span></span> <span class="wd" data-n="n98"><span class="lt">d</span><span class="lt">a</span><span class="lt">y</span></span> <span class="wd" data-n="n98"><span class="lt">p</span><span class="lt">s</span><span class="lt">y</span><span class="lt">c</span><span class="lt">h</span><span class="lt">e</span></span> <span class="wd" data-n="n98"><span class="lt">a</span><span class="lt">n</span><span class="lt">d</span></span> <span class="wd" data-n="n98"><span class="lt">e</span><span class="lt">r</span><span class="lt">o</span><span class="lt">s</span></span> <span class="wd" data-n="n98"><span class="lt">s</span><span class="lt">t</span><span class="lt">o</span><span class="lt">r</span><span class="lt">y</span><span class="lt">.</span><span class="lt">.</span><span class="lt">.</span></span></div>
+<svg data-draw="1" data-id="a114" class="" aria-hidden="true" viewBox="0 0 398 137" fill="none" style="position: absolute; left: 30.7590cqw; top: 13.1278cqw; width: 27.6389cqw; height: 9.5139cqw; transform: translate(-50%, -50%); overflow: visible"><path d="M255.362 45.693C250.61 45.693 245.858 45.693 213.904 46.1666C181.951 46.6403 122.94 47.5875 88.4975 48.8209C45.9106 50.346 34.8996 54.0711 28.2242 57.4928C8.85686 67.4203 4.12602 82.4949 1.52826 89.6763C0.427162 92.7202 1.09682 94.9475 3.07709 97.1402C5.05737 99.333 8.66792 101.526 28.3768 108.887C48.0857 116.247 83.7836 128.707 139.693 133.116C195.602 137.525 270.642 133.505 312.44 130.593C360.624 127.237 372.103 121.813 380.49 117.573C390.43 112.548 395.919 100.07 396.844 92.5736C397.451 87.6555 394.537 82.2032 390.199 77.044C385.143 71.0302 361.712 62.934 328.493 51.8965C291.832 39.7157 278.108 41.7283 260.851 39.7834C242.623 37.729 280.256 20.4496 287.629 11.4403C289.375 9.30656 290.374 7.46219 290.064 6.54459C285.377 -7.31764 252.673 16.0396 252.651 15.5031C252.346 7.79034 265.756 5.24722 272.717 2.45722C276.839 0.805304 282.602 -0.0843143 285.643 3.37997C288.684 6.84426 288.942 15.0068 289.654 21.3878C290.365 27.7688 291.522 32.1209 295.455 39.6871" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path></svg>
+<svg data-draw="1" data-id="v29" aria-hidden="true" viewBox="0 0 164 140" fill="none" style="position: absolute; left: 40.1458cqw; top: 12.4028cqw; width: 11.3889cqw; height: 9.7222cqw; overflow: visible"><path d="M162.605 93.8066C161.878 91.9901 150.934 79.0726 133.13 59.3113C122.808 47.8552 117.395 44.1487 104.939 42.4838C93.7878 40.9934 72.5492 40.9394 60.736 40.7414C47.1071 40.513 40.6218 44.1427 30.6868 51.1269C9.87074 65.7604 5.61618 77.6467 1.81679 89.1825C-0.276005 95.5367 1.97631 101.608 4.97126 106.315C8.97402 112.604 28.4642 121.601 52.0543 132.649C66.4592 139.396 91.3623 139.268 105.134 136.799C115.658 134.912 125.013 126.569 136.122 109.194C144.523 96.0555 147.275 78.8287 149.802 61.2758C152.667 41.3712 150.705 21.8233 150.281 8.40203C150.123 3.42393 150.544 2.1575 146.976 7.44871C143.408 12.7399 135.956 24.6248 132.25 29.5926C128.544 34.5604 128.811 32.251 130.214 27.7581C133.726 16.5171 137.502 8.81567 139.108 6.9142C140.648 5.09243 144.401 2.40932 148.725 1.00024C154.105 11.3303 158.023 16.3889 160.37 21.2909C160.853 22.4336 161.285 23.5592 161.73 24.719" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path></svg>
+<svg data-draw="1" data-id="sk99" class="" aria-hidden="true" viewBox="0 0 173 195" fill="none" style="position: absolute; left: 79.8715cqw; top: 28.3576cqw; width: 12.0139cqw; height: 13.5417cqw; transform: translate(-50%, -50%); overflow: visible"><path d="M27.7197 64.6357C25.3028 63.102 20.7831 59.4812 19.0492 57.5007C18.7769 57.1896 18.5573 56.8948 18.6893 56.527C19.0376 55.5565 20.0322 54.9629 20.2836 54.3445C21.2227 52.0343 16.8539 48.1998 15.4943 44.4716C15.0233 43.1798 12.0138 39.5193 7.8207 34.4249C5.96793 32.1739 5.10081 31.1488 3.66217 27.7175C2.5379 25.036 1.15114 20.2354 1.0102 17.9118C0.869264 15.5882 2.15368 15.8333 2.98636 15.9503C3.81904 16.0672 4.16107 16.0485 4.68079 15.6416C5.2005 15.2348 5.88753 14.4402 6.3668 13.8321C6.84606 13.2239 7.09674 12.8262 8.55257 15.8857C10.0084 18.9452 12.6618 25.4739 14.1168 28.9978C16.043 33.6625 17.5507 36.1442 22.6353 42.4839C25.7545 46.373 27.5055 48.5627 30.5403 52.0746C31.1358 52.7637 31.5708 52.9756 31.9533 52.9699C32.768 52.9577 33.3904 52.0407 33.9265 51.3672C34.1854 51.0421 34.3755 50.7184 34.8111 51.6071C35.2467 52.4959 35.9112 54.5986 36.5348 56.2886C37.1584 57.9785 37.7209 59.192 38.3005 60.5169" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path>
+<path d="M60.7511 56.7624C60.0047 55.0716 57.8759 46.6168 57.5764 40.9082C57.5464 40.3365 57.9294 40.6336 58.1975 40.931C59.6057 42.4932 61.6921 43.4193 62.5734 43.2983C65.0912 42.9527 64.1601 38.7777 64.7577 37.5669C64.9303 37.2173 65.5814 38.7317 66.0522 39.234C66.5231 39.7363 66.9391 39.7801 67.434 39.5734C68.5857 39.0924 69.6492 37.468 70.884 34.9049C72.6315 31.2776 73.2743 27.1475 73.8335 24.2728C74.1775 22.504 74.9594 21.3166 77.4216 17.9298C79.4403 15.1532 83.1508 10.3244 85.346 7.2281C87.5412 4.13176 88.142 2.93869 88.5879 1.964C89.0338 0.989301 89.3066 0.269128 89.5193 2.29743C89.7321 4.32574 89.8765 9.12434 90.0606 12.1816C90.3157 16.421 92.0574 20.9308 93.9468 26.1132C94.6107 27.9345 94.1026 28.2984 92.3342 29.1717C87.4609 31.5783 83.737 33.2168 82.4087 34.3618C79.9561 36.476 77.6329 39.4681 76.7092 41.7112C76.3852 42.4981 78.0119 42.8118 78.3336 43.4003C80.2008 46.8151 74.2205 49.7223 73.5778 51.2501C73.3066 51.8947 73.6345 52.4289 74.1707 52.8184C75.4186 53.725 76.8046 53.8036 77.1944 54.1998C76.9393 55.181 75.9996 56.805 73.768 59.789C72.1758 61.8046 69.6503 64.8383 67.2723 67.8879" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path>
+<path d="M33.2227 74.0912C33.5454 76.0347 34.5915 77.5553 35.8537 79.4833C36.1309 79.9067 36.151 80.3287 36.3547 80.6502C36.5583 80.9718 36.8825 81.2153 37.2594 81.2364C38.0766 81.2821 38.9496 80.7574 40.0139 80.721C41.3628 80.6749 42.4107 81.311 42.9267 81.8789C43.495 82.5044 43.6229 83.4265 44.5097 84.1313C45.8818 85.2216 47.694 85.6585 49.2376 85.2978C51.3585 84.8023 51.7425 82.4186 51.8769 81.6745C51.6647 79.8126 50.9957 78.3713 50.2742 76.93C49.9466 76.2106 49.6972 75.5155 49.4402 74.7993" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path>
+<path d="M31.9361 73.3663C31.7585 73.7198 31.3755 74.4054 30.7312 75.0822C30.4602 75.367 29.9731 75.0835 29.6183 74.8013C29.2635 74.5191 28.9717 74.1321 28.8087 73.6862C28.4802 72.7871 28.8006 71.5714 29.4247 70.4989C30.0119 69.4897 31.3878 69.6623 31.6743 69.1243C32.6004 67.3853 29.4688 66.1446 29.0519 65.0824C28.1728 62.8425 32.3471 62.2497 34.1372 61.838C36.2659 61.3485 37.4467 63.5947 38.4426 63.9129C39.2609 64.1744 39.6955 62.1808 40.0917 60.4612C40.3733 59.239 41.7872 58.8744 43.1368 58.5448C44.7548 58.1495 47.0285 59.0099 49.4048 60.2985C50.9005 61.1095 53.0231 59.2995 54.981 58.3748C55.6644 58.0521 55.9146 58.5719 56.0183 59.3429C56.1221 60.1139 56.1221 61.2598 56.3171 61.944C56.6049 62.9539 60.5 63.6775 65.0925 65.0126C66.5787 65.4446 65.9894 66.326 65.1367 67.1184C61.6494 70.3594 60.2683 71.7805 59.1316 73.4644C58.7993 73.8325 58.4148 74.0836 57.9668 74.0959C57.5189 74.1082 57.0193 73.8741 56.2006 73.1771" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path>
+<path d="M28.7612 97.8111C29.3001 96.35 30.9146 92.7966 31.9921 92.1842C33.5865 91.2779 35.7326 93.6339 37.2285 93.9562C38.9888 94.3354 40.3132 90.8424 43.1103 89.794C44.8712 89.134 46.1374 91.1603 47.1026 92.3402C48.5325 95.4825 49.9014 98.1444 52.0777 99.8851C53.012 100.176 54.5908 100.468 56.3669 100.843" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path>
+<path d="M25.6672 69.4832C25.6421 69.4832 25.617 69.4832 22.9571 71.9271C20.2972 74.371 15.0032 79.2588 12.1147 81.8615C8.96327 84.7013 8.26093 85.023 7.58852 85.5204C3.96617 88.1999 10.3631 98.4077 12.2455 100.962C13.2055 102.265 15.0881 102.847 17.0452 103.511C19.1071 104.21 24.3223 104.365 30.598 104.648C35.3172 104.861 39.666 106.961 40.9237 108.732C42.9629 111.603 40.5143 115.287 40.8198 116.626C42.0071 121.828 51.2213 126.514 52.4196 127.611C54.0723 129.124 56.5992 131.367 58.9527 133.747C61.0418 135.86 63.668 141.078 68.0146 144.13C70.4024 145.807 75.4998 147.42 78.737 148.872C83.5054 151.01 86.5982 152.35 93.4429 153.654C98.6616 154.649 107.519 155.778 116.679 156.46C125.839 157.143 135.057 157.206 139.964 157.173C145.192 157.137 145.901 156.627 148.425 155.628C154.332 153.292 158.907 152.271 159.795 152.259C162.609 152.22 167.244 155.428 170.862 156.024C171.399 156.113 171.393 155.456 171.197 154.795C170.189 151.39 168.052 149.383 164.915 147.458C161.285 145.229 159.404 145.263 154.014 146.172C145.1 147.675 141.669 144.801 138.452 146.449C135.951 147.73 134.07 148.504 132.083 148.694C127.901 149.095 122.698 148.225 118.744 147.65C115.534 147.184 112.107 146.976 105.701 144.697C103.554 143.933 102.727 143.116 102.415 142.419C102.273 142.029 102.165 141.566 102.036 141.144C101.907 140.722 101.762 140.355 101.535 139.976" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path>
+<path d="M71.1758 116.524C75.7645 118.569 82.3334 120.904 89.2471 122.196C93.1842 122.932 94.8327 119.105 96.0623 118.468C96.9233 118.021 102.202 121.657 109.725 126.62C115.42 130.376 120.012 132.806 121.726 134.477C122.495 136.097 122.951 137.701 122.748 139.023C122.545 139.735 122.14 140.531 121.722 141.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path>
+<path d="M59.0967 81.1687C59.0466 81.218 58.1022 83.8674 56.322 88.8216C55.4605 91.1517 54.6838 93.1082 54.2044 94.3137C53.7251 95.5192 53.5666 95.9144 53.4033 96.3962" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path>
+<path d="M68.5353 76.4435C67.9414 78.9885 66.9428 83.2878 65.8491 88.0191C65.4479 89.7622 65.3591 90.1696 65.1328 90.9735C64.9065 91.7774 64.5453 92.9654 64.02 95.164" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path>
+<path d="M73.0133 83.8416C73.5592 86.5585 74.9448 92.6908 75.4005 94.6753C76.0583 97.5394 71.901 103.496 69.717 106.456C67.7078 109.179 63.4578 113.267 61.8442 115.767C61.3871 116.476 60.7658 117.654 59.8298 118.973C57.9872 121.569 52.6109 121.468 50.4099 121.208C49.4301 121.092 49.1378 119.664 48.8142 118.904C48.4906 118.144 48.2493 117.751 49.7856 117.477C54.5855 116.623 59.9164 116.47 62.8343 115.644C63.9248 115.335 64.127 114.951 64.199 113.769C64.1915 107.653 65.6026 102.994 66.7696 99.1836C66.9675 98.4897 67.1842 97.8898 67.616 96.4309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path>
+<path d="M28.2924 78.08C27.1277 78.8475 19.0265 81.6826 15.3311 84.3211C15.6778 85.9703 16.297 87.4468 16.9019 89.3066C17.2077 90.4594 17.511 92.0365 17.8236 94.6246" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path>
+<path d="M28.0606 114.112C27.3049 117.696 25.8116 124.03 23.9976 127.003C20.0099 133.537 14.5322 138.04 14.3073 139.564C13.6594 143.955 7.68416 143.075 6.7359 144.546C5.32955 146.727 12.1463 146.44 12.9046 146.737C13.7172 147.054 14.6241 146.183 15.4455 145.839C18.3636 144.615 19.0349 140.074 20.521 139.129C21.7007 138.379 21.502 136.347 21.9849 134.32C22.0913 133.873 22.37 133.64 22.7266 133.47C26.4276 131.703 32.5329 132.662 32.9113 131.92C33.3633 130.068 35.4785 126.478 38.3016 122.224C39.3037 120.676 39.4316 120.367 39.5633 119.896" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path>
+<path d="M46.9048 132.703C40.4425 133.551 35.5044 134.035 34.9018 134.664C33.4286 136.204 33.064 138.13 32.0858 141.026C30.7555 144.964 37.7423 145.417 39.4794 147.448C42.2154 150.647 41.5122 152.638 41.9649 154.885C42.1237 155.673 42.1202 156.717 42.2295 157.65C42.3389 158.584 42.5046 159.386 42.7985 158.226C44.7798 150.411 42.9446 147.043 41.8028 144.83C40.9345 143.147 41.1238 141.294 41.6305 138.572C41.8546 137.369 42.8408 136.814 43.7176 136.489C44.2274 136.299 44.9232 136.228 45.6053 136.17C46.2874 136.112 46.9485 136.112 46.9114 136.771C46.7915 138.896 44.5098 142.453 43.1166 146.686C41.2174 152.455 42.0517 157.733 42.7825 160.165C43.2012 161.558 51.3596 164.312 56.1698 166.818C58.1458 167.848 57.8023 170.131 57.9211 170.417C58.5188 171.856 58.5221 166.386 58.4585 163.883C58.3969 161.456 57.5134 157.878 56.1766 152.665C53.6765 142.915 53.8282 141.295 53.7795 140.765C53.6107 138.927 54.3566 146.354 55.5316 150.705C56.7148 155.087 58.2462 157.535 60.1256 159.01C67.4774 164.781 69.5048 166.957 70.1265 169.414C70.7635 171.932 71.7938 175.729 73.1606 177.725C74.6516 179.902 78.078 180.375 82.8823 180.34C85.421 180.322 89.5463 179.886 91.512 179.181C93.8069 178.358 92.7166 174.882 93.2414 170.324C93.3559 169.331 93.6829 168.872 94.0004 168.343C94.3179 167.813 94.7147 167.243 95.4354 167.292C99.4383 167.563 100.995 171.501 108.64 175.676C111.654 177.322 114.752 175.456 115.905 174.703C116.687 174.192 114.709 171.285 112.567 168.252C111.804 167.172 111.393 167.258 110.792 167.461C107.887 168.439 104.824 168.793 101.969 168.161C100.48 167.832 96.9247 165.212 92.0596 162.547C89.754 161.285 84.9826 160.511 78.0665 160.153C73.9928 159.941 72.6796 163.45 71.4225 163.201C67.5213 162.429 68.2685 157.56 68.6244 158.303C69.6086 160.356 76.2116 161.274 82.5063 161.549C86.6746 161.732 91.3516 158.847 94.5202 158.133C98.5758 157.219 101.792 157.957 104.43 159.43C110.735 162.95 114.688 166.54 114.665 168.2C114.636 170.354 117.129 171.723 118.83 173.127C120.009 174.1 120.17 175.598 120.474 176.465C120.86 177.566 122.693 177.768 124.582 177.7C129.497 177.524 134.37 173.927 136.673 171.54C139.651 168.452 143.549 164.665 145.746 163.221C146.669 162.614 148.073 165.982 149.312 167.988C150.551 169.994 151.53 171.859 149.138 173.557C146.746 175.254 140.955 176.727 136.863 177.967C130.469 179.904 127.06 181.898 123.837 184.316C118.705 188.164 115.8 191.469 112.127 191.802C108.856 192.099 102.683 191.948 97.8427 192.216C93.0028 192.484 89.6717 192.994 86.3416 193.287C83.0115 193.58 79.7832 193.641 75.9293 193.227C67.6388 192.338 62.6742 190.766 61.3346 190.268C59.4126 189.554 55.7988 188.308 51.9278 186.295C47.8191 184.158 45.1238 179.804 42.8301 178.611C37.7439 175.964 31.8547 175.284 30.3851 173.523C29.3371 172.267 26.958 171.403 23.387 169.189C22.1681 168.433 21.8211 167.35 21.6337 166.212C21.1324 163.166 22.6098 161.706 22.9425 160.495C22.5792 159.052 21.9259 158.025 21.344 157.574C21.0463 157.349 20.7438 157.135 20.4321 156.839" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path></svg>
+</div>
+</section>
+<section ref="{{ setExpWrap }}" class="panel" data-seq="exp" data-bg="#0D0D0D" aria-label="Deneyim" style="aspect-ratio: 1440 / 1024">
+<div ref="{{ setExpStick }}" style="position: absolute; left: 0; top: 17.5000cqw; width: 100%; height: 36.1111cqw; overflow: hidden">
+<div ref="{{ setExpRows }}" style="position: absolute; inset: 0; will-change: transform">
+<div class="xrow" data-c="98.3" style="position: absolute; left: 26.7014cqw; right: 26.7014cqw; top: 5.1597cqw; display: flex; justify-content: space-between; align-items: flex-start; color: #FFFFFF">
+<div style="display: flex; flex-direction: column; gap: 0.2778cqw"><p style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; white-space: nowrap">Software Engineering</p><p class="it" style="margin: 0; font-size: 1.1111cqw; letter-spacing: -0.0333cqw; line-height: 1.2">Bahcesehir University</p></div>
+<p style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; text-align: right; white-space: nowrap">2018</p>
+</div>
+<div class="xrow" data-c="187.0" style="position: absolute; left: 26.7014cqw; right: 26.7014cqw; top: 11.3194cqw; display: flex; justify-content: space-between; align-items: flex-start; color: #FFFFFF">
+<div style="display: flex; flex-direction: column; gap: 0.2778cqw"><p style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; white-space: nowrap">First steps into UX</p><p class="it" style="margin: 0; font-size: 1.1111cqw; letter-spacing: -0.0333cqw; line-height: 1.2">Fell in love with it.</p></div>
+<p style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; text-align: right; white-space: nowrap">2019</p>
+</div>
+<div class="xrow" data-c="275.7" style="position: absolute; left: 26.7014cqw; right: 26.7014cqw; top: 17.4792cqw; display: flex; justify-content: space-between; align-items: flex-start; color: #FFFFFF">
+<div style="display: flex; flex-direction: column; gap: 0.2778cqw"><p style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; white-space: nowrap">UX Engineer / Working Student</p><p class="it" style="margin: 0; font-size: 1.1111cqw; letter-spacing: -0.0333cqw; line-height: 1.2">Siemens Advanta, Istanbul / Turkey</p></div>
+<p style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; text-align: right; white-space: nowrap">2021-2023</p>
+</div>
+<div class="xrow" data-c="363.85" style="position: absolute; left: 26.7014cqw; right: 26.7014cqw; top: 24.4340cqw; display: flex; justify-content: space-between; align-items: flex-start; color: #FFFFFF">
+<div style="display: flex; flex-direction: column; gap: 0.2778cqw"><p style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; white-space: nowrap">Graduated</p></div>
+<p style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; text-align: right; white-space: nowrap">2023</p>
+</div>
+<div class="xrow" data-c="453.11" style="position: absolute; left: 26.7014cqw; right: 26.7014cqw; top: 29.7993cqw; display: flex; justify-content: space-between; align-items: flex-start; color: #FFFFFF">
+<div style="display: flex; flex-direction: column; gap: 0.2778cqw"><p style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; white-space: nowrap">School of UX Program</p><p class="it" style="margin: 0; font-size: 1.1111cqw; letter-spacing: -0.0333cqw; line-height: 1.2">Userspots &amp; Brick Institute</p></div>
+<p style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; text-align: right; white-space: nowrap">2023-2024</p>
+</div>
+<div class="xrow" data-c="535.7" style="position: absolute; left: 26.7014cqw; right: 26.7014cqw; top: 35.5347cqw; display: flex; justify-content: space-between; align-items: flex-start; color: #FFFFFF">
+<div style="display: flex; flex-direction: column; gap: 0.2778cqw"><p style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; white-space: nowrap">Product Designer</p><p class="it" style="margin: 0; font-size: 1.1111cqw; letter-spacing: -0.0333cqw; line-height: 1.2">Userspots</p></div>
+<p style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; text-align: right; white-space: nowrap">2024-...</p>
+</div>
+</div>
+<div aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 16.6771cqw; background: linear-gradient(180deg, #0D0D0D 0%, rgba(13,13,13,0) 100%); pointer-events: none"></div>
+<div aria-hidden="true" style="position: absolute; left: 0; top: 20.8333cqw; width: 100%; height: 15.2778cqw; background: linear-gradient(0deg, #0D0D0D 0%, rgba(13,13,13,0) 100%); pointer-events: none"></div>
+</div>
+</section>
+<section ref="{{ setS3 }}" class="panel" data-seq="clients" data-bg="#0F0F0F" aria-label="Müşterilerim" style="aspect-ratio: 1440 / 1024">
+<h2 class="mm" style="position: absolute; margin: 0; left: 50%; top: 21.2875cqw; width: 76.1111cqw; transform: translateX(-50%); font-size: 4.3140cqw; letter-spacing: -0.2157cqw; text-align: center">some of my<br>clıents</h2>
+<p class="it" style="position: absolute; margin: 0; left: 50%; top: 30.7486cqw; transform: translateX(-50%); white-space: nowrap">miss you guys. fly safe.</p>
+<div class="hw" style="position: absolute; left: 33.5424cqw; top: 17.7480cqw; width: 26.9160cqw; transform: translate(-50%, -50%) rotate(-3.59deg); text-align: center"><span class="wd" data-n="n135"><span class="lt">f</span><span class="lt">r</span><span class="lt">o</span><span class="lt">m</span></span> <span class="wd" data-n="n135"><span class="lt">f</span><span class="lt">a</span><span class="lt">s</span><span class="lt">t</span><span class="lt">-</span><span class="lt">m</span><span class="lt">o</span><span class="lt">v</span><span class="lt">ı</span><span class="lt">n</span><span class="lt">g</span></span> <span class="wd" data-n="n135"><span class="lt">s</span><span class="lt">t</span><span class="lt">a</span><span class="lt">r</span><span class="lt">t</span></span> <span class="wd" data-n="n135"><span class="lt">u</span><span class="lt">p</span><span class="lt">s</span></span> <span class="wd" data-n="n135"><span class="lt">t</span><span class="lt">o</span></span><br><span class="wd" data-n="n135"><span class="lt">m</span><span class="lt">a</span><span class="lt">t</span><span class="lt">u</span><span class="lt">r</span><span class="lt">e</span></span> <span class="wd" data-n="n135"><span class="lt">&amp;</span></span> <span class="wd" data-n="n135"><span class="lt">h</span><span class="lt">ı</span><span class="lt">g</span><span class="lt">h</span></span> <span class="wd" data-n="n135"><span class="lt">c</span><span class="lt">o</span><span class="lt">m</span><span class="lt">p</span><span class="lt">l</span><span class="lt">e</span><span class="lt">x</span><span class="lt">ı</span><span class="lt">t</span><span class="lt">ı</span><span class="lt">y</span></span> <span class="wd" data-n="n135"><span class="lt">s</span><span class="lt">y</span><span class="lt">s</span><span class="lt">t</span><span class="lt">e</span><span class="lt">m</span><span class="lt">s</span></span></div>
+<div class="hw" style="position: absolute; left: 50.0000cqw; top: 54.2035cqw; width: 52.7778cqw; transform: translate(-50%, -50%) rotate(0deg); text-align: center"><span class="wd" data-n="n136"><span class="lt">c</span><span class="lt">r</span><span class="lt">e</span><span class="lt">a</span><span class="lt">t</span><span class="lt">e</span><span class="lt">d</span></span> <span class="wd" data-n="n136"><span class="lt">f</span><span class="lt">l</span><span class="lt">o</span><span class="lt">w</span><span class="lt">s</span><span class="lt">,</span></span> <span class="wd" data-n="n136"><span class="lt">r</span><span class="lt">e</span><span class="lt">s</span><span class="lt">e</span><span class="lt">a</span><span class="lt">r</span><span class="lt">c</span><span class="lt">h</span><span class="lt">e</span><span class="lt">d</span></span> <span class="wd" data-n="n136"><span class="lt">u</span><span class="lt">s</span><span class="lt">e</span><span class="lt">r</span><span class="lt">s</span><span class="lt">,</span></span> <span class="wd" data-n="n136"><span class="lt">d</span><span class="lt">e</span><span class="lt">s</span><span class="lt">ı</span><span class="lt">g</span><span class="lt">n</span><span class="lt">e</span><span class="lt">d</span></span> <span class="wd" data-n="n136"><span class="lt">s</span><span class="lt">c</span><span class="lt">r</span><span class="lt">e</span><span class="lt">e</span><span class="lt">n</span><span class="lt">s</span><span class="lt">,</span></span> <span class="wd" data-n="n136"><span class="lt">b</span><span class="lt">u</span><span class="lt">ı</span><span class="lt">l</span><span class="lt">t</span></span> <span class="wd" data-n="n136"><span class="lt">w</span><span class="lt">e</span><span class="lt">b</span><span class="lt">s</span><span class="lt">ı</span><span class="lt">t</span><span class="lt">e</span><span class="lt">s</span><span class="lt">,</span></span> <span class="wd" data-n="n136"><span class="lt">s</span><span class="lt">t</span><span class="lt">o</span><span class="lt">p</span><span class="lt">p</span><span class="lt">e</span><span class="lt">d</span></span> <span class="wd" data-n="n136"><span class="lt">p</span><span class="lt">a</span><span class="lt">n</span><span class="lt">d</span><span class="lt">e</span><span class="lt">m</span><span class="lt">ı</span><span class="lt">c</span><span class="lt">s</span><span class="lt">,</span></span> <span class="wd" data-n="n136"><span class="lt">s</span><span class="lt">a</span><span class="lt">v</span><span class="lt">e</span><span class="lt">d</span></span> <span class="wd" data-n="n136"><span class="lt">t</span><span class="lt">h</span><span class="lt">e</span></span> <span class="wd" data-n="n136"><span class="lt">e</span><span class="lt">a</span><span class="lt">r</span><span class="lt">t</span><span class="lt">h</span><span class="lt">.</span><span class="lt">.</span><span class="lt">.</span></span></div>
+<img src="images/be61fab21a360dbb87320a7a55854544.png" alt="Müşteri logoları: infina, i-frame, Tofaş, Easyapp, odarama, Türk Telekom, Navlungo, parkpalet" style="position: absolute; left: 10.6826cqw; top: 34.6931cqw; width: 78.7618cqw; height: 13.7910cqw; mix-blend-mode: exclusion">
+</section>
+<section ref="{{ setS4 }}" class="panel" data-seq="projects" data-bg="#0F0F0F" aria-label="Projeler" style="aspect-ratio: 1440 / 1024">
+<h2 class="mm" style="position: absolute; margin: 0; left: 50%; top: 9.9222cqw; width: 34.5535cqw; transform: translateX(-50%); font-size: 4.3140cqw; letter-spacing: -0.2157cqw; text-align: center; text-wrap: pretty">thıngs out ın the wıld</h2>
+<div style="position: absolute; left: 4.1667cqw; right: 4.1667cqw; top: 22.7167cqw; height: 42.5000cqw; display: flex; justify-content: space-between; align-items: flex-start">
+<a href="infina.html" class="pc" onMouseEnter="{{ hover0 }}" style="width: 21.8750cqw; display: flex; flex-direction: column; gap: 2.2222cqw; color: #FFFFFF; text-decoration: none">
+<div class="pimg" style="position: relative; width: 100%; height: 27.7778cqw; background: #2B2B2B; overflow: hidden"><img src="images/930648742846e667592f8a2e48617264.jpg" alt="Infina Foundation menüsünde marka seçimi ve aynı ekranın yeşil ve kırmızı markada görünümü" draggable="false" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="display: flex; flex-direction: column; gap: 1.3889cqw; align-items: flex-start"><div style="display: flex; flex-direction: column; gap: 0.5556cqw"><h3 style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; color: #FFFFFF">Infina Design System</h3><p class="it" style="margin: 0; font-size: 1.1111cqw; letter-spacing: -0.0333cqw; line-height: 1.2; text-wrap: pretty">Eight financial products, eight teams, no shared rules. I built one system for all of them, and production is now 80% faster.</p></div><span class="lnk">see more</span></div>
+</a>
+<a href="iframe.html" class="pc" onMouseEnter="{{ hover1 }}" style="width: 21.8750cqw; display: flex; flex-direction: column; gap: 2.2222cqw; color: #FFFFFF; text-decoration: none">
+<div class="pimg" style="position: relative; width: 100%; height: 27.7778cqw; background: #0D0D0D; overflow: hidden"><img src="images/f3d5050ef4d43bb6d9f6e16ab87aa14c.jpg" alt="Yeniden tasarlanan i-Frame portal ekranları: menü, nesne düzenleyici, tablo ve sorgu paneli" draggable="false" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="display: flex; flex-direction: column; gap: 1.3889cqw; align-items: flex-start"><div style="display: flex; flex-direction: column; gap: 0.5556cqw"><h3 style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; color: #FFFFFF">i-Frame UI/UX Redesign</h3><p class="it" style="margin: 0; font-size: 1.1111cqw; letter-spacing: -0.0333cqw; line-height: 1.2; text-wrap: pretty">A database portal only developers could use. I redesigned it so anyone can build their own database, without writing a line of code.</p></div><span class="lnk">see more</span></div>
+</a>
+<a href="easyapp.html" class="pc" onMouseEnter="{{ hover2 }}" style="width: 21.8750cqw; display: flex; flex-direction: column; gap: 2.2222cqw; color: #FFFFFF; text-decoration: none">
+<div class="pimg" style="position: relative; width: 100%; height: 27.7778cqw; background: #222222; overflow: hidden"><img src="images/f04ec9df2a35ba1ee99252089c1cd2e0.jpg" alt="easyapp tanıtım görselleri: logo ve mini uygulama ekranları" draggable="false" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="display: flex; flex-direction: column; gap: 1.3889cqw; align-items: flex-start"><div style="display: flex; flex-direction: column; gap: 0.5556cqw"><h3 style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; color: #FFFFFF">Easyapp Mobile App</h3><p class="it" style="margin: 0; font-size: 1.1111cqw; letter-spacing: -0.0333cqw; line-height: 1.2; text-wrap: pretty">An AI app builder that first-timers gave up on. I turned it into a guided path, so people who’ve never built an app finish and publish theirs.</p></div><span class="lnk">see more</span></div>
+</a>
+<a href="odarama.html" class="pc" onMouseEnter="{{ hover3 }}" style="width: 21.8750cqw; display: flex; flex-direction: column; gap: 2.2222cqw; color: #FFFFFF; text-decoration: none">
+<div class="pimg" style="position: relative; width: 100%; height: 27.7778cqw; background: #222222; overflow: hidden"><img src="images/ad58b6e2ebeda7586b30c01d8910cec1.jpg" alt="Odarama ana sayfası, mobil keşfet ekranı ve logo" draggable="false" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="display: flex; flex-direction: column; gap: 1.3889cqw; align-items: flex-start"><div style="display: flex; flex-direction: column; gap: 0.5556cqw"><h3 style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; color: #FFFFFF">Odarama UI/UX Redesign</h3><p class="it" style="margin: 0; font-size: 1.1111cqw; letter-spacing: -0.0333cqw; line-height: 1.2; text-wrap: pretty">A one-of-a-kind venue platform where every booking was a phone call. I redesigned it into an online booking experience people can trust.</p></div><span class="lnk">see more</span></div>
+</a>
+</div>
+</section>
+<section ref="{{ setS5 }}" class="panel" data-seq="ekstra" data-bg="#0F0F0F" aria-label="Unbriefed creations" style="aspect-ratio: 1440 / 1024; touch-action: pan-y; overflow: visible; clip-path: inset(0 -100vw)">
+<h2 class="mm" style="position: absolute; margin: 0; left: 50%; top: 9.9306cqw; width: 34.5535cqw; transform: translateX(-50%); font-size: 4.3140cqw; letter-spacing: -0.2157cqw; text-align: center; text-wrap: pretty">unbrıefed creatıons</h2>
+<div style="position: absolute; left: 26.5701cqw; top: 19.0736cqw; width: 47.2767cqw; height: 49.6808cqw; overflow: hidden; pointer-events: none"><img src="images/0c8e0e245ebf4f2981d9ffe1a9b818ff.webp" alt="Ekibim: iki kedi" draggable="false" style="position: absolute; left: 0; top: -18.4%; width: 100%; height: 126.88%; object-fit: cover; user-select: none"></div>
+<div class="dcard" data-card="0" data-rot="-9.49" onPointerDown="{{ grabCard }}" style="position: absolute; left: 67.7625cqw; top: 50.4832cqw; width: 19.0278cqw; padding: 0.8333cqw; box-sizing: border-box; background: #FFFFFF; transform: translate(-50%, -50%) rotate(-9.49deg); box-shadow: 0 0 0.2778cqw rgba(0,0,0,.25); z-index: 1">
+<img src="images/3390fb254a348d1fcaf79ba9b6f95a06.jpg" alt="Pembe fonda uzun saçlı, alnında taş olan bir kadın portresi, yağlı pastel" draggable="false" style="width: 100%; aspect-ratio: 250 / 350; object-fit: cover; display: block; user-select: none; pointer-events: none">
+</div>
+<div class="dcard" data-card="1" data-rot="-7.59" onPointerDown="{{ grabCard }}" style="position: absolute; left: 30.4919cqw; top: 31.3253cqw; width: 19.0278cqw; padding: 0.8333cqw; box-sizing: border-box; background: #FFFFFF; transform: translate(-50%, -50%) rotate(-7.59deg); box-shadow: 0 0 0.2778cqw rgba(0,0,0,.25); z-index: 2">
+<img src="images/ca80001a07c459059598595084847488.jpg" alt="Sarı fonda yan yatmış bir yüz, yağlı pastel" draggable="false" style="width: 100%; aspect-ratio: 250 / 350; object-fit: cover; display: block; user-select: none; pointer-events: none">
+</div>
+<div class="dcard" data-card="2" data-rot="3.83" onPointerDown="{{ grabCard }}" style="position: absolute; left: 22.6121cqw; top: 46.6399cqw; width: 19.0278cqw; padding: 0.8333cqw; box-sizing: border-box; background: #FFFFFF; transform: translate(-50%, -50%) rotate(3.83deg); box-shadow: 0 0 0.2778cqw rgba(0,0,0,.25); z-index: 3">
+<img src="images/3b5614cf2254d5e68ed93597249bb8be.jpg" alt="Suya atlayan üç kişi ve bir köpek, yağlı pastel" draggable="false" style="width: 100%; aspect-ratio: 250 / 350; object-fit: cover; display: block; user-select: none; pointer-events: none">
+</div>
+<div class="dcard" data-card="3" data-rot="-5.12" onPointerDown="{{ grabCard }}" style="position: absolute; left: 39.0368cqw; top: 48.6896cqw; width: 19.0278cqw; padding: 0.8333cqw; box-sizing: border-box; background: #FFFFFF; transform: translate(-50%, -50%) rotate(-5.12deg); box-shadow: 0 0 0.2778cqw rgba(0,0,0,.25); z-index: 4">
+<img src="images/9768121805c1bb788aef17ea317232ff.jpg" alt="Turuncu saçlı bir kadın ve siyah kedi, yağlı pastel" draggable="false" style="width: 100%; aspect-ratio: 250 / 350; object-fit: cover; display: block; user-select: none; pointer-events: none">
+</div>
+<div class="dcard" data-card="4" data-rot="4.06" onPointerDown="{{ grabCard }}" style="position: absolute; left: 45.1185cqw; top: 33.9379cqw; width: 19.0278cqw; padding: 0.8333cqw; box-sizing: border-box; background: #FFFFFF; transform: translate(-50%, -50%) rotate(4.06deg); box-shadow: 0 0 0.2778cqw rgba(0,0,0,.25); z-index: 5">
+<img src="images/67ae67d3f978258fa980f7b37403c6f0.jpg" alt="Bir duvarda oturan üç arkadaş, yağlı pastel" draggable="false" style="width: 100%; aspect-ratio: 250 / 350; object-fit: cover; display: block; user-select: none; pointer-events: none">
+</div>
+<div class="dcard" data-card="5" data-rot="4.65" onPointerDown="{{ grabCard }}" style="position: absolute; left: 67.6350cqw; top: 31.2461cqw; width: 19.0278cqw; padding: 0.8333cqw; box-sizing: border-box; background: #FFFFFF; transform: translate(-50%, -50%) rotate(4.65deg); box-shadow: 0 0 0.2778cqw rgba(0,0,0,.25); z-index: 6">
+<img src="images/471046cea712b6f3bcf27d475fefc3f8.jpg" alt="Kırmızı fonda baş aşağı bir yüz, yağlı pastel" draggable="false" style="width: 100%; aspect-ratio: 250 / 350; object-fit: cover; display: block; user-select: none; pointer-events: none">
+</div>
+<div class="dcard" data-card="6" data-rot="-4.78" onPointerDown="{{ grabCard }}" style="position: absolute; left: 56.6664cqw; top: 33.1247cqw; width: 19.0278cqw; padding: 0.8333cqw; box-sizing: border-box; background: #FFFFFF; transform: translate(-50%, -50%) rotate(-4.78deg); box-shadow: 0 0 0.2778cqw rgba(0,0,0,.25); z-index: 7">
+<img src="images/6c11bb6d56b24947204dc9e1e45a58b1.jpg" alt="Çizgili gömlekli, kitap okuyan bir kadın, yağlı pastel" draggable="false" style="width: 100%; aspect-ratio: 250 / 350; object-fit: cover; display: block; user-select: none; pointer-events: none">
+</div>
+<div class="dcard" data-card="7" data-rot="-6.24" onPointerDown="{{ grabCard }}" style="position: absolute; left: 79.7820cqw; top: 38.3704cqw; width: 19.0278cqw; padding: 0.8333cqw; box-sizing: border-box; background: #FFFFFF; transform: translate(-50%, -50%) rotate(-6.24deg); box-shadow: 0 0 0.2778cqw rgba(0,0,0,.25); z-index: 8">
+<img src="images/1625f9b9802d5884e7b6fd77088492cf.jpg" alt="Kulaklıkla mikrofona şarkı söyleyen bir kadın, yağlı pastel" draggable="false" style="width: 100%; aspect-ratio: 250 / 350; object-fit: cover; display: block; user-select: none; pointer-events: none">
+</div>
+<div class="dcard" data-card="8" data-rot="2.72" onPointerDown="{{ grabCard }}" style="position: absolute; left: 54.5250cqw; top: 53.6917cqw; width: 19.0278cqw; padding: 0.8333cqw; box-sizing: border-box; background: #FFFFFF; transform: translate(-50%, -50%) rotate(2.72deg); box-shadow: 0 0 0.2778cqw rgba(0,0,0,.25); z-index: 9">
+<img src="images/645ecb34c79889d61046e86e8d51e8d0.jpg" alt="Kırmızı elbiseli bir kadın ve beyaz kedi, yağlı pastel" draggable="false" style="width: 100%; aspect-ratio: 250 / 350; object-fit: cover; display: block; user-select: none; pointer-events: none">
+</div>
+</section>
+<footer ref="{{ setFoot }}" class="panel" data-seq="footer" data-bg="#0D0D0D" style="aspect-ratio: 1440 / 580; top: auto; bottom: 0; transform: translateX(-50%)">
+<div style="position: absolute; left: 50%; top: 9.9306cqw; width: 34.5903cqw; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 1.3889cqw; text-align: center"><h2 class="mm" style="margin: 0; font-size: 4.3140cqw; letter-spacing: -0.2157cqw; white-space: nowrap">start a thread</h2><p class="it" style="margin: 0; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; text-wrap: balance">Whether you have an open role, a project in mind, or just want to talk.</p></div>
+<a href="mailto:umaykaya.dev@gmail.com" class="btn" style="position: absolute; left: 50%; top: 21.3194cqw; transform: translateX(-50%)">get in touch</a>
+<div class="it" style="position: absolute; left: 4.1667cqw; top: 21.9444cqw; font-size: 1.1111cqw; letter-spacing: -0.0333cqw; line-height: 1.2"><p style="margin: 0">Located in Istanbul, Turkey.</p><p style="margin: 0.2083cqw 0 0">2026</p></div>
+<nav aria-label="Bağlantılar" style="position: absolute; right: 4.1667cqw; top: 9.9306cqw; display: flex; flex-direction: column; align-items: stretch; gap: 1.3889cqw; text-align: center"><a href="https://www.linkedin.com/in/umaykaya/" target="_blank" rel="noopener" class="lnk">linkedin</a><a href="#iletisim" class="lnk">resume</a></nav>
+<div class="ledge" aria-hidden="true" style="position: absolute; left: 0; top: 40.1389cqw; width: 100%; height: 2px"></div>
+</footer>
+</div>
+</div>
+</div>
+</template>
+<script type="text/plain" id="js-desktop">class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { sec: 'hero', pile: [], ci: 0 }; this.pal = ['#255FFF', '#A3164B', '#12A36E', '#F5C518', '#FF6A1F']; this.act = -1; this.pileB = []; this.pid = 0; }
+  componentDidMount() {
+    let ret = null;
+    try { ret = sessionStorage.getItem('uk-return'); sessionStorage.removeItem('uk-return'); } catch (e) {}
+    if (!ret) { const h = (window.location && window.location.hash || '').slice(1); if (['hikaye', 'deneyim', 'musteriler', 'isler', 'ekstra', 'iletisim'].indexOf(h) >= 0) ret = h; }
+    if (ret) {
+      const go = () => {
+        const el = this.root && this.root.querySelector('#' + ret);
+        if (el) window.scrollTo(0, el.getBoundingClientRect().top + (window.scrollY || 0));
+      };
+      go(); requestAnimationFrame(go); setTimeout(go, 120);
+    }
+    this.seqs = {"hero": [[["d", "v341"], ["t", "n88"], ["k"]], [["w", 600], ["d", "q89"], ["t", "n89"], ["k"]], [["w", 1000], ["t", "n86"]], [["w", 2000], ["t", "n87"]]], "story": [[["w", 1000], ["d", "a114"], ["t", "n96"]], [["h", 2], ["d", "v29"], ["t", "n97"], ["t", "n98"], ["d", "sk99"]]], "clients": [[["t", "n135"]], [["t", "n136"]]]};
+    this.reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.alive = true; this.started = {};
+    if (this.root) {
+      this.root.querySelectorAll('svg[data-draw] path').forEach((p) => {
+        const L = p.getTotalLength ? p.getTotalLength() : 0;
+        p.setAttribute('data-len', String(L));
+        if (this.reduced || !L) return;
+        p.style.strokeDasharray = L + ' ' + L; p.style.strokeDashoffset = String(L);
+      });
+      if (this.reduced) this.root.querySelectorAll('.lt').forEach((l) => { l.style.visibility = 'visible'; });
+    }
+    this.pos = { x: -100, y: -100 }; this.rot = 0;
+    this.onMove = (e) => { this.pos = { x: e.clientX, y: e.clientY }; if (this.cursor) this.cursor.style.opacity = '1'; };
+    window.addEventListener('mousemove', this.onMove);
+    this.onUp = () => {
+      if (this.cards) this.cards.forEach((c) => {
+        if (!c.drag) return;
+        c.drag = false;
+        const sp = Math.hypot(c.vx, c.vy), max = 3000; if (sp > max) { c.vx *= max / sp; c.vy *= max / sp; }
+        c.el.style.boxShadow = '';
+      });
+      if (this.pgrab) { const P = this.pgrab, mx2 = 3600, sp2 = Math.hypot(P.vx, P.vy); if (sp2 > mx2) { P.vx *= mx2 / sp2; P.vy *= mx2 / sp2; } this.pgrab = null; }
+      if (!this.grab) return;
+      this.grab = false; this.phase = 'free';
+      const B = this.ball, max = 4200;
+      const sp = Math.hypot(B.vx, B.vy); if (sp > max) { B.vx *= max / sp; B.vy *= max / sp; }
+    };
+    this.onPMove = (e) => { this.pos = { x: e.clientX, y: e.clientY }; };
+    window.addEventListener('pointermove', this.onPMove);
+    window.addEventListener('pointerup', this.onUp);
+    window.addEventListener('pointercancel', this.onUp);
+    let prevT = performance.now();
+    this.cards = null; this.zTop = 20;
+    this.initCards = () => {
+      if (this.cards || !this.s5) return;
+      this.cards = Array.from(this.s5.querySelectorAll('.dcard')).map((el) => ({
+        el, x: 0, y: 0, vx: 0, vy: 0, rot: parseFloat(el.getAttribute('data-rot') || '0'), vr: 0, drag: false
+      }));
+    };
+    this.expIdx = 0; this.expLast = 0;
+    const EXP_MAX = 5;
+    const stepExp = (dir) => {
+      const now = Date.now();
+      if (now - this.expLast < 520) return true;
+      const next = this.expIdx + dir;
+      if (next < 0 || next > EXP_MAX) return false;
+      this.expIdx = next; this.expLast = now; return true;
+    };
+    const overText = (x, y) => {
+      if (!this.expStick) return false;
+      const st = this.expStick.getBoundingClientRect(), un = st.width / 1440;
+      return x >= st.left + 260 * un && x <= st.left + 1080 * un && y >= st.top && y <= st.bottom;
+    };
+    this.overText = overText;
+    const wantsHold = (dir, x, y) => {
+      if (!this.expPinned || !overText(x, y)) return false;
+      if (Date.now() - this.expLast < 650) return true;
+      return dir > 0 ? this.expIdx < EXP_MAX : this.expIdx > 0;
+    };
+    this.onWheel = (e) => {
+      const dir = e.deltaY > 0 ? 1 : e.deltaY < 0 ? -1 : 0;
+      if (!dir || !wantsHold(dir, e.clientX, e.clientY)) return;
+      e.preventDefault();
+      if (Math.abs(e.deltaY) >= 4) stepExp(dir);
+    };
+    window.addEventListener('wheel', this.onWheel, { passive: false });
+    this.onTS = (e) => { const t = e.touches && e.touches[0]; this.tY = t ? t.clientY : null; this.tX = t ? t.clientX : null; this.tY0 = this.tY; this.tStepped = false; };
+    this.onTM = (e) => {
+      if (this.tY == null || !e.touches || !e.touches[0]) return;
+      const dy = this.tY - e.touches[0].clientY, dir = dy > 0 ? 1 : -1;
+      if (!wantsHold(dir, this.tX, this.tY0)) return;
+      e.preventDefault();
+      if (!this.tStepped && Math.abs(dy) > 40) { this.tStepped = stepExp(dir); }
+    };
+    window.addEventListener('touchstart', this.onTS, { passive: true });
+    window.addEventListener('touchmove', this.onTM, { passive: false });
+    this.ball = { x: 0, y: 0, vx: 0, vy: 0, s: 1, init: false };
+    this.phase = 'cursor';
+    const tick = (now) => {
+      const n = now || performance.now(); const dt = Math.min(0.033, (n - prevT) / 1000); prevT = n;
+      const rr = this.stage ? this.stage.getBoundingClientRect() : { left: 0, top: 0, width: 1440, height: 900 };
+      const B = this.ball, mx = this.pos.x - rr.left, my = this.pos.y - rr.top;
+      const W = rr.width || 1440, unit = ((this.s1 && this.s1.getBoundingClientRect().width) || W) / 1440, g = 3200 * unit;
+      const panels = this.stage ? Array.from(this.stage.querySelectorAll('.panel')) : [];
+      let act = 0, prog = 0;
+      if (this.track && panels.length) {
+        const vh = window.innerHeight || 800, tr = this.track.getBoundingClientRect();
+        prog = Math.max(0, Math.min(panels.length - 1, -tr.top / vh));
+        act = Math.round(prog);
+        panels.forEach((el, k) => {
+          const dy = (k - prog) * vh, o = Math.abs(k - prog) < 1 ? 1 : 0;
+          el.style.transform = el.tagName === 'FOOTER' ? 'translate(-50%, ' + dy.toFixed(1) + 'px)' : 'translate(-50%, calc(-50% + ' + dy.toFixed(1) + 'px))';
+          el.style.opacity = String(o);
+          el.style.visibility = o ? 'visible' : 'hidden';
+          el.style.zIndex = k === act ? '2' : '1';
+          if ((k === act) !== el.classList.contains('on')) el.classList.toggle('on', k === act);
+        });
+        if (act !== this.act) {
+          const wentUp = this.act >= 0 && act < this.act;
+          this.cameDown = !wentUp;
+          this.act = act;
+          if (wentUp && act === 0 && (this.phase === 'free' || this.phase === 'cards') && !this.grab) {
+            this.pileB.push({ id: ++this.pid, x: B.x, y: B.y, vx: B.vx, vy: B.vy, s: B.s, rot: this.rot, el: null, color: this.pal[this.state.ci % this.pal.length] });
+            if (this.pileB.length > 14) this.pileB.shift();
+            this.setState({ pile: this.pileB.map((b) => b.id), ci: this.state.ci + 1 });
+            this.phase = 'drop'; B.x = mx; B.y = -40 * unit; B.vx = 0; B.vy = 0;
+            if (this.cursor) this.cursor.style.opacity = '1';
+          }
+          const name = panels[act].getAttribute('data-seq');
+          if (this.stage) this.stage.style.backgroundColor = panels[act].getAttribute('data-bg') || '#0D0D0D';
+          this.setSec(name);
+          if (name === 'hero' || name === 'story' || name === 'clients') this.start(name);
+        }
+      }
+      this.settled = Math.abs(prog - act) < 0.04;
+      if (!B.init) { B.x = mx; B.y = my; B.init = true; }
+      let expLock = false;
+      if (this.expWrap && this.expStick && this.expRows) {
+        const wr = this.expWrap.getBoundingClientRect(), st = this.expStick.getBoundingClientRect();
+        const vh = window.innerHeight || 800, stickTop = Math.max(0, vh / 2 - st.height / 2);
+        const span = wr.height - st.height, rel = st.top - wr.top;
+        this.expPinned = this.state.sec === 'exp' && this.settled;
+        const T = [177.4, 88.7, 0, -88.15, -177.41, -260.0];
+        if (this.expOff == null) this.expOff = T[0];
+        this.expOff += (T[this.expIdx] - this.expOff) * (1 - Math.exp(-dt * 9));
+        const off = this.expOff * unit;
+        this.expRows.style.transform = 'translate3d(0,' + off.toFixed(2) + 'px,0)';
+        this.expRows.querySelectorAll('.xrow').forEach((row) => {
+          const c = parseFloat(row.getAttribute('data-c')) * unit + off, d = Math.abs(c - 275.7 * unit) / unit;
+          row.style.opacity = String(d < 8 ? 1 : Math.max(0.3, 1 - d / 230));
+        });
+        expLock = this.expPinned && this.phase === 'cursor' && this.overText(this.pos.x, this.pos.y);
+        if (expLock) this.expTarget = { x: st.left - rr.left + 331.47 * unit, y: st.top - rr.top + 275.7 * unit, s: (55.6 * unit) / 48 };
+      }
+      if (expLock !== !!this.state.expLock) {
+        this.setState({ expLock, sec: expLock ? 'exp' : this.state.sec });
+        if (expLock && this.cursor) this.cursor.style.opacity = '1';
+      }
+      let inP = false;
+      if (this.s4 && this.pos.y > -50) {
+        const sr = this.s4.getBoundingClientRect();
+        inP = this.state.sec === 'projects' && this.settled && this.pos.y >= rr.top && this.pos.y <= rr.bottom && this.pos.x >= sr.left && this.pos.x <= sr.right;
+      }
+      if (this.phase === 'cursor' && inP && this.cameDown) {
+        this.phase = 'cards'; B.vy = 0; B.vx = 0; this.hoverIdx = -1;
+        this.setState({ ball: true, sec: 'projects' });
+        if (this.cursor) this.cursor.style.opacity = '1';
+      }
+      if (this.phase === 'cards' && !inP && !this.grab) { this.phase = 'free'; }
+      const sTarget = (this.phase === 'cursor' || this.phase === 'drop') ? (expLock && this.expTarget ? this.expTarget.s : 1) : (88 * unit) / 48;
+      B.s += (sTarget - B.s) * (1 - Math.exp(-dt * 8));
+      const R = 23 * B.s;
+      let roll = true;
+      if (this.grab) {
+        const ivx = (mx - B.x) / Math.max(dt, 0.001), ivy = (my - B.y) / Math.max(dt, 0.001);
+        B.vx = B.vx * 0.55 + ivx * 0.45; B.vy = B.vy * 0.55 + ivy * 0.45;
+        B.x = mx; B.y = my;
+      } else if (this.phase === 'cards' && this.s4) {
+        const cards = Array.from(this.s4.querySelectorAll('.pimg')).map((c) => c.getBoundingClientRect());
+        if (cards.length) {
+          const minX = cards[0].left - rr.left + R, maxX = cards[cards.length - 1].right - rr.left - R;
+          const tx = Math.max(minX, Math.min(maxX, mx));
+          const px = B.x; B.x += (tx - B.x) * (1 - Math.exp(-dt * 9)); B.vx = (B.x - px) / Math.max(dt, 0.001);
+          let best = cards[0], bd = 1e9;
+          cards.forEach((c) => { const cx = (c.left + c.right) / 2 - rr.left, d = Math.abs(cx - B.x); if (d < bd) { bd = d; best = c; } });
+          const floor = best.top - rr.top - R;
+          if (B.y > floor + 6) { B.y += (floor - B.y) * (1 - Math.exp(-dt * 10)); B.vy = 0; }
+          B.vy += g * dt; B.y += B.vy * dt;
+          if (B.y > floor) { B.y = floor; if (B.vy > 220 * unit) B.vy = -B.vy * 0.28; else B.vy = 0; }
+          if (this.kick) { B.vy = Math.min(B.vy, -this.kick * unit); this.kick = 0; }
+        }
+      } else if (this.phase === 'drop') {
+        B.vy = Math.min(B.vy + g * dt, 4200 * unit); B.y += B.vy * dt;
+        const px = B.x; B.x += (mx - B.x) * (1 - Math.exp(-dt * 10)); B.vx = (B.x - px) / Math.max(dt, 0.001);
+        if (B.y >= my && my > 0) { B.y = my; B.vy = 0; this.phase = 'cursor'; if (this.state.ball) this.setState({ ball: false }); }
+        if (B.y > (rr.height || 900) + 60) { B.y = my; this.phase = 'cursor'; if (this.state.ball) this.setState({ ball: false }); }
+      } else if (this.phase === 'free') {
+        const ledge = this.foot && this.foot.querySelector('.ledge');
+        const floor = ledge ? ledge.getBoundingClientRect().top - rr.top - R : (rr.height || 900) - R;
+        const left = R, right = W - R;
+        B.vy = Math.min(B.vy + g * dt, 5200 * unit);
+        B.x += B.vx * dt; B.y += B.vy * dt;
+        if (B.x < left) { B.x = left; B.vx = Math.abs(B.vx) * 0.6; }
+        if (B.x > right) { B.x = right; B.vx = -Math.abs(B.vx) * 0.6; }
+        if (B.y > floor) {
+          B.y = floor;
+          if (B.vy > 220 * unit) B.vy = -B.vy * 0.38; else B.vy = 0;
+          B.vx *= Math.exp(-dt * 2.5); if (Math.abs(B.vx) < 4) B.vx = 0;
+        }
+      } else {
+        roll = false;
+        const tgt = expLock && this.expTarget ? this.expTarget : { x: mx, y: my };
+        const k = 1 - Math.exp(-dt * (expLock ? 14 : 60));
+        B.x += (tgt.x - B.x) * k; B.y += (tgt.y - B.y) * k; B.vy = 0;
+        if (!this.reduced) this.rot = (this.rot + dt * 40) % 360;
+      }
+      if (this.cards) {
+        const sr5 = this.s5.getBoundingClientRect();
+        this.cards.forEach((c) => {
+          if (c.drag) {
+            const tx = this.pos.x - c.ox, ty = this.pos.y - c.oy;
+            const ivx = (tx - c.x) / Math.max(dt, 0.001), ivy = (ty - c.y) / Math.max(dt, 0.001);
+            c.vx = c.vx * 0.5 + ivx * 0.5; c.vy = c.vy * 0.5 + ivy * 0.5;
+            c.x = tx; c.y = ty;
+            c.vr += (c.vx * 0.0009 - c.vr) * Math.min(1, dt * 10);
+          } else if (c.vx || c.vy || c.vr) {
+            c.x += c.vx * dt; c.y += c.vy * dt;
+            const f = Math.exp(-dt * 4.2); c.vx *= f; c.vy *= f; c.vr *= Math.exp(-dt * 5);
+            const r0 = c.el.getBoundingClientRect(), cx = r0.left + r0.width / 2, cy = r0.top + r0.height / 2;
+            const minX = r0.width * 0.25, maxX = (window.innerWidth || sr5.right) - r0.width * 0.25, minY = sr5.top + r0.height * 0.2, maxY = sr5.bottom - r0.height * 0.2;
+            if (cx < minX && c.vx < 0) c.vx = -c.vx * 0.5; if (cx > maxX && c.vx > 0) c.vx = -c.vx * 0.5;
+            if (cy < minY && c.vy < 0) c.vy = -c.vy * 0.5; if (cy > maxY && c.vy > 0) c.vy = -c.vy * 0.5;
+            if (Math.abs(c.vx) < 2 && Math.abs(c.vy) < 2 && Math.abs(c.vr) < 0.5) { c.vx = 0; c.vy = 0; c.vr = 0; }
+          }
+          c.rot += c.vr * dt * 60 * 0.1;
+          c.el.style.transform = 'translate(calc(-50% + ' + c.x.toFixed(1) + 'px), calc(-50% + ' + c.y.toFixed(1) + 'px)) rotate(' + c.rot.toFixed(2) + 'deg)' + (c.drag ? ' scale(1.03)' : '');
+        });
+      }
+      if (this.pileB.length) {
+        const ledge = this.foot && this.foot.querySelector('.ledge');
+        const ground = ledge ? ledge.getBoundingClientRect().top - rr.top : (rr.height || 900);
+        const sB = (88 * unit) / 48;
+        this.pileB.forEach((P) => {
+          P.s += (sB - P.s) * (1 - Math.exp(-dt * 8));
+          const Rp = 23 * P.s;
+          if (P === this.pgrab) {
+            const ivx = (mx - P.x) / Math.max(dt, 0.001), ivy = (my - P.y) / Math.max(dt, 0.001);
+            P.vx = P.vx * 0.55 + ivx * 0.45; P.vy = P.vy * 0.55 + ivy * 0.45; P.x = mx; P.y = my;
+          } else {
+            P.vy = Math.min(P.vy + g * dt, 5200 * unit); P.x += P.vx * dt; P.y += P.vy * dt;
+            if (P.x < Rp) { P.x = Rp; P.vx = Math.abs(P.vx) * 0.6; }
+            if (P.x > W - Rp) { P.x = W - Rp; P.vx = -Math.abs(P.vx) * 0.6; }
+            if (P.y > ground - Rp) {
+              P.y = ground - Rp;
+              if (P.vy > 220 * unit) P.vy = -P.vy * 0.38; else P.vy = 0;
+              P.vx *= Math.exp(-dt * 2.5); if (Math.abs(P.vx) < 4) P.vx = 0;
+            }
+          }
+        });
+        const bodies = this.pileB.slice();
+        if (this.phase === 'free' && !this.grab) bodies.push(B);
+        for (let a = 0; a < bodies.length; a++) for (let b = a + 1; b < bodies.length; b++) {
+          const P = bodies[a], Q = bodies[b];
+          const dx = Q.x - P.x, dy = Q.y - P.y, dist = Math.hypot(dx, dy) || 0.01, minD = 23 * (P.s + Q.s) * 0.94;
+          if (dist >= minD) continue;
+          const nx = dx / dist, ny = dy / dist, ov = minD - dist;
+          const pFix = P === this.pgrab, qFix = Q === this.pgrab;
+          const wp = pFix ? 0 : (qFix ? 1 : 0.5), wq = qFix ? 0 : (pFix ? 1 : 0.5);
+          P.x -= nx * ov * wp; P.y -= ny * ov * wp; Q.x += nx * ov * wq; Q.y += ny * ov * wq;
+          const rv = (Q.vx - P.vx) * nx + (Q.vy - P.vy) * ny;
+          if (rv < 0) { const j = -rv * 0.65; P.vx -= j * nx * (wp ? 1 : 0); P.vy -= j * ny * (wp ? 1 : 0); Q.vx += j * nx * (wq ? 1 : 0); Q.vy += j * ny * (wq ? 1 : 0); }
+          if (Q === B) { const gl = ground - 23 * B.s; if (B.y > gl) B.y = gl; }
+        }
+        this.pileB.forEach((P) => {
+          const gl = ground - 23 * P.s; if (P.y > gl) P.y = gl;
+          if (!this.reduced) P.rot = (P.rot + (P.vx * dt / Math.max(23 * P.s, 1)) * 57.3) % 360;
+          if (P.el) P.el.style.transform = 'translate3d(' + (P.x - 24).toFixed(1) + 'px,' + (P.y - 25).toFixed(1) + 'px,0) rotate(' + P.rot.toFixed(1) + 'deg) scale(' + P.s.toFixed(3) + ')';
+        });
+      }
+      if (roll && !this.reduced) this.rot = (this.rot + (B.vx * dt / Math.max(R, 1)) * 57.3) % 360;
+      if (this.cursor) this.cursor.style.transform = 'translate3d(' + (B.x - 24).toFixed(1) + 'px,' + (B.y - 25).toFixed(1) + 'px,0) rotate(' + this.rot.toFixed(1) + 'deg) scale(' + B.s.toFixed(3) + ')';
+      this.raf = requestAnimationFrame(tick);
+    };
+    this.raf = requestAnimationFrame(tick);
+  }
+  componentWillUnmount() {
+    this.alive = false;
+    window.removeEventListener('mousemove', this.onMove);
+    window.removeEventListener('wheel', this.onWheel);
+    window.removeEventListener('touchstart', this.onTS);
+    window.removeEventListener('touchmove', this.onTM);
+    window.removeEventListener('pointermove', this.onPMove);
+    window.removeEventListener('pointerup', this.onUp);
+    window.removeEventListener('pointercancel', this.onUp);
+    cancelAnimationFrame(this.raf);
+  }
+  setSec(name) { if (this.state.sec !== name) this.setState({ sec: name }); }
+  start(name) {
+    if (this.reduced || !this.started || this.started[name]) return;
+    this.started[name] = true; this.run(name);
+  }
+  paths(id) {
+    const svg = this.root && this.root.querySelector('svg[data-id="' + id + '"]');
+    return svg ? Array.from(svg.querySelectorAll('path')) : [];
+  }
+  chars(n) { return this.root ? Array.from(this.root.querySelectorAll('p[data-h="' + n + '"] .ch')) : []; }
+  headline(n) {
+    this.chars(1).forEach((c) => { c.style.visibility = n === 1 ? 'visible' : 'hidden'; c.style.background = ''; });
+    this.chars(2).forEach((c) => { c.style.visibility = n === 2 ? 'visible' : 'hidden'; c.style.background = ''; });
+  }
+  async eraseHeadline(n, words) {
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    const a = this.chars(n);
+    let cut = a.length, seen = 0;
+    for (let k = a.length - 1; k >= 0; k--) { if (a[k].textContent === ' ') { seen++; if (seen === words) { cut = k; break; } } }
+    for (let k = a.length - 1; k >= cut; k--) { if (!this.alive) return; a[k].style.visibility = 'hidden'; await wait(70 + Math.random() * 40); }
+    await wait(420);
+    for (let k = 0; k < cut; k++) { a[k].style.background = '#255FFF'; }
+    await wait(520);
+    a.forEach((c) => { c.style.visibility = 'hidden'; c.style.background = ''; });
+  }
+  async typeHeadline(n) {
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    for (const c of this.chars(n)) { if (!this.alive) return; c.style.visibility = 'visible'; await wait(c.textContent === ' ' ? 70 : 38 + Math.random() * 30); }
+  }
+  async retype() {
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    await this.eraseHeadline(1, 2);
+    await wait(350);
+    await this.typeHeadline(2);
+    await wait(500);
+  }
+  words(id) { return this.root ? Array.from(this.root.querySelectorAll('.wd[data-n="' + id + '"]')) : []; }
+  async run(name) {
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    const HIDE = 'inset(-30% 100% -30% -4%)', SHOW = 'inset(-30% -6% -30% -4%)';
+    const hide = (g) => {
+      g.forEach((st) => {
+        if (st[0] === 't') this.words(st[1]).forEach((w) => { w.querySelectorAll('.lt').forEach((l) => { l.style.visibility = 'hidden'; }); });
+        else this.paths(st[1]).forEach((p) => { p.style.transition = 'none'; p.style.strokeDashoffset = p.getAttribute('data-len') || '0'; });
+      });
+    };
+    const write = async (id) => {
+      for (const w of this.words(id)) {
+        if (!this.alive) return;
+        const ls = Array.from(w.querySelectorAll('.lt'));
+        for (const l of ls) {
+          if (!this.alive) return;
+          l.style.visibility = 'visible';
+          await wait(34 + Math.random() * 26);
+        }
+        const last = w.textContent.slice(-1);
+        await wait(/[.!?]/.test(last) ? 220 : /[,]/.test(last) ? 130 : 45 + Math.random() * 40);
+      }
+      await wait(150);
+    };
+    const draw = async (id) => {
+      for (const p of this.paths(id)) {
+        if (!this.alive) return;
+        const L = parseFloat(p.getAttribute('data-len') || '0');
+        const dur = Math.round(Math.max(140, Math.min(1400, L * 1.6)));
+        p.style.transition = 'stroke-dashoffset ' + dur + 'ms cubic-bezier(.35,.05,.6,.95)';
+        p.getBoundingClientRect(); p.style.strokeDashoffset = '0';
+        await wait(dur + 40 + Math.random() * 60);
+      }
+      await wait(120);
+    };
+    let prev = null;
+    if (name === 'story') this.headline(1);
+    (this.seqs[name] || []).forEach((g) => hide(g.filter((st) => st[0] === 't' || st[0] === 'd')));
+    await wait(150);
+    for (const g of (this.seqs[name] || [])) {
+      if (!this.alive) return;
+      const keep = g.some((st) => st[0] === 'k');
+      if (prev) { hide(prev); await wait(200); }
+      for (const st of g) {
+        if (!this.alive) return;
+        if (st[0] === 'k') continue;
+        if (st[0] === 'h') await this.retype(); else if (st[0] === 'w') await wait(st[1]); else if (st[0] === 't') await write(st[1]); else await draw(st[1]);
+      }
+      if (keep) { prev = null; continue; }
+      await wait(1500);
+      prev = g;
+    }
+    if (prev) hide(prev);
+    if (name === 'story' && this.alive) {
+      await wait(600);
+      await this.eraseHeadline(2, 2);
+      await wait(350);
+      await this.typeHeadline(1);
+    }
+    this.started[name] = false;
+  }
+  nav(id) {
+    return (e) => {
+      if (e && e.preventDefault) e.preventDefault();
+      const el = this.root && this.root.querySelector('#' + id);
+      if (el) window.scrollTo({ top: el.getBoundingClientRect().top + (window.scrollY || 0), left: 0, behavior: 'auto' });
+    };
+  }
+  renderVals() {
+    return {
+      setRoot: (el) => { this.root = el; },
+      navAbout: this.nav('hikaye'), navClients: this.nav('musteriler'), navWorks: this.nav('isler'), navContact: this.nav('iletisim'),
+      setTrack: (el) => { this.track = el; }, setStage: (el) => { this.stage = el; },
+      setS1: (el) => { this.s1 = el; }, setS2: (el) => { this.s2 = el; }, setS3: (el) => { this.s3 = el; },
+      startHero: () => { this.setSec('hero'); this.start('hero'); },
+      startStory: () => { this.setSec('story'); this.start('story'); },
+      startClients: () => { this.setSec('clients'); this.start('clients'); },
+      hideCursor: () => { if (this.cursor && this.phase === 'cursor' && !this.state.expLock) this.cursor.style.opacity = '0'; },
+      setCursor: (el) => { this.cursor = el; },
+      setS4: (el) => { this.s4 = el; },
+      setFoot: (el) => { this.foot = el; },
+      setS5: (el) => { this.s5 = el; },
+      setExpWrap: (el) => { this.expWrap = el; }, setExpStick: (el) => { this.expStick = el; }, setExpRows: (el) => { this.expRows = el; },
+      grabCard: (e) => {
+        this.initCards(); if (!this.cards) return;
+        const el = e.currentTarget; const c = this.cards.find((k) => k.el === el); if (!c) return;
+        c.drag = true; c.ox = e.clientX - c.x; c.oy = e.clientY - c.y; c.vx = 0; c.vy = 0;
+        this.pos = { x: e.clientX, y: e.clientY };
+        this.zTop += 1; el.style.zIndex = String(this.zTop);
+        el.style.boxShadow = '0 3cqw 5cqw rgba(0,0,0,.5)';
+        if (e.preventDefault) e.preventDefault();
+      },
+      pile: (this.state.pile || []).map((id) => ({
+        id,
+        color: (this.pileB.find((k) => k.id === id) || {}).color || '#255FFF',
+        ref: (el) => { const b = this.pileB.find((k) => k.id === id); if (b && el) b.el = el; },
+        grab: (e) => { const b = this.pileB.find((k) => k.id === id); if (!b) return; this.pgrab = b; this.pos = { x: e.clientX, y: e.clientY }; if (e.preventDefault) e.preventDefault(); }
+      })),
+      rootClass: (this.state.ball || this.state.expLock) ? 'free' : 'cur',
+      ballClass: this.state.ball ? 'ballp' : 'ballc',
+      grabBall: (e) => {
+        if (this.phase === 'cursor') return;
+        this.grab = true; this.pos = { x: e.clientX, y: e.clientY };
+        if (e.preventDefault) e.preventDefault();
+      },
+      enterProjects: () => {},
+      leaveProjects: () => {},
+      hover0: () => { if (this.phase === 'cards' && this.hoverIdx !== 0) { this.hoverIdx = 0; this.kick = 380; } },
+      hover1: () => { if (this.phase === 'cards' && this.hoverIdx !== 1) { this.hoverIdx = 1; this.kick = 380; } },
+      hover2: () => { if (this.phase === 'cards' && this.hoverIdx !== 2) { this.hoverIdx = 2; this.kick = 380; } },
+      hover3: () => { if (this.phase === 'cards' && this.hoverIdx !== 3) { this.hoverIdx = 3; this.kick = 380; } },
+      cursorColor: this.state.ci > 0 ? this.pal[this.state.ci % this.pal.length] : (this.state.ball || this.state.sec === 'hero' || this.state.sec === 'story' || this.state.sec === 'projects' || this.state.sec === 'exp') ? '#255FFF' : '#C1243B'
+    };
+  }
+}
+</script>
+<template id="v-mobile">
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;600;700&amp;family=Lacquer&amp;family=Inter:ital,wght@0,300;0,400;0,600;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0D0D0D}
+a{color:#FFFFFF}a:hover{color:#C9C9C9}
+.mm{font-family:'Martian Mono',ui-monospace,monospace;font-weight:700;text-transform:uppercase;line-height:1;color:#FFFFFF;margin:0}
+.h{font-size:8.2051cqw;letter-spacing:-0.4103cqw;text-align:center;text-wrap:balance}
+.hw{font-family:'Lacquer',cursive;font-size:4.1026cqw;line-height:4.3590cqw;letter-spacing:-0.1231cqw;color:#FFFFFF;text-wrap:balance}
+.it{font-family:'Inter',sans-serif;font-style:italic;font-size:3.8462cqw;letter-spacing:-0.1154cqw;line-height:1.3;color:#FFFFFF}
+.wd{display:inline-block}.lt{visibility:hidden}
+#hikaye .lt,#top .lt{visibility:visible}
+.btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:11.2821cqw;min-width:35.8974cqw;padding:2.5641cqw 4.6154cqw;border:1px solid #FFFFFF;font-family:'Inter',sans-serif;font-size:4.1026cqw;letter-spacing:-0.1231cqw;line-height:1.2;color:#FFFFFF;text-decoration:none;white-space:nowrap;transition:background .2s ease,color .2s ease}
+.btn:active{background:#FFFFFF;color:#0D0D0D}
+.lnk{display:inline-flex;align-items:center;min-height:11.2821cqw;box-sizing:border-box;padding:0 1.0256cqw;font-family:'Inter',sans-serif;font-size:3.8462cqw;letter-spacing:-0.1154cqw;line-height:1.2;color:#FFFFFF;text-decoration:underline;text-underline-offset:1.5385cqw;text-decoration-thickness:1px;white-space:nowrap}
+.sec{position:relative;padding:16.4103cqw 10.2564cqw;scroll-margin-top:14.3590cqw}
+.menu-btn{display:flex;align-items:center;gap:2.0513cqw;min-height:11.2821cqw;padding:0 1.0256cqw;background:none;border:0;font-family:'Martian Mono',monospace;font-weight:700;font-size:3.3333cqw;letter-spacing:-0.1667cqw;text-transform:uppercase;color:#FFFFFF;cursor:pointer}
+.menu-btn i{width:2.0513cqw;height:2.0513cqw;border-radius:50%;background:#D11F3F}
+.ov{position:fixed;inset:0;z-index:60;background:#0D0D0D;display:flex;flex-direction:column;padding:4.1026cqw 5.1282cqw 8.2051cqw;box-sizing:border-box;transform:translateY(-100%);visibility:hidden;transition:transform .45s cubic-bezier(.6,0,.2,1),visibility 0s linear .45s}
+.ov.open{transform:none;visibility:visible;transition:transform .45s cubic-bezier(.6,0,.2,1)}
+.ov nav{display:flex;flex-direction:column;gap:2.0513cqw;margin-top:18.4615cqw}
+.ov nav a{display:flex;align-items:center;gap:3.5897cqw;min-height:16.4103cqw;font-family:'Martian Mono',monospace;font-weight:700;font-size:10.2564cqw;letter-spacing:-0.5128cqw;text-transform:uppercase;color:#FFFFFF;text-decoration:none}
+.ov nav a i{width:3.0769cqw;height:3.0769cqw;border-radius:50%;background:transparent}
+.ov nav a:active i{background:#D11F3F}
+.ov .meta{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end}
+.xr{display:flex;justify-content:space-between;align-items:flex-start;gap:3.0769cqw;padding:4.6154cqw 0;border-top:1px solid rgba(255,255,255,.15);transition:opacity .3s ease}
+.xr:last-child{border-bottom:1px solid rgba(255,255,255,.15)}
+.xr b{display:block;font-family:'Martian Mono',monospace;font-weight:600;font-size:3.8462cqw;letter-spacing:-0.1154cqw;line-height:1.25}
+.xr span{display:block;margin-top:1.0256cqw}
+.xr .yr{flex:none;font-family:'Martian Mono',monospace;font-weight:600;font-size:3.8462cqw;letter-spacing:-0.1154cqw;line-height:1.25;text-align:right}
+.card{display:flex;flex-direction:column;gap:4.1026cqw;color:#FFFFFF;text-decoration:none}
+.card .pi{width:100%;height:33.5897cqw;overflow:hidden}
+.card .pi img{width:100%;height:100%;object-fit:cover;display:block}
+.card h3{margin:0;font-family:'Martian Mono',monospace;font-weight:600;font-size:4.3590cqw;letter-spacing:-0.1308cqw;line-height:1.2}
+.card .see{align-self:flex-start;font-family:'Inter',sans-serif;font-size:3.8462cqw;text-decoration:underline;text-underline-offset:1.5385cqw;min-height:8.2051cqw;display:inline-flex;align-items:center}
+.pile{position:relative;height:102.5641cqw;margin-top:6.1538cqw;touch-action:pan-y;-webkit-tap-highlight-color:transparent}
+.pc2{position:absolute;left:50%;top:50%;width:53.8462cqw;padding:2.3077cqw;box-sizing:border-box;background:#FFFFFF;box-shadow:0 0 1.0256cqw rgba(0,0,0,.25);transition:transform .55s cubic-bezier(.3,1.2,.4,1);cursor:pointer;-webkit-user-select:none;user-select:none}
+.pc2 img{width:100%;aspect-ratio:250 / 350;object-fit:cover;display:block;pointer-events:none}
+@media (prefers-reduced-motion: reduce){.ov,.ov.open,.pc2,.xr{transition:none}}
+</style>
+</helmet>
+<div ref="{{ setRoot }}" style="position: relative; container-type: inline-size; width: 100%; background: #0D0D0D; color: #FFFFFF; overflow-x: clip">
+<header style="position: sticky; top: 0; z-index: 40; height: 16.4103cqw; box-sizing: border-box; padding: 0 9.2308cqw 0 10.2564cqw; display: flex; align-items: center; justify-content: space-between; background: linear-gradient(180deg, #0D0D0D 55%, rgba(13,13,13,0) 100%)">
+<a href="#top" onClick="{{ goTop }}" style="display: flex; flex-direction: column; gap: 0.5128cqw; text-decoration: none"><span class="mm" style="font-size: 3.8462cqw; letter-spacing: -0.1923cqw">umay kaya</span><span class="it" style="font-size: 3.3333cqw">Product Designer</span></a>
+<button type="button" class="menu-btn" onClick="{{ openMenu }}" aria-expanded="{{ menuOpen }}" aria-controls="mmenu"><i></i>menu</button>
+</header>
+<div id="mmenu" class="{{ ovCls }}" role="dialog" aria-modal="true" aria-label="Menü">
+<div style="display: flex; justify-content: space-between; align-items: center; height: 8.2051cqw"><span class="mm" style="font-size: 3.8462cqw; letter-spacing: -0.1923cqw">umay kaya</span><button type="button" class="menu-btn" onClick="{{ closeMenu }}">close</button></div>
+<nav aria-label="Ana menü"><a href="#hikaye" onClick="{{ goAbout }}"><i></i>about</a><a href="#musteriler" onClick="{{ goClients }}"><i></i>clients</a><a href="#isler" onClick="{{ goWorks }}"><i></i>works</a><a href="#iletisim" onClick="{{ goContact }}"><i></i>contact</a></nav>
+<div class="meta"><p class="it" style="margin: 0; font-size: 3.5897cqw">Located in Istanbul, Turkey.</p><div style="display: flex; gap: 3.0769cqw"><a href="https://www.linkedin.com/in/umaykaya/" target="_blank" rel="noopener" class="lnk">linkedin</a><a href="#iletisim" class="lnk">resume</a></div></div>
+</div>
+<section id="top" data-seq="hero" class="sec" aria-label="Giriş" style="height: 187.1795cqw; padding: 0; box-sizing: border-box">
+<h1 class="mm h" style="position: absolute; left: 0; right: 0; top: 10.2564cqw; font-size: 9.2308cqw; letter-spacing: -0.4615cqw">paınfully<br>observant</h1>
+<div style="position: absolute; left: 11.5385cqw; top: 43.5897cqw; width: 76.9231cqw; height: 64.1026cqw; overflow: hidden"><img src="images/bfe36bbf32dec0ddac824b22ae0b2699.jpg" alt="Umay Kaya göz kırpıp zafer işareti yapıyor" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+
+<div class="hw" style="position: absolute; left: 208px; top: 124px; width: 38.4615cqw; transform: rotate(2.98deg); text-align: center"><span class="wd" data-n="n88"><span class="lt">Y</span><span class="lt">e</span><span class="lt">s</span><span class="lt">,</span></span> <span class="wd" data-n="n88"><span class="lt">I</span></span> <span class="wd" data-n="n88"><span class="lt">n</span><span class="lt">o</span><span class="lt">t</span><span class="lt">i</span><span class="lt">c</span><span class="lt">e</span></span> <span class="wd" data-n="n88"><span class="lt">2</span></span> <span class="wd" data-n="n88"><span class="lt">p</span><span class="lt">x</span></span> <span class="wd" data-n="n88"><span class="lt">m</span><span class="lt">i</span><span class="lt">s</span><span class="lt">a</span><span class="lt">l</span><span class="lt">i</span><span class="lt">g</span><span class="lt">n</span><span class="lt">m</span><span class="lt">e</span><span class="lt">n</span><span class="lt">t</span><span class="lt">s</span><span class="lt">.</span></span> <span class="wd" data-n="n88"><span class="lt">N</span><span class="lt">o</span><span class="lt">,</span></span> <span class="wd" data-n="n88"><span class="lt">i</span><span class="lt">t</span><span class="lt">’</span><span class="lt">s</span></span> <span class="wd" data-n="n88"><span class="lt">n</span><span class="lt">o</span><span class="lt">t</span></span> <span class="wd" data-n="n88"><span class="lt">a</span></span> <span class="wd" data-n="n88"><span class="lt">f</span><span class="lt">l</span><span class="lt">e</span><span class="lt">x</span><span class="lt">.</span></span><svg data-draw="1" data-id="v341" aria-hidden="true" viewBox="0 0 291 20" fill="none" style="position: absolute; left: -145px; top: -5px; width: 210px; height: 2.5641cqw; overflow: visible"><path d="M1 17.6208C3.61483 14.9918 10.0217 8.2552 13.2677 8.54089C15.6507 8.75062 16.7684 15.0361 20.0523 15.7839C28.2843 17.6584 34.8823 7.59583 39.3933 6.9273C47.2546 5.76226 49.0056 18.2304 51.6396 18.7703C62.5234 21.0011 64.5535 5.16229 66.1876 4.71561C68.6926 4.0309 70.7825 11.3073 75.3942 14.7876C87.747 24.1096 102.108 2.50029 104.429 4.61095C106.464 6.46135 106.185 12.7156 106.884 15.1647C107.582 17.6139 108.23 16.7896 109.852 14.3996C111.474 12.0095 114.05 8.07861 116.437 4.90546C118.825 1.73231 120.946 -0.563976 123.583 2.31506C126.221 5.19411 129.31 13.3181 134.672 13.5464C140.034 13.7747 147.576 5.86123 151.931 4.24408C157.781 2.07183 158.654 14.149 159.964 16.1869C162.346 19.89 172.083 9.58525 178.469 5.20014C179.97 4.1696 182.101 2.79975 183.535 2.46015C185.618 1.96685 189.489 9.55206 196.411 14.9941C199.396 17.3412 204.448 7.3503 207.281 5.50607C211.036 3.06096 213.397 12.3972 214.794 14.7717C215.963 16.7589 227.254 9.63604 237.044 6.50691C239.882 5.59995 241.024 14.4422 245.173 13.947C249.323 13.4518 255.346 6.75452 258.753 3.7619C262.159 0.769277 262.767 1.68426 264.098 4.1948C267.564 10.7323 270.484 16.3669 272.344 18.0244C273.809 19.3306 278.304 12.5309 283.464 7.26519C285.494 6.00097 286.331 7.59526 287.206 8.19916C288.082 8.80306 288.97 8.36825 289.886 7.46961" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path></svg></div>
+<div class="hw" style="position: absolute; left: 12px; top: 293px; width: 38.4615cqw; transform: rotate(-7.61deg); text-align: left"><span class="wd" data-n="n86"><span class="lt">b</span><span class="lt">t</span><span class="lt">w</span></span> <span class="wd" data-n="n86"><span class="lt">t</span><span class="lt">h</span><span class="lt">i</span><span class="lt">s</span></span> <span class="wd" data-n="n86"><span class="lt">i</span><span class="lt">s</span></span> <span class="wd" data-n="n86"><span class="lt">a</span><span class="lt">i</span><span class="lt">.</span></span><br><span class="wd" data-n="n86"><span class="lt">i</span><span class="lt">’</span><span class="lt">m</span></span> <span class="wd" data-n="n86"><span class="lt">c</span><span class="lt">h</span><span class="lt">a</span><span class="lt">n</span><span class="lt">d</span><span class="lt">l</span><span class="lt">e</span><span class="lt">r</span></span> <span class="wd" data-n="n86"><span class="lt">b</span><span class="lt">i</span><span class="lt">n</span><span class="lt">g</span></span> <span class="wd" data-n="n86"><span class="lt">a</span><span class="lt">r</span><span class="lt">o</span><span class="lt">u</span><span class="lt">n</span><span class="lt">d</span></span> <span class="wd" data-n="n86"><span class="lt">c</span><span class="lt">a</span><span class="lt">m</span><span class="lt">e</span><span class="lt">r</span><span class="lt">a</span><span class="lt">s</span><span class="lt">.</span></span></div>
+<p class="mm h" style="position: absolute; left: 0; right: 0; top: 114.3590cqw; font-size: 9.2308cqw; letter-spacing: -0.4615cqw">Recoverıng<br>perfectıonıst</p>
+<svg data-draw="1" data-id="q89" aria-hidden="true" viewBox="481 713 449 25" fill="none" style="position: absolute; left: 65px; top: 112.8205cqw; width: 272px; height: 5.3846cqw; overflow: visible"><g transform="translate(481.07 713.36)"><path d="M10.227 1.00012C8.6867 3.5312 7.14645 6.06228 5.60069 8.64955C4.05494 11.2368 2.55036 13.8036 1.00018 16.6273" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path></g><g transform="translate(492.59 715.43)"><path d="M5.36182 1.00012C5.48007 1.96648 5.05475 3.70486 4.09325 6.00856C3.16846 7.9198 2.4158 9.56425 1.93894 11.3145C1.75158 12.294 1.67512 13.4591 1.00018 16.9393" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path></g><g transform="translate(894.42 718.49)"><path d="M1.00006 1.00006C1.96642 2.313 2.93277 3.62594 6.06208 6.18863C9.19138 8.75133 14.4544 12.524 20.7788 16.9485" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path></g><g transform="translate(904.66 714.63)"><path d="M1.00012 1.00012C2.16627 2.80439 5.27465 6.08452 10.1373 10.4055C12.4923 12.3759 14.6187 13.8948 16.8094 15.7042C19.0001 17.5136 21.1907 19.5677 23.4477 21.6839" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"></path></g></svg>
+<div class="hw" style="position: absolute; left: 60px; top: 525px; width: 69.2308cqw; transform: rotate(0.24deg); text-align: center"><span class="wd" data-n="n89"><span class="lt">R</span><span class="lt">e</span><span class="lt">l</span><span class="lt">a</span><span class="lt">p</span><span class="lt">s</span><span class="lt">e</span><span class="lt">d</span></span> <span class="wd" data-n="n89"><span class="lt">m</span><span class="lt">u</span><span class="lt">l</span><span class="lt">t</span><span class="lt">ı</span><span class="lt">p</span><span class="lt">l</span><span class="lt">e</span></span> <span class="wd" data-n="n89"><span class="lt">t</span><span class="lt">ı</span><span class="lt">m</span><span class="lt">e</span><span class="lt">s</span></span> <span class="wd" data-n="n89"><span class="lt">w</span><span class="lt">h</span><span class="lt">i</span><span class="lt">l</span><span class="lt">e</span></span> <span class="wd" data-n="n89"><span class="lt">m</span><span class="lt">a</span><span class="lt">k</span><span class="lt">i</span><span class="lt">n</span><span class="lt">g</span></span> <span class="wd" data-n="n89"><span class="lt">t</span><span class="lt">h</span><span class="lt">i</span><span class="lt">s</span></span> <span class="wd" data-n="n89"><span class="lt">p</span><span class="lt">o</span><span class="lt">r</span><span class="lt">t</span><span class="lt">f</span><span class="lt">o</span><span class="lt">l</span><span class="lt">i</span><span class="lt">o</span><span class="lt">.</span></span></div>
+<a href="#iletisim" onClick="{{ goContact }}" class="btn" style="position: absolute; left: 50%; top: 152.8205cqw; transform: translateX(-50%)">get in touch</a>
+
+</section>
+
+<section id="deneyim" class="sec" aria-label="Deneyim" style="padding-top: 10.2564cqw">
+<div ref="{{ setExp }}"><div class="xr" data-xr="1"><div><b>Software Engineering</b><span class="it" style="font-size: 3.3333cqw; opacity: .8">Bahcesehir University</span></div><p class="yr" style="margin: 0">2018</p></div><div class="xr" data-xr="1"><div><b>First steps into UX</b><span class="it" style="font-size: 3.3333cqw; opacity: .8">Fell in love with it.</span></div><p class="yr" style="margin: 0">2019</p></div><div class="xr" data-xr="1"><div><b>UX Engineer / Working Student</b><span class="it" style="font-size: 3.3333cqw; opacity: .8">Siemens Advanta, Istanbul / Turkey</span></div><p class="yr" style="margin: 0">2021-2023</p></div><div class="xr" data-xr="1"><div><b>Graduated</b></div><p class="yr" style="margin: 0">2023</p></div><div class="xr" data-xr="1"><div><b>School of UX Program</b><span class="it" style="font-size: 3.3333cqw; opacity: .8">Userspots &amp; Brick Institute</span></div><p class="yr" style="margin: 0">2023-2024</p></div><div class="xr" data-xr="1"><div><b>Product Designer</b><span class="it" style="font-size: 3.3333cqw; opacity: .8">Userspots</span></div><p class="yr" style="margin: 0">2024-...</p></div></div>
+</section>
+<section id="musteriler" data-seq="clients" class="sec" aria-label="Müşterilerim" style="background: #0F0F0F; padding-top: 28.2051cqw">
+<div class="hw" style="position: absolute; left: 10.2564cqw; top: 8.2051cqw; width: 79.4872cqw; transform: rotate(-3.59deg); text-align: center"><span class="wd" data-n="n135"><span class="lt">f</span><span class="lt">r</span><span class="lt">o</span><span class="lt">m</span></span> <span class="wd" data-n="n135"><span class="lt">f</span><span class="lt">a</span><span class="lt">s</span><span class="lt">t</span><span class="lt">-</span><span class="lt">m</span><span class="lt">o</span><span class="lt">v</span><span class="lt">ı</span><span class="lt">n</span><span class="lt">g</span></span> <span class="wd" data-n="n135"><span class="lt">s</span><span class="lt">t</span><span class="lt">a</span><span class="lt">r</span><span class="lt">t</span></span> <span class="wd" data-n="n135"><span class="lt">u</span><span class="lt">p</span><span class="lt">s</span></span> <span class="wd" data-n="n135"><span class="lt">t</span><span class="lt">o</span></span><br><span class="wd" data-n="n135"><span class="lt">m</span><span class="lt">a</span><span class="lt">t</span><span class="lt">u</span><span class="lt">r</span><span class="lt">e</span></span> <span class="wd" data-n="n135"><span class="lt">&amp;</span></span> <span class="wd" data-n="n135"><span class="lt">h</span><span class="lt">ı</span><span class="lt">g</span><span class="lt">h</span></span> <span class="wd" data-n="n135"><span class="lt">c</span><span class="lt">o</span><span class="lt">m</span><span class="lt">p</span><span class="lt">l</span><span class="lt">e</span><span class="lt">x</span><span class="lt">ı</span><span class="lt">t</span><span class="lt">ı</span><span class="lt">y</span></span> <span class="wd" data-n="n135"><span class="lt">s</span><span class="lt">y</span><span class="lt">s</span><span class="lt">t</span><span class="lt">e</span><span class="lt">m</span><span class="lt">s</span></span></div>
+<h2 class="mm h">some of my<br>clıents</h2>
+<p class="it" style="margin: 3.0769cqw 0 0; text-align: center">miss you guys. fly safe.</p>
+<div style="display: flex; flex-direction: column; gap: 4.1026cqw; margin-top: 9.2308cqw"><div style="width: 100%; aspect-ratio: 567.085 / 198.59; overflow: hidden"><img src="images/be61fab21a360dbb87320a7a55854544.png" alt="Müşteri logoları: infina, i-frame, Tofaş, Easyapp, odarama, Türk Telekom, Navlungo, parkpalet" style="display: block; width: 200%; max-width: none; height: auto; aspect-ratio: 1134.17 / 198.59; mix-blend-mode: exclusion"></div><div style="width: 100%; aspect-ratio: 567.085 / 198.59; overflow: hidden"><img src="images/be61fab21a360dbb87320a7a55854544.png" alt="" aria-hidden="true" style="display: block; width: 200%; max-width: none; height: auto; aspect-ratio: 1134.17 / 198.59; margin-left: -100%; mix-blend-mode: exclusion"></div></div>
+<div style="position: relative; height: 23.0769cqw; margin-top: 6.1538cqw"><div class="hw" style="position: absolute; left: 0.0000cqw; top: 0.0000cqw; width: 100%; transform: rotate(0deg); text-align: center"><span class="wd" data-n="n136"><span class="lt">c</span><span class="lt">r</span><span class="lt">e</span><span class="lt">a</span><span class="lt">t</span><span class="lt">e</span><span class="lt">d</span></span> <span class="wd" data-n="n136"><span class="lt">f</span><span class="lt">l</span><span class="lt">o</span><span class="lt">w</span><span class="lt">s</span><span class="lt">,</span></span> <span class="wd" data-n="n136"><span class="lt">r</span><span class="lt">e</span><span class="lt">s</span><span class="lt">e</span><span class="lt">a</span><span class="lt">r</span><span class="lt">c</span><span class="lt">h</span><span class="lt">e</span><span class="lt">d</span></span> <span class="wd" data-n="n136"><span class="lt">u</span><span class="lt">s</span><span class="lt">e</span><span class="lt">r</span><span class="lt">s</span><span class="lt">,</span></span> <span class="wd" data-n="n136"><span class="lt">d</span><span class="lt">e</span><span class="lt">s</span><span class="lt">ı</span><span class="lt">g</span><span class="lt">n</span><span class="lt">e</span><span class="lt">d</span></span> <span class="wd" data-n="n136"><span class="lt">s</span><span class="lt">c</span><span class="lt">r</span><span class="lt">e</span><span class="lt">e</span><span class="lt">n</span><span class="lt">s</span><span class="lt">,</span></span> <span class="wd" data-n="n136"><span class="lt">b</span><span class="lt">u</span><span class="lt">ı</span><span class="lt">l</span><span class="lt">t</span></span> <span class="wd" data-n="n136"><span class="lt">w</span><span class="lt">e</span><span class="lt">b</span><span class="lt">s</span><span class="lt">ı</span><span class="lt">t</span><span class="lt">e</span><span class="lt">s</span><span class="lt">,</span></span> <span class="wd" data-n="n136"><span class="lt">s</span><span class="lt">t</span><span class="lt">o</span><span class="lt">p</span><span class="lt">p</span><span class="lt">e</span><span class="lt">d</span></span> <span class="wd" data-n="n136"><span class="lt">p</span><span class="lt">a</span><span class="lt">n</span><span class="lt">d</span><span class="lt">e</span><span class="lt">m</span><span class="lt">ı</span><span class="lt">c</span><span class="lt">s</span><span class="lt">,</span></span> <span class="wd" data-n="n136"><span class="lt">s</span><span class="lt">a</span><span class="lt">v</span><span class="lt">e</span><span class="lt">d</span></span> <span class="wd" data-n="n136"><span class="lt">t</span><span class="lt">h</span><span class="lt">e</span></span> <span class="wd" data-n="n136"><span class="lt">e</span><span class="lt">a</span><span class="lt">r</span><span class="lt">t</span><span class="lt">h</span><span class="lt">.</span><span class="lt">.</span><span class="lt">.</span></span></div></div>
+</section>
+<section id="isler" class="sec" aria-label="Projeler" style="background: #0F0F0F">
+<h2 class="mm h" style="margin-bottom: 9.2308cqw">thıngs out ın the wıld</h2>
+<div style="display: flex; flex-direction: column; gap: 12.3077cqw"><a href="infina.html" onClick="{{ toProject }}" class="card"><div class="pi" style="background: #2B2B2B"><img src="images/930648742846e667592f8a2e48617264.jpg" alt="Infina Foundation menüsünde marka seçimi ve aynı ekranın yeşil ve kırmızı markada görünümü" loading="lazy"></div><div style="display: flex; flex-direction: column; gap: 2.0513cqw"><h3>Infina Design System</h3><p class="it" style="margin: 0; font-size: 3.5897cqw; text-wrap: pretty">Eight financial products, eight teams, no shared rules. I built one system for all of them, and production is now 80% faster.</p></div><span class="see">see more</span></a><a href="iframe.html" onClick="{{ toProject }}" class="card"><div class="pi" style="background: #0D0D0D"><img src="images/f3d5050ef4d43bb6d9f6e16ab87aa14c.jpg" alt="Yeniden tasarlanan i-Frame portal ekranları: menü, nesne düzenleyici, tablo ve sorgu paneli" loading="lazy"></div><div style="display: flex; flex-direction: column; gap: 2.0513cqw"><h3>i-Frame UI/UX Redesign</h3><p class="it" style="margin: 0; font-size: 3.5897cqw; text-wrap: pretty">A database portal only developers could use. I redesigned it so anyone can build their own database, without writing a line of code.</p></div><span class="see">see more</span></a><a href="easyapp.html" onClick="{{ toProject }}" class="card"><div class="pi" style="background: #222222"><img src="images/f04ec9df2a35ba1ee99252089c1cd2e0.jpg" alt="easyapp tanıtım görselleri: logo ve mini uygulama ekranları" loading="lazy"></div><div style="display: flex; flex-direction: column; gap: 2.0513cqw"><h3>Easyapp Mobile App</h3><p class="it" style="margin: 0; font-size: 3.5897cqw; text-wrap: pretty">An AI app builder that first-timers gave up on. I turned it into a guided path, so people who’ve never built an app finish and publish theirs.</p></div><span class="see">see more</span></a><a href="odarama.html" onClick="{{ toProject }}" class="card"><div class="pi" style="background: #222222"><img src="images/ad58b6e2ebeda7586b30c01d8910cec1.jpg" alt="Odarama ana sayfası, mobil keşfet ekranı ve logo" loading="lazy"></div><div style="display: flex; flex-direction: column; gap: 2.0513cqw"><h3>Odarama UI/UX Redesign</h3><p class="it" style="margin: 0; font-size: 3.5897cqw; text-wrap: pretty">A one-of-a-kind venue platform where every booking was a phone call. I redesigned it into an online booking experience people can trust.</p></div><span class="see">see more</span></a></div>
+</section>
+<section id="ekstra" class="sec" aria-label="Unbriefed creations" style="background: #0F0F0F">
+<h2 class="mm h">unbrıefed creatıons</h2>
+<div class="pile" ref="{{ setPile }}" onClick="{{ shuffle }}" role="button" tabindex="0" aria-label="Sıradaki resmi göster">
+<div class="pc2" data-pc="0" data-rot="-9.49" style="z-index: 1; transform: translate(-50%, -50%) rotate(-9.49deg)"><img src="images/3390fb254a348d1fcaf79ba9b6f95a06.jpg" alt="Pembe fonda uzun saçlı, alnında taş olan bir kadın portresi, yağlı pastel" loading="lazy"></div><div class="pc2" data-pc="1" data-rot="-7.59" style="z-index: 2; transform: translate(-50%, -50%) rotate(-7.59deg)"><img src="images/ca80001a07c459059598595084847488.jpg" alt="Sarı fonda yan yatmış bir yüz, yağlı pastel" loading="lazy"></div><div class="pc2" data-pc="2" data-rot="3.83" style="z-index: 3; transform: translate(-50%, -50%) rotate(3.83deg)"><img src="images/3b5614cf2254d5e68ed93597249bb8be.jpg" alt="Suya atlayan üç kişi ve bir köpek, yağlı pastel" loading="lazy"></div><div class="pc2" data-pc="3" data-rot="-5.12" style="z-index: 4; transform: translate(-50%, -50%) rotate(-5.12deg)"><img src="images/9768121805c1bb788aef17ea317232ff.jpg" alt="Turuncu saçlı bir kadın ve siyah kedi, yağlı pastel" loading="lazy"></div><div class="pc2" data-pc="4" data-rot="4.06" style="z-index: 5; transform: translate(-50%, -50%) rotate(4.06deg)"><img src="images/67ae67d3f978258fa980f7b37403c6f0.jpg" alt="Bir duvarda oturan üç arkadaş, yağlı pastel" loading="lazy"></div><div class="pc2" data-pc="5" data-rot="4.65" style="z-index: 6; transform: translate(-50%, -50%) rotate(4.65deg)"><img src="images/471046cea712b6f3bcf27d475fefc3f8.jpg" alt="Kırmızı fonda baş aşağı bir yüz, yağlı pastel" loading="lazy"></div><div class="pc2" data-pc="6" data-rot="-4.78" style="z-index: 7; transform: translate(-50%, -50%) rotate(-4.78deg)"><img src="images/6c11bb6d56b24947204dc9e1e45a58b1.jpg" alt="Çizgili gömlekli, kitap okuyan bir kadın, yağlı pastel" loading="lazy"></div><div class="pc2" data-pc="7" data-rot="-6.24" style="z-index: 8; transform: translate(-50%, -50%) rotate(-6.24deg)"><img src="images/1625f9b9802d5884e7b6fd77088492cf.jpg" alt="Kulaklıkla mikrofona şarkı söyleyen bir kadın, yağlı pastel" loading="lazy"></div><div class="pc2" data-pc="8" data-rot="2.72" style="z-index: 9; transform: translate(-50%, -50%) rotate(2.72deg)"><img src="images/645ecb34c79889d61046e86e8d51e8d0.jpg" alt="Kırmızı elbiseli bir kadın ve beyaz kedi, yağlı pastel" loading="lazy"></div>
+<div style="position: absolute; right: -4.1026cqw; bottom: -7.1795cqw; width: 38.4615cqw; height: 40.5128cqw; transform: rotate(8deg); overflow: hidden; pointer-events: none; z-index: 20"><img src="images/0c8e0e245ebf4f2981d9ffe1a9b818ff.webp" alt="Ekibim: iki kedi" style="position: absolute; left: 0; top: -18.4%; width: 100%; height: 126.88%; object-fit: cover"></div>
+</div>
+<p class="hw" style="margin: 5.1282cqw 0 0; text-align: center; transform: rotate(-2deg)">tap to shuffle</p>
+</section>
+<footer id="iletisim" class="sec" style="padding-top: 22.5641cqw; padding-bottom: 10.2564cqw; text-align: center">
+<h2 class="mm h">start a thread</h2>
+<p class="it" style="margin: 4.1026cqw auto 0; width: 76.9231cqw; font-size: 4.3590cqw; text-wrap: balance">Whether you have an open role, a project in mind, or just want to talk.</p>
+<a href="mailto:umaykaya.dev@gmail.com" class="btn" style="margin-top: 8.2051cqw">get in touch</a>
+<div style="display: flex; justify-content: center; gap: 6.1538cqw; margin-top: 10.2564cqw"><a href="https://www.linkedin.com/in/umaykaya/" target="_blank" rel="noopener" class="lnk">linkedin</a><a href="#iletisim" class="lnk">resume</a></div>
+<div class="it" style="margin-top: 10.2564cqw; font-size: 3.3333cqw; opacity: .8"><p style="margin: 0">Located in Istanbul, Turkey.</p><p style="margin: 0.7692cqw 0 0">2026</p></div>
+</footer>
+</div>
+</template>
+<script type="text/plain" id="js-mobile">class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { menu: false }; this.order = [0, 1, 2, 3, 4, 5, 6, 7, 8]; }
+  componentDidMount() {
+    this.alive = true; this.started = {}; this.inView = {};
+    this.reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.seqs = {"hero": [[["d", "v341"], ["t", "n88"], ["k"]], [["w", 600], ["d", "q89"], ["t", "n89"], ["k"]], [["w", 1000], ["t", "n86"]], [["w", 2000], ["t", "n87"]]], "story": [[["w", 600], ["d", "a114"], ["t", "n96"]], [["h", 2], ["d", "v29"], ["t", "n97"], ["t", "n98"], ["d", "sk99"]]], "clients": [[["t", "n135"]], [["t", "n136"]]]};
+    if (this.root) {
+      this.root.querySelectorAll('svg[data-draw] path').forEach((p) => {
+        const L = p.getTotalLength ? p.getTotalLength() : 0;
+        p.setAttribute('data-len', String(L));
+        if (this.reduced || !L) return;
+        p.style.strokeDasharray = L + ' ' + L; p.style.strokeDashoffset = String(L);
+      });
+      if (this.reduced) this.root.querySelectorAll('.lt').forEach((l) => { l.style.visibility = 'visible'; });
+    }
+    let ret = null;
+    try { ret = sessionStorage.getItem('uk-return'); sessionStorage.removeItem('uk-return'); } catch (e) {}
+    if (!ret) { const h = (window.location && window.location.hash || '').slice(1); if (['hikaye', 'deneyim', 'musteriler', 'isler', 'ekstra', 'iletisim'].indexOf(h) >= 0) ret = h; }
+    if (ret) { const go = () => this.jump(ret); go(); requestAnimationFrame(go); setTimeout(go, 120); }
+    const tick = () => {
+      if (!this.alive) return;
+      const vh = window.innerHeight || 800;
+      if (this.root) {
+        this.root.querySelectorAll('[data-seq]').forEach((el) => {
+          const r = el.getBoundingClientRect(), name = el.getAttribute('data-seq');
+          const vis = r.top < vh * 0.72 && r.bottom > vh * 0.2;
+          if (vis && !this.inView[name]) this.start(name);
+          this.inView[name] = vis;
+        });
+      }
+      if (this.exp) {
+        this.exp.querySelectorAll('[data-xr]').forEach((row) => {
+          const r = row.getBoundingClientRect(), c = r.top + r.height / 2, d = Math.abs(c - vh * 0.5) / vh;
+          row.style.opacity = this.reduced ? '1' : String(Math.max(0.3, Math.min(1, 1.25 - d * 2.2)));
+        });
+      }
+      this.raf = requestAnimationFrame(tick);
+    };
+    this.raf = requestAnimationFrame(tick);
+  }
+  componentWillUnmount() { this.alive = false; cancelAnimationFrame(this.raf); }
+  jump(id) {
+    const el = this.root && this.root.querySelector('#' + id);
+    if (el) window.scrollTo(0, el.getBoundingClientRect().top + (window.scrollY || 0));
+  }
+  go(id) {
+    return (e) => { if (e && e.preventDefault) e.preventDefault(); if (this.state.menu) this.setState({ menu: false }); setTimeout(() => this.jump(id), this.state.menu ? 60 : 0); };
+  }
+  start(name) {
+    if (this.reduced || !this.seqs[name] || this.started[name]) return;
+    this.started[name] = true; this.run(name);
+  }
+  paths(id) { const svg = this.root && this.root.querySelector('svg[data-id="' + id + '"]'); return svg ? Array.from(svg.querySelectorAll('path')) : []; }
+  chars(n) { return this.root ? Array.from(this.root.querySelectorAll('p[data-h="' + n + '"] .ch')) : []; }
+  words(id) { return this.root ? Array.from(this.root.querySelectorAll('.wd[data-n="' + id + '"]')) : []; }
+  headline(n) {
+    this.chars(1).forEach((c) => { c.style.visibility = n === 1 ? 'visible' : 'hidden'; c.style.background = ''; });
+    this.chars(2).forEach((c) => { c.style.visibility = n === 2 ? 'visible' : 'hidden'; c.style.background = ''; });
+  }
+  async eraseHeadline(n, words) {
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    const a = this.chars(n);
+    let cut = a.length, seen = 0;
+    for (let k = a.length - 1; k >= 0; k--) { if (a[k].textContent === ' ') { seen++; if (seen === words) { cut = k; break; } } }
+    for (let k = a.length - 1; k >= cut; k--) { if (!this.alive) return; a[k].style.visibility = 'hidden'; await wait(70 + Math.random() * 40); }
+    await wait(420);
+    for (let k = 0; k < cut; k++) { a[k].style.background = '#255FFF'; }
+    await wait(520);
+    a.forEach((c) => { c.style.visibility = 'hidden'; c.style.background = ''; });
+  }
+  async typeHeadline(n) {
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    for (const c of this.chars(n)) { if (!this.alive) return; c.style.visibility = 'visible'; await wait(c.textContent === ' ' ? 70 : 38 + Math.random() * 30); }
+  }
+  async run(name) {
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    const hide = (g) => {
+      g.forEach((st) => {
+        if (st[0] === 't') this.words(st[1]).forEach((w) => { w.querySelectorAll('.lt').forEach((l) => { l.style.visibility = 'hidden'; }); });
+        else if (st[0] === 'd') this.paths(st[1]).forEach((p) => { p.style.transition = 'none'; p.style.strokeDashoffset = p.getAttribute('data-len') || '0'; });
+      });
+    };
+    const write = async (id) => {
+      for (const w of this.words(id)) {
+        if (!this.alive) return;
+        for (const l of Array.from(w.querySelectorAll('.lt'))) { if (!this.alive) return; l.style.visibility = 'visible'; await wait(34 + Math.random() * 26); }
+        const last = w.textContent.slice(-1);
+        await wait(/[.!?]/.test(last) ? 220 : /[,]/.test(last) ? 130 : 45 + Math.random() * 40);
+      }
+      await wait(150);
+    };
+    const draw = async (id) => {
+      for (const p of this.paths(id)) {
+        if (!this.alive) return;
+        const L = parseFloat(p.getAttribute('data-len') || '0');
+        const dur = Math.round(Math.max(140, Math.min(1400, L * 1.6)));
+        p.style.transition = 'stroke-dashoffset ' + dur + 'ms cubic-bezier(.35,.05,.6,.95)';
+        p.getBoundingClientRect(); p.style.strokeDashoffset = '0';
+        await wait(dur + 40 + Math.random() * 60);
+      }
+      await wait(120);
+    };
+    let prev = null;
+    if (name === 'story') this.headline(1);
+    this.seqs[name].forEach((g) => hide(g));
+    await wait(150);
+    for (const g of this.seqs[name]) {
+      if (!this.alive) return;
+      const keep = g.some((st) => st[0] === 'k');
+      if (prev) { hide(prev); await wait(200); }
+      for (const st of g) {
+        if (!this.alive) return;
+        if (st[0] === 'k') continue;
+        if (st[0] === 'h') { await this.eraseHeadline(1, 2); await wait(350); await this.typeHeadline(2); await wait(500); }
+        else if (st[0] === 'w') await wait(st[1]); else if (st[0] === 't') await write(st[1]); else await draw(st[1]);
+      }
+      if (keep) { prev = null; continue; }
+      await wait(2200);
+      prev = g;
+    }
+    if (prev) hide(prev);
+    if (name === 'story' && this.alive) { await wait(600); await this.eraseHeadline(2, 2); await wait(350); await this.typeHeadline(1); }
+    this.started[name] = false;
+  }
+  shuffleOnce() {
+    if (!this.pile || this.busy) return;
+    const cards = Array.from(this.pile.querySelectorAll('.pc2'));
+    const top = this.order[this.order.length - 1], el = cards[top];
+    if (!el) return;
+    const rot = parseFloat(el.getAttribute('data-rot') || '0');
+    this.busy = true;
+    const dir = this.flip ? -1 : 1; this.flip = !this.flip;
+    el.style.transform = 'translate(calc(-50% + ' + (dir * 115) + 'cqw), -55%) rotate(' + (rot + dir * 24) + 'deg)';
+    setTimeout(() => {
+      if (!this.alive) return;
+      this.order.pop(); this.order.unshift(top);
+      this.order.forEach((k, z) => { if (cards[k]) cards[k].style.zIndex = String(z + 1); });
+      el.style.transform = 'translate(-50%, -50%) rotate(' + rot + 'deg)';
+      setTimeout(() => { this.busy = false; }, this.reduced ? 0 : 420);
+    }, this.reduced ? 0 : 380);
+  }
+  renderVals() {
+    const open = this.state.menu;
+    return {
+      setRoot: (el) => { this.root = el; }, setExp: (el) => { this.exp = el; }, setPile: (el) => { this.pile = el; },
+      menuOpen: open ? 'true' : 'false', ovCls: open ? 'ov open' : 'ov',
+      openMenu: () => this.setState({ menu: true }), closeMenu: () => this.setState({ menu: false }),
+      goTop: (e) => { if (e && e.preventDefault) e.preventDefault(); window.scrollTo(0, 0); },
+      goAbout: this.go('hikaye'), goClients: this.go('musteriler'), goWorks: this.go('isler'), goContact: this.go('iletisim'), goExp: this.go('deneyim'),
+      toProject: () => { try { sessionStorage.setItem('uk-return', 'isler'); } catch (e) {} },
+      shuffle: () => this.shuffleOnce()
+    };
+  }
+}
+</script>
+</body>
+</html>

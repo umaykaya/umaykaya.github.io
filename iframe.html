@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Umay Kaya — i-Frame Portal UI/UX redesign</title>
+<meta name="description" content="Umay Kaya, product designer in Istanbul. Design systems, UI/UX redesigns and case studies.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>html,body{margin:0;background:#0D0D0D}</style>
+<script src="dc.js" defer></script>
+</head>
+<body>
+<template id="v-desktop">
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;600;700&amp;family=Lacquer&amp;family=Inter:ital,wght@0,300;0,400;0,600;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0D0D0D}
+a{color:#FFFFFF}a:hover{color:#C9C9C9}
+.mm{font-family:'Martian Mono',ui-monospace,monospace;font-weight:700;text-transform:uppercase;line-height:1;color:#FFFFFF}
+.hw{font-family:'Lacquer',cursive;font-size:1.6667cqw;line-height:1.6667cqw;letter-spacing:-0.0500cqw;color:#FFFFFF}
+.wd{display:inline-block}.lt{visibility:hidden}
+.mi{display:flex;align-items:center;gap:0.6944cqw;padding:0.6944cqw;font-family:'Martian Mono',monospace;font-weight:700;font-size:1.25cqw;letter-spacing:-0.0625cqw;line-height:1;text-transform:uppercase;color:#FFFFFF;text-decoration:none}
+.mi .dot{width:0.7133cqw;height:0.7133cqw;border-radius:50%;background:transparent;transition:background .2s ease}
+.mi:hover .dot:first-child{background:#D11F3F}.mi:hover{color:#FFFFFF}
+.lnk{display:inline-block;padding:0.2778cqw;border-bottom:1px solid #FFFFFF;font-family:'Inter',sans-serif;font-weight:400;font-size:1.1111cqw;letter-spacing:-0.0333cqw;line-height:1.2;color:#FFFFFF;text-decoration:none;white-space:nowrap}
+.btn{display:inline-block;box-sizing:border-box;min-width:8.3333cqw;padding:0.8333cqw 1.1111cqw;border:1px solid #FFFFFF;font-family:'Inter',sans-serif;font-weight:400;font-size:1.3889cqw;letter-spacing:-0.0417cqw;line-height:1.2;color:#FFFFFF;text-align:center;text-decoration:none;white-space:nowrap;transition:background .2s ease,color .2s ease}
+.btn:hover{background:#FFFFFF;color:#0D0D0D}
+.it{font-family:'Inter',sans-serif;font-style:italic;font-size:1.6667cqw;letter-spacing:-0.0500cqw;color:#FFFFFF}
+.col{display:flex;flex-direction:column;gap:4.4444cqw}
+.sec{display:flex;flex-direction:column;gap:0.8333cqw;scroll-margin-top:9.0278cqw}
+.sec h2,.summary h2,.sub h3{margin:0;font-family:'Inter',sans-serif;font-weight:600;font-size:1.1111cqw;letter-spacing:-0.0333cqw;line-height:1.5278cqw;color:#FFFFFF}
+.bd{font-family:'Inter',sans-serif;font-weight:600;font-size:1.1111cqw;letter-spacing:-0.0333cqw;line-height:1.5278cqw;color:#FFFFFF;text-wrap:pretty}
+.bd p,.bd ul{margin:0 0 1.5278cqw;color:rgba(255,255,255,.6)}
+.bd .tight{margin-bottom:0}
+.bd > :last-child,.bd .bd > :last-child{margin-bottom:0}
+.bd ul{padding-left:1.6667cqw}
+.bd ul.it{font-size:1.1111cqw;letter-spacing:-0.0333cqw;font-style:italic;font-weight:400;color:rgba(255,255,255,.6)}
+.bd ul.it b{font-weight:700}
+.bd .rg{font-weight:400}
+.bd ul.spaced li{margin-bottom:1.5278cqw}.bd ul.spaced li:last-child{margin-bottom:0}
+.sub{display:flex;flex-direction:column;gap:0.8333cqw;padding:0.8333cqw 0 0.8333cqw 2.2222cqw;margin-bottom:0.8333cqw}
+.sub:last-child{margin-bottom:0}
+.sub .bd{color:#FFFFFF}
+.kpis{display:flex;gap:1.0417cqw;padding:1.6667cqw 0;margin:0 0 1.5278cqw}
+.kpi{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:0.8333cqw;padding:1.3889cqw 0.8333cqw}
+.kv{margin:0;font-family:'Inter',sans-serif;font-weight:600;font-size:1.6667cqw;letter-spacing:-0.0500cqw;line-height:1.5278cqw;color:#FFFFFF}
+.kc{margin:0;font-family:'Inter',sans-serif;font-weight:600;font-size:0.9722cqw;letter-spacing:-0.0292cqw;line-height:1.2;color:rgba(255,255,255,.6)}
+.sumwrap{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s cubic-bezier(.6,0,.2,1),margin .6s cubic-bezier(.6,0,.2,1);margin-bottom:-4.4444cqw}
+.sumwrap.open{grid-template-rows:1fr;margin-bottom:0}
+.sumwrap > .summary{overflow:hidden;min-height:0}
+.summary{border-left:1px solid #FFFFFF;padding:0 1.1111cqw;display:flex;flex-direction:column;gap:1.1111cqw;font-family:'Inter',sans-serif;font-size:1.1111cqw;letter-spacing:-0.0333cqw;line-height:1.2;color:#FFFFFF}
+.summary p{margin:0}
+.summary ul{margin:0;padding-left:1.6667cqw;color:rgba(255,255,255,.6)}
+.summary ul li{margin-bottom:1.2em}.summary ul li:last-child{margin-bottom:0}
+.summary b{font-weight:700}
+.sn{display:flex;align-items:center;gap:0.9028cqw;font-family:'Inter',sans-serif;font-weight:300;font-size:1.1111cqw;letter-spacing:-0.0333cqw;line-height:1.2;color:#FFFFFF;text-decoration:none;opacity:.4;transition:opacity .25s ease}
+.sn:hover{opacity:.8;color:#FFFFFF}
+.sn .dot{width:0.7133cqw;height:0.7133cqw;border-radius:50%;background:transparent;transition:background .25s ease;flex:none}
+.sn.on{opacity:1}.sn.on .dot{background:#C1243B}
+.sum{position:absolute;left:0;top:19.4444cqw;box-sizing:border-box;width:8.3333cqw;height:3.0556cqw;padding:0;border:1px solid #FFFFFF;background:#0D0D0D;color:#FFFFFF;cursor:pointer;font-family:'Inter',sans-serif;font-size:1.1111cqw;letter-spacing:-0.0333cqw;line-height:1.2;transition:background .2s ease,color .2s ease}
+.sum:hover{background:#FFFFFF;color:#0D0D0D}
+.sum.pre{visibility:hidden;opacity:0}
+.sum.live{transform-origin:50% 100%;will-change:transform;touch-action:none;cursor:grab}
+.sum.live:active{cursor:grabbing}
+.sum.done{display:none}
+.sum.loading{cursor:progress;background:#FFFFFF;color:#0D0D0D}
+.sum.loading .dots::after{content:'';display:inline-block;width:1.2em;text-align:left;animation:sumdots 1s steps(4,end) infinite}
+@keyframes sumdots{0%{content:''}25%{content:'.'}50%{content:'..'}75%{content:'...'}}
+@media (prefers-reduced-motion: reduce){.sum.loading .dots::after{animation:none;content:'...'}}
+@media (prefers-reduced-motion: reduce){.sumwrap{transition:none}}
+
+.sec{gap:0.8333cqw}
+.sec > h2{font-size:1.6667cqw;letter-spacing:-0.0500cqw;line-height:2.2222cqw;min-height:3.1944cqw;display:flex;align-items:center}
+.tx{margin:0;padding:0.8333cqw 0;font-family:'Inter',sans-serif;font-weight:400;font-size:1.1111cqw;letter-spacing:-0.0333cqw;line-height:1.5278cqw;color:rgba(255,255,255,.6);text-wrap:pretty}
+.tx + .tx{padding-top:0}
+.q{margin:0;font-family:'Inter',sans-serif;font-weight:400;font-size:1.1111cqw;letter-spacing:-0.0333cqw;line-height:1.5278cqw;color:#FFFFFF;text-wrap:pretty}
+.row{display:flex;gap:0.6944cqw;padding:1.6667cqw;align-items:flex-start;font-family:'Inter',sans-serif;font-size:1.1111cqw;letter-spacing:-0.0333cqw;line-height:1.5278cqw;text-wrap:pretty}
+.row.in{padding:1.6667cqw 0 1.6667cqw 1.6667cqw}
+.row.g16{gap:1.1111cqw}
+.rl{flex:none;width:12.8781cqw;margin:0;font-weight:500;color:#FFFFFF}
+.rl.b{font-weight:700}
+.rt{flex:1 1 0;min-width:0;margin:0;font-weight:400;color:rgba(255,255,255,.6)}
+.tags{display:flex;justify-content:space-between;align-items:flex-start}
+.tags > div{display:flex;gap:0.8333cqw}
+.tag{padding:0.1389cqw 0.5556cqw;background:rgba(255,255,255,.2);font-family:'Inter',sans-serif;font-size:0.9722cqw;letter-spacing:-0.0292cqw;line-height:1.5278cqw;color:#FFFFFF;white-space:nowrap}
+.tag.plain{background:transparent}
+.kq-row{display:flex;gap:1.0417cqw;flex:1 1 0}
+.kq{width:8.6111cqw;height:8.6111cqw;box-sizing:border-box;padding:1.3889cqw 0.8333cqw;display:flex;flex-direction:column;gap:0.8333cqw;font-family:'Inter',sans-serif;color:#FFFFFF}
+.kq b{font-weight:600;font-size:1.6667cqw;letter-spacing:-0.0500cqw;line-height:1.5278cqw}
+.kq span{font-weight:400;font-size:0.9722cqw;letter-spacing:-0.0292cqw;line-height:1.1111cqw;opacity:.6}
+.blk{display:flex;flex-direction:column;gap:0.6944cqw;padding:1.6667cqw 0 1.6667cqw 1.6667cqw}
+.blk.g20 > .bb{display:flex;flex-direction:column;gap:1.3889cqw}
+.bh{margin:0;font-family:'Inter',sans-serif;font-weight:500;font-size:1.1111cqw;letter-spacing:-0.0333cqw;line-height:1.5278cqw;color:#FFFFFF}
+.bh.dot{display:list-item;list-style:disc;margin-left:1.6667cqw}
+.blk .tx{padding:0}
+.fig{display:block;width:100%;height:auto}
+.ul{margin:0;padding-left:1.6667cqw;font-family:'Inter',sans-serif;font-weight:400;font-size:1.1111cqw;letter-spacing:-0.0333cqw;line-height:1.5278cqw;color:rgba(255,255,255,.6)}
+.summary{gap:1.1111cqw;line-height:1.5278cqw}
+.summary .lead{margin:0;color:rgba(255,255,255,.6);line-height:1.2}
+.srow{display:flex;gap:0.6944cqw;padding:0 2.7778cqw;align-items:flex-start;line-height:1.5278cqw}
+.srow b{flex:none;width:8.3333cqw;font-weight:500}
+.srow span{flex:1 1 0;min-width:0;color:rgba(255,255,255,.6);text-wrap:pretty}
+.livechip{display:flex;align-items:center;gap:0.6944cqw;padding:0.1389cqw 0.5556cqw;background:rgba(255,255,255,.2);font-family:'Inter',sans-serif;font-size:0.9722cqw;letter-spacing:-0.0292cqw;line-height:1.5278cqw;color:#FFFFFF}
+.livechip i{width:0.6315cqw;height:0.6315cqw;border-radius:50%;background:#3FD16B;box-shadow:0 0 0.4167cqw rgba(63,209,107,.6)}
+</style>
+</helmet>
+<div ref="{{ setRoot }}" style="position: relative; container-type: inline-size; width: 100%; background: #0D0D0D; color: #FFFFFF">
+<header aria-label="Üst menü" style="position: sticky; top: 0; height: 0; z-index: 40">
+<div style="position: absolute; left: 0; top: 0; width: 100%; height: 6.5278cqw; box-sizing: border-box; padding: 1.6667cqw 4.1667cqw 2.2222cqw; display: flex; align-items: center; justify-content: flex-end; background: linear-gradient(180deg, #0D0D0D 0%, rgba(13,13,13,0) 100%); pointer-events: none">
+<nav aria-label="Ana menü" style="display: flex; align-items: center; gap: 3.1944cqw; pointer-events: auto">
+<a href="index.html#hikaye" onClick="{{ backAbout }}" class="mi"><span class="dot"></span>About<span class="dot"></span></a>
+<a href="index.html#musteriler" onClick="{{ backClients }}" class="mi"><span class="dot"></span>clients<span class="dot"></span></a>
+<a href="index.html#isler" onClick="{{ backWorks }}" class="mi" aria-current="page"><span class="dot" style="background: #C1243B"></span>works<span class="dot"></span></a>
+<a href="#iletisim" class="mi"><span class="dot"></span>contact<span class="dot"></span></a></nav>
+</div>
+<a href="index.html" aria-label="Ana sayfa" style="position: absolute; left: 7.0903cqw; top: 2.3264cqw; width: 3.8611cqw; height: 4.0347cqw; display: block">
+<svg viewBox="0 0 88 92" aria-hidden="true" style="width: 100%; height: 100%; display: block"><path d="M37.0069 5.57392C38.3846 -1.85799 49.0335 -1.85799 50.4112 5.57391V5.57391C51.3967 10.8902 57.8831 12.9978 61.8053 9.27607V9.27607C67.2882 4.07332 75.9034 10.3326 72.6496 17.1549V17.1549C70.322 22.0351 74.3309 27.5528 79.6915 26.8473V26.8473C87.1854 25.861 90.4761 35.9887 83.8336 39.5956V39.5956C79.0821 42.1756 79.0821 48.9959 83.8336 51.576V51.576C90.4761 55.1828 87.1854 65.3105 79.6915 64.3242V64.3242C74.3309 63.6187 70.322 69.1364 72.6496 74.0166V74.0166C75.9034 80.8389 67.2882 87.0982 61.8053 81.8954V81.8954C57.8831 78.1738 51.3967 80.2813 50.4112 85.5976V85.5976C49.0335 93.0295 38.3846 93.0295 37.0069 85.5976V85.5976C36.0214 80.2813 29.535 78.1738 25.6128 81.8954V81.8954C20.1299 87.0982 11.5147 80.8389 14.7685 74.0166V74.0166C17.096 69.1364 13.0872 63.6187 7.7266 64.3242V64.3242C0.232716 65.3105 -3.05799 55.1828 3.58444 51.576V51.576C8.33598 48.9959 8.33598 42.1756 3.58444 39.5956V39.5956C-3.05798 35.9887 0.232716 25.861 7.7266 26.8473V26.8473C13.0872 27.5528 17.096 22.0351 14.7685 17.1549V17.1549C11.5147 10.3326 20.1299 4.07332 25.6128 9.27607V9.27607C29.535 12.9978 36.0214 10.8902 37.0069 5.57392V5.57392Z" fill="#255FFF"></path></svg></a>
+<a href="index.html#isler" onClick="{{ backWorks }}" class="lnk" style="position: absolute; left: 6.8708cqw; top: 8.9583cqw">back</a>
+</header>
+<div style="position: relative; height: 63.6583cqw"><h1 class="mm" style="position: absolute; margin: 0; left: 19.3625cqw; top: 13.8889cqw; width: 53.2104cqw; font-size: 4.3140cqw; letter-spacing: -0.2157cqw">I-FRame Portal<br>UI/UX REDESIGN</h1><p style="position: absolute; margin: 0; left: 76.8035cqw; top: 13.8889cqw; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; line-height: 1.2; color: #FFFFFF">2026</p><svg data-draw="1" data-id="ul" aria-hidden="true" viewBox="1104 224 62 13" fill="none" style="position: absolute; left: 76.6667cqw; top: 15.5556cqw; width: 4.3056cqw; height: 0.9028cqw; overflow: visible">
+<g transform="translate(1105.18 226.31) rotate(2.608)"><path d="M1 1.50145C1.01292 1.50086 1.02584 1.50027 4.51166 1.3512C7.99747 1.20212 14.9558 0.904582 25.0919 1.03019C35.228 1.15579 48.3309 1.71357 61.831 2.28824" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FEFEFE"></path></g>
+<g transform="translate(1108.36 229.52) rotate(2.608)"><path d="M55.2119 2.26851C55.224 2.26796 55.2362 2.26741 50.7503 2.44484C46.2645 2.62227 37.2803 2.97771 29.6621 2.78321C22.044 2.58871 16.0641 1.83351 11.5145 1.43532C6.96499 1.03713 4.02701 1.01884 1 1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FEFEFE"></path></g>
+</svg><p class="hw" style="position: absolute; margin: 0; left: 67.4250cqw; top: 16.7222cqw; width: 18.7542cqw; transform: rotate(-3.22deg); text-align: center"><span class="wd" data-n="m0"><span class="lt">S</span><span class="lt">t</span><span class="lt">i</span><span class="lt">l</span><span class="lt">l</span></span> <span class="wd" data-n="m0"><span class="lt">ı</span><span class="lt">n</span></span> <span class="wd" data-n="m0"><span class="lt">u</span><span class="lt">s</span><span class="lt">e</span><span class="lt">,</span></span> <span class="wd" data-n="m0"><span class="lt">n</span><span class="lt">o</span></span> <span class="wd" data-n="m0"><span class="lt">n</span><span class="lt">e</span><span class="lt">g</span><span class="lt">a</span><span class="lt">t</span><span class="lt">ı</span><span class="lt">v</span><span class="lt">e</span></span><br><span class="wd" data-n="m0"><span class="lt">f</span><span class="lt">e</span><span class="lt">e</span><span class="lt">d</span><span class="lt">b</span><span class="lt">a</span><span class="lt">c</span><span class="lt">k</span></span> <span class="wd" data-n="m0"><span class="lt">y</span><span class="lt">e</span><span class="lt">t</span></span> <span class="wd" data-n="m0"><span class="lt">&lt;</span><span class="lt">3</span><span class="lt">3</span></span></p><p style="position: absolute; margin: 0; left: 19.3625cqw; top: 23.1903cqw; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.1111cqw; letter-spacing: -0.0333cqw; line-height: 1.5278cqw; color: #FFFFFF; white-space: nowrap">A database portal only developers could use, redesigned for everyone.</p><div class="livechip" style="position: absolute; left: 19.3625cqw; top: 25.9722cqw"><i aria-hidden="true"></i>LIVE</div><img src="images/ff5629489a4a6da3285f7ceed9283540.jpg" alt="Redesigned i-Frame portal screens: navigation menu, object editor with fields, forms and tables, a data table and a query panel" style="position: absolute; left: 25.3743cqw; top: 30.1215cqw; width: 45.6944cqw; height: 27.2222cqw; display: block"></div>
+<div style="position: relative; display: flex; align-items: flex-start; padding-left: 19.4917cqw">
+<aside aria-label="Bölümler" style="position: sticky; top: 9.0278cqw; width: 15.9944cqw; height: 22.9167cqw; flex: none; margin-top: -0.2778cqw">
+<div ref="{{ setSticky }}" style="position: relative; width: 100%; height: 100%">
+<nav aria-label="Proje bölümleri" style="display: flex; flex-direction: column; gap: 1.6667cqw">
+<sc-for list="{{ spy }}" as="item" hint-placeholder-count="4"><a href="{{ item.href }}" onClick="{{ item.go }}" class="{{ item.cls }}"><span class="dot"></span>{{ item.label }}</a></sc-for>
+</nav>
+<button type="button" ref="{{ setBtn }}" class="{{ sumCls }}" onPointerDown="{{ grabBtn }}" onClick="{{ toggleSum }}" aria-controls="summary" aria-expanded="{{ sumOpen }}" aria-busy="{{ sumBusy }}"><span>{{ sumLabel }}</span><span class="dots" aria-hidden="true"></span></button>
+</div>
+</aside>
+<main style="width: 45.0694cqw; padding-top: 0">
+<div class="col">
+<div class="{{ sumWrapCls }}" ref="{{ setSumWrap }}"><section id="summary" class="summary" aria-label="Summary"><h2>Summary</h2><p class="lead">That’s okay. We’re all down to a 20 second attention span. Here’s the deal. The whole project in four lines.</p><div class="srow"><b>Problem</b><span>i-Frame was built for developers, but sold to people who aren’t. Every sale came with training sessions just to explain the portal.</span></div><div class="srow"><b>What I Did</b><span>I translated it into the everyday user’s language: tools that work like the ones they already know, plain words instead of code terms, and every change made right where you are.</span></div><div class="srow"><b>Result</b><span>Shipped in 10 months: 70 screens, 17 flows, 29 components. It went live without problems, and the client hears no negative feedback from its users.</span></div></section></div>
+<section id="ctx" data-spy="0" aria-labelledby="ctx-h" class="sec"><h2 id="ctx-h">Context</h2><div class="tags"><div><span class="tag">Product Design</span><span class="tag">UX/UI</span><span class="tag">Design System</span></div><span class="tag plain">Nov 2025 - Sep 2026</span></div><p class="tx">i-Frame lets companies build their own database: objects, forms, tables, dashboards and workflows. The people meant to use it every day aren’t developers, yet the portal spoke only to developers. It was so technical that after each sale, i-Frame had to run training sessions and hold regular sessions to answer its customers’ questions. I redesigned it so that people with no technical background can find their way on their own, with no training to sit through and no sessions needed to ask questions.</p><div class="row"><p class="rl">Who it was hard for.</p><p class="rt">Anyone who doesn’t write code. The screens followed the code’s logic, used code words, and sent you across several pages for one small change.</p></div><div class="row"><p class="rl">What I changed.</p><p class="rt">I translated the product from the developer’s way of thinking into the everyday user’s: familiar patterns, plain words, and fixing things where you already are.</p></div><div class="row"><p class="rl">Results</p><p class="rt">It went live without problems, and the client hears no negative feedback from its users.</p></div><div class="row"><p class="rl">What I Shipped in 10 Months.</p><div class="kq-row"><div class="kq" style="background: #2A7031"><b>94+</b><span>Screens plus edge cases.</span></div><div class="kq" style="background: #C1243B"><b>17</b><span>Flows from login to code editor.</span></div><div class="kq" style="background: #255FFF"><b>29+</b><span>Ready for Dev Components</span></div></div></div></section>
+<section id="two" data-spy="1" aria-labelledby="two-h" class="sec"><h2 id="two-h">Speaking both their languages.</h2><p class="tx">I studied software engineering before design, so I could follow how i-Frame’s developers built the system. With them, I mapped its logic before drawing a screen. Then, flow by flow, I asked: what does this mean to a developer, and how would an everyday user say it?</p><img class="fig" src="images/0de010df24db39696e2c2e627fc62a4b.png" alt="Diagram: the object is the core of the database. Forms add entries, tables show them, elements are the entries, and objects link through 1-n, n-n or 1-1 relationships." style="aspect-ratio: 1298 / 557" loading="lazy"></section>
+<section id="easy" data-spy="2" aria-labelledby="easy-h" class="sec"><h2 id="easy-h">How it got easier for everyday user.</h2><div class="blk g20"><p class="bh dot">Work like the tools you already know</p><div class="bb"><p class="tx">In Airtable, you add a column right where you see the table. In the old i-Frame, adding a “last name” meant creating the field in the object, then the column in the table, then the input in the form: three pages. Now fields, forms and tables sit side by side, and a new field updates the form and table automatically.</p><img class="fig" src="images/012cbd7ee5bc51470dee6b5d3bead25e.png" alt="Before and after: adding one field took three pages (object, table, form); now it is added on the object page and the table and form update automatically." style="aspect-ratio: 1250 / 540" loading="lazy"></div></div><div class="blk"><p class="bh dot">Fix it where you are.</p><p class="tx">Before, you had to know which page, under which menu, held the thing you wanted to change. Now the change opens in a side panel on the right of the page you’re on, instead of sending you elsewhere or stacking pop-ups, so you never lose your place. I mapped everywhere a user might need to go from each screen and added a shortcut for every one, so you get there without the menu. Following them also shows how the system fits together underneath, which makes its technical side easier to learn.</p></div><div class="blk g20"><p class="bh dot">Learn one screen, know them all</p><div class="bb"><p class="tx">Before, much of the portal had no real editor at all: you set things up almost as if you were writing code, which left anyone who isn’t a developer guessing. Yet those screens were really doing an editor’s job, so I gave each part a visual editor, and every editor works the same way: add on the left, edit in the middle, adjust on the right. Learn the form editor once, and the workflow and menu editors feel familiar.</p><img class="fig" src="images/eaa8b1bc60132114b23834755745822f.png" alt="Every editor shares one layout: what you can add on the left, the editor in the middle, the selected item’s properties on the right." style="aspect-ratio: 1250 / 524" loading="lazy"></div></div><div class="blk"><p class="bh dot">No code needed.</p><div class="row in g16"><p class="rl">Closing the gap between developers and everyone else</p><p class="rt">Before, a nice-looking form required CSS. People who knew code were the privileged class: they could do anything. Everyone else was stuck with a limited, outdated look and a narrower set of functions. Now you drag and drop fields and layout pieces, and an AI mode can add all fields at once or split a long form into two columns. Now, the gap is gone: everyone gets the same look and the same functions, code or not.</p></div><div class="row in"><p class="rl">The system understands your language</p><p class="rt">Before, you drew every arrow by hand onto tiny dots, and even had to add the starting point yourself. Now the editor asks where the flow should start and connects each new step on its own. What used to take a piece of code now takes almost a single sentence, and that sentence can be a button, a toggle or a checkbox.</p></div></div><div class="blk"><p class="bh dot">Plain words, visible choices.</p><div class="row in"><p class="rl">Relationships.</p><p class="rt">In software, a relationship is a 1–n, n–n or 1–1 link between objects; for any of us, it simply means how two things are connected. So I turned a technical diagram you had to follow by eye into a map you click: links light up in colour, and plain labels replace code terms.</p></div><div class="row in"><p class="rl">Permissions</p><p class="rt">Developers see permissions as a three-way table of groups, actions and views. Everyone else just asks: who can do what, and when? That question became a list of groups, with simple rules like “X can do this when Y is true”.</p></div><div class="row in"><p class="rl">Widgets</p><p class="rt">To a developer, a widget is a component with technical needs to be displayed, while the rest of us just see a calendar, a table or a map on the screen. Instead of a long list of names, there’s now a visual library, where you pick a widget by seeing it.</p></div></div></section>
+<section id="del" data-spy="3" aria-labelledby="del-h" class="sec"><h2 id="del-h">Delivery</h2><p class="tx">Over 10 months, 3 sprints and 15 sessions, I delivered more than 70 screens across 17 flows, plus every edge case and state, each one in both light and dark mode. Beneath them sits a custom design system of 29 components, every state covered, and its own icon set.</p><p class="tx">I didn’t hand off and step away: I reviewed each build alongside the developers, right up to launch, and gave them a report of every error, down to the pixel and the colour code. From login to the workflow editor, the outdated i-Frame look is gone across all 17 flows, and a portal that once spoke only to developers now speaks to everyone.</p><p class="q">In i-Frame’s words: “Our system is live now and all our customers use it. We haven’t received any negative feedback.”</p></section>
+</div>
+</main>
+</div>
+<footer id="iletisim" style="position: relative; width: 100%; aspect-ratio: 1440 / 580; margin-top: 5.3472cqw; background: #0D0D0D; overflow: hidden">
+<div style="position: absolute; left: 50%; top: 9.9306cqw; width: 53.5417cqw; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 1.3889cqw; text-align: center">
+<h2 class="mm" style="margin: 0; font-size: 4.3140cqw; letter-spacing: -0.2157cqw; white-space: nowrap">you have questıons?</h2>
+<p class="it" style="margin: 0; font-size: 1.3889cqw; letter-spacing: -0.0417cqw; width: 34.5833cqw; text-wrap: balance">I am more than happy to walk you through in the aisles of design system island.</p></div>
+<a href="mailto:umaykaya.dev@gmail.com" class="btn" style="position: absolute; left: 50%; top: 21.3194cqw; transform: translateX(-50%)">get in touch</a>
+<div class="it" style="position: absolute; left: 4.1667cqw; top: 21.9444cqw; font-size: 1.1111cqw; letter-spacing: -0.0333cqw; line-height: 1.2"><p style="margin: 0">Located in Istanbul, Turkey.</p><p style="margin: 0.2083cqw 0 0">2026</p></div>
+<nav aria-label="Bağlantılar" style="position: absolute; right: 4.1667cqw; top: 9.9306cqw; display: flex; flex-direction: column; align-items: stretch; gap: 1.3889cqw; text-align: center"><a href="https://www.linkedin.com/in/umaykaya/" target="_blank" rel="noopener" class="lnk">linkedin</a><a href="#iletisim" class="lnk">resume</a></nav>
+</footer>
+</div>
+</template>
+<script type="text/plain" id="js-desktop">class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { active: 0, open: false, btn: 'docked' }; }
+  componentDidMount() {
+    this.alive = true;
+    this.reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.fall = { x: 0, y: 0, vx: 0, vy: 0, rot: 0, rest: false };
+    this.pos = { x: 0, y: 0 };
+    this.onPM = (e) => { this.pos = { x: e.clientX, y: e.clientY }; if (this.grab && Math.hypot(e.clientX - this.grab.sx, e.clientY - this.grab.sy) > 5) this.grab.moved = true; };
+    this.onPU = () => {
+      if (!this.grab) return;
+      const F = this.fall, moved = this.grab.moved; this.grab = null;
+      if (moved) { this.dragAt = Date.now(); const sp = Math.hypot(F.vx, F.vy), mx = 3600; if (sp > mx) { F.vx *= mx / sp; F.vy *= mx / sp; } F.rest = false; F.hold = 0; }
+    };
+    window.addEventListener('pointermove', this.onPM);
+    window.addEventListener('pointerup', this.onPU);
+    window.addEventListener('pointercancel', this.onPU);
+    if (this.reduced) {
+      if (this.root) this.root.querySelectorAll('.lt').forEach((l) => { l.style.visibility = 'visible'; });
+      if (this.root) this.root.querySelectorAll('svg[data-draw] path').forEach((p) => { p.style.strokeDasharray = 'none'; });
+      this.setState({ btn: 'docked' });
+    } else {
+      if (this.root) this.root.querySelectorAll('svg[data-draw] path').forEach((p) => { const L = p.getTotalLength(); p.setAttribute('data-len', String(L)); p.style.strokeDasharray = L + ' ' + L; p.style.strokeDashoffset = String(L); });
+      this.intro();
+    }
+    let prev = performance.now();
+    const tick = (now) => {
+      const dt = Math.min(0.033, (now - prev) / 1000); prev = now;
+      this.spyTick();
+      if (this.state.btn === 'docked' && !this.reduced && !this.state.open && !this.state.loading && this.sticky && this.root) this.stickCheck(now);
+      if (this.state.btn === 'live' && this.btn && this.sticky && this.root) this.physics(dt);
+      this.raf = requestAnimationFrame(tick);
+    };
+    this.raf = requestAnimationFrame(tick);
+  }
+  componentWillUnmount() {
+    this.alive = false;
+    cancelAnimationFrame(this.raf);
+    window.removeEventListener('pointermove', this.onPM);
+    window.removeEventListener('pointerup', this.onPU);
+    window.removeEventListener('pointercancel', this.onPU);
+  }
+  spyTick() {
+    if (!this.root) return;
+    const secs = this.root.querySelectorAll('section[data-spy]');
+    const line = (window.innerHeight || 800) * 0.35;
+    let idx = 0;
+    secs.forEach((el, i) => { if (el.getBoundingClientRect().top <= line) idx = i; });
+    if (idx !== this.state.active) this.setState({ active: idx });
+  }
+  stickCheck(now) {
+    const unit = this.root.getBoundingClientRect().width / 1440;
+    const stuck = this.sticky.getBoundingClientRect().top <= 130 * unit + 1;
+    if (!stuck) { this.stuckAt = 0; return; }
+    if (!this.stuckAt) this.stuckAt = now;
+    else if (now - this.stuckAt >= 1000) this.setState({ btn: 'live' });
+  }
+  physics(dt) {
+    const sr = this.sticky.getBoundingClientRect(), unit = this.root.getBoundingClientRect().width / 1440;
+    const F = this.fall, hBtn = 44 * unit, wBtn = 120 * unit;
+    const ax = sr.left, ay = sr.top + 280 * unit, vh = window.innerHeight || 800;
+    const floor = vh - hBtn - ay, ceil = -ay, minX = -ax, maxX = (this.root.getBoundingClientRect().left + 495 * unit) - wBtn - ax;
+    if (!F.started) { F.started = true; F.hold = 0; F.x = 0; F.y = 0; }
+    if (this.grab) {
+      const tx = this.pos.x - this.grab.ox - ax, ty = this.pos.y - this.grab.oy - ay;
+      const ivx = (tx - F.x) / Math.max(dt, 0.001), ivy = (ty - F.y) / Math.max(dt, 0.001);
+      F.vx = F.vx * 0.55 + ivx * 0.45; F.vy = F.vy * 0.55 + ivy * 0.45;
+      F.x = Math.max(minX, Math.min(maxX, tx)); F.y = Math.max(ceil, Math.min(floor, ty));
+      F.rot += (Math.max(-14, Math.min(14, F.vx * 0.012)) - F.rot) * Math.min(1, dt * 12); F.rest = false;
+    } else if (F.hold > 0) { F.hold -= dt; }
+    else if (F.rest) {
+      F.y = floor; F.vx *= Math.exp(-dt * 6); F.x += F.vx * dt;
+      if (F.x < minX) { F.x = minX; F.vx = 0; } if (F.x > maxX) { F.x = maxX; F.vx = 0; }
+    } else {
+      F.vy += 3200 * unit * dt; F.x += F.vx * dt; F.y += F.vy * dt;
+      F.rot += (Math.max(-14, Math.min(14, F.vx * 0.012)) - F.rot) * Math.min(1, dt * 6);
+      if (F.x < minX) { F.x = minX; F.vx = Math.abs(F.vx) * 0.55; F.rot = 6; }
+      if (F.x > maxX) { F.x = maxX; F.vx = -Math.abs(F.vx) * 0.55; F.rot = -6; }
+      if (F.y < ceil) { F.y = ceil; F.vy = Math.abs(F.vy) * 0.4; }
+      if (F.y >= floor) {
+        F.y = floor; F.vx *= 0.8;
+        if (F.vy > 260 * unit) { F.vy = -F.vy * 0.36; F.bounces = (F.bounces || 0) + 1; F.rot = F.bounces % 2 ? -7 : 3; }
+        else { F.vy = 0; F.rest = true; F.bounces = 0; F.rot = -2; }
+      }
+    }
+    this.btn.style.transform = 'translate(' + F.x.toFixed(1) + 'px,' + F.y.toFixed(1) + 'px) rotate(' + F.rot.toFixed(2) + 'deg)';
+  }
+  async intro() {
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    const write = async (id) => {
+      const ws = this.root ? Array.from(this.root.querySelectorAll('.wd[data-n="' + id + '"]')) : [];
+      for (const w of ws) {
+        for (const l of Array.from(w.querySelectorAll('.lt'))) { if (!this.alive) return; l.style.visibility = 'visible'; await wait(34 + Math.random() * 26); }
+        const last = w.textContent.slice(-1);
+        await wait(/[.!?]/.test(last) ? 220 : 45 + Math.random() * 40);
+      }
+    };
+    const draw = async (id) => {
+      const ps = this.root ? Array.from(this.root.querySelectorAll('svg[data-id="' + id + '"] path')) : [];
+      for (const p of ps) {
+        if (!this.alive) return;
+        const L = parseFloat(p.getAttribute('data-len') || '0'), dur = Math.round(220 + L * 4);
+        p.style.transition = 'stroke-dashoffset ' + dur + 'ms cubic-bezier(.4,.1,.6,1)';
+        p.getBoundingClientRect(); p.style.strokeDashoffset = '0';
+        await wait(dur + 60);
+      }
+    };
+    await wait(600);
+    await draw('ul');
+    await write('m0');
+    await wait(500);
+    await write('m2');
+    await wait(1000);
+  }
+  startSummary() {
+    if (this.state.loading || this.state.open) return;
+    this.grab = null;
+    this.setState({ loading: true });
+    const el = this.sumWrap;
+    if (el) {
+      const top = el.getBoundingClientRect().top + (window.scrollY || 0) - (this.root.getBoundingClientRect().width / 1440) * 130;
+      window.scrollTo({ top: Math.max(0, top), behavior: this.reduced ? 'auto' : 'smooth' });
+    }
+    setTimeout(() => { if (this.alive) this.setState({ loading: false, open: true, btn: 'gone' }); }, 1100);
+  }
+  goTo(i) {
+    const el = this.root && this.root.querySelector('#' + ['ctx', 'two', 'easy', 'del'][i]);
+    if (!el) return;
+    const unit = this.root.getBoundingClientRect().width / 1440;
+    window.scrollTo({ top: el.getBoundingClientRect().top + (window.scrollY || 0) - 130 * unit, left: 0, behavior: 'instant' });
+    this.setState({ active: i });
+  }
+  renderVals() {
+    const names = ['Overview', 'Two Languages', 'What Changed', 'Delivery'], ids = ['ctx', 'two', 'easy', 'del'], open = this.state.open;
+    const store = (k) => () => { try { sessionStorage.setItem('uk-return', k); } catch (e) {} };
+    return {
+      setRoot: (el) => { this.root = el; },
+      setSticky: (el) => { this.sticky = el; },
+      setBtn: (el) => { this.btn = el; },
+      setSumWrap: (el) => { this.sumWrap = el; },
+      backAbout: store('hikaye'), backClients: store('musteriler'), backWorks: store('isler'),
+      spy: names.map((label, i) => ({ label, href: '#' + ids[i], cls: i === this.state.active ? 'sn on' : 'sn', go: (e) => { if (e && e.preventDefault) e.preventDefault(); this.goTo(i); } })),
+      sumWrapCls: open ? 'sumwrap open' : 'sumwrap',
+      sumCls: 'sum' + (this.state.btn === 'pre' ? ' pre' : '') + (this.state.btn === 'live' && !this.state.loading ? ' live' : '') + (this.state.loading ? ' loading' : '') + (open ? ' done' : ''),
+      sumLabel: this.state.loading ? 'summarizing' : 'summarize',
+      sumBusy: this.state.loading ? 'true' : 'false',
+      sumOpen: open ? 'true' : 'false',
+      grabBtn: (e) => {
+        if (this.state.btn !== 'live' || this.state.loading || !this.btn) return;
+        const r = this.btn.getBoundingClientRect();
+        this.pos = { x: e.clientX, y: e.clientY };
+        this.grab = { ox: e.clientX - r.left, oy: e.clientY - r.top, sx: e.clientX, sy: e.clientY, moved: false };
+        this.fall.hold = 0;
+      },
+      toggleSum: () => {
+        if (this.dragAt && Date.now() - this.dragAt < 250) return;
+        this.startSummary();
+      }
+    };
+  }
+}
+</script>
+<template id="v-mobile">
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;600;700&amp;family=Lacquer&amp;family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0D0D0D}
+a{color:#FFFFFF}a:hover{color:#C9C9C9}
+.mm{font-family:'Martian Mono',ui-monospace,monospace;font-weight:700;text-transform:uppercase;line-height:1;color:#FFFFFF;margin:0}
+.hw{font-family:'Lacquer',cursive;font-size:4.1026cqw;line-height:4.3590cqw;letter-spacing:-0.1231cqw;color:#FFFFFF;text-wrap:balance}
+.it{font-family:'Inter',sans-serif;font-style:italic;font-size:3.8462cqw;letter-spacing:-0.1154cqw;line-height:1.3;color:#FFFFFF}
+.wd{display:inline-block}.lt{visibility:hidden}
+.btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:11.2821cqw;min-width:35.8974cqw;padding:2.5641cqw 4.6154cqw;border:1px solid #FFFFFF;background:transparent;font-family:'Inter',sans-serif;font-size:4.1026cqw;letter-spacing:-0.1231cqw;line-height:1.2;color:#FFFFFF;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .2s ease,color .2s ease}
+.btn:active,.btn.on{background:#FFFFFF;color:#0D0D0D}
+.lnk{display:inline-flex;align-items:center;min-height:11.2821cqw;box-sizing:border-box;padding:0 1.0256cqw;font-family:'Inter',sans-serif;font-size:3.8462cqw;letter-spacing:-0.1154cqw;line-height:1.2;color:#FFFFFF;text-decoration:underline;text-underline-offset:1.5385cqw;text-decoration-thickness:1px;white-space:nowrap}
+.menu-btn{display:flex;align-items:center;gap:2.0513cqw;min-height:11.2821cqw;padding:0 1.0256cqw;background:none;border:0;font-family:'Martian Mono',monospace;font-weight:700;font-size:3.3333cqw;letter-spacing:-0.1667cqw;text-transform:uppercase;color:#FFFFFF;cursor:pointer}
+.menu-btn i{width:2.0513cqw;height:2.0513cqw;border-radius:50%;background:#D11F3F}
+.ov{position:fixed;inset:0;z-index:60;background:#0D0D0D;display:flex;flex-direction:column;padding:4.1026cqw 5.1282cqw 8.2051cqw;box-sizing:border-box;transform:translateY(-100%);visibility:hidden;transition:transform .45s cubic-bezier(.6,0,.2,1),visibility 0s linear .45s}
+.ov.open{transform:none;visibility:visible;transition:transform .45s cubic-bezier(.6,0,.2,1)}
+.ov nav{display:flex;flex-direction:column;gap:2.0513cqw;margin-top:18.4615cqw}
+.ov nav a{display:flex;align-items:center;gap:3.5897cqw;min-height:16.4103cqw;font-family:'Martian Mono',monospace;font-weight:700;font-size:10.2564cqw;letter-spacing:-0.5128cqw;text-transform:uppercase;color:#FFFFFF;text-decoration:none}
+.ov nav a i{width:3.0769cqw;height:3.0769cqw;border-radius:50%;background:transparent}
+.ov nav a.cur i{background:#D11F3F}
+.ov .meta{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end}
+.tabs{position:sticky;top:14.3590cqw;z-index:30;display:flex;gap:5.1282cqw;overflow-x:auto;scrollbar-width:none;padding:2.0513cqw 10.2564cqw 3.0769cqw;background:linear-gradient(180deg,#0D0D0D 75%,rgba(13,13,13,0) 100%)}
+.tabs::-webkit-scrollbar{display:none}
+.tb{flex:none;display:flex;align-items:center;gap:2.0513cqw;min-height:11.2821cqw;padding:0;border:0;font-family:'Inter',sans-serif;font-weight:300;font-size:3.5897cqw;letter-spacing:-0.1077cqw;color:rgba(255,255,255,.6);text-decoration:none;white-space:nowrap;transition:color .25s ease,border-color .25s ease}
+.tb i{width:1.7949cqw;height:1.7949cqw;border-radius:50%;background:transparent;transition:background .25s ease}
+.tb.on{color:#FFFFFF}.tb.on i{background:#C1243B}
+.col{display:flex;flex-direction:column;gap:12.3077cqw;padding:4.1026cqw 10.2564cqw 0}
+.sec{display:flex;flex-direction:column;gap:2.0513cqw;scroll-margin-top:30.7692cqw}
+.sec > h2,.summary h2{margin:0;font-family:'Inter',sans-serif;font-weight:600;font-size:5.6410cqw;letter-spacing:-0.1692cqw;line-height:1.3;color:#FFFFFF}
+.tx{margin:0;padding:2.0513cqw 0;font-family:'Inter',sans-serif;font-weight:400;font-size:3.8462cqw;letter-spacing:-0.1154cqw;line-height:5.6410cqw;color:rgba(255,255,255,.65);text-wrap:pretty}
+.tx + .tx{padding-top:0}
+.q{margin:0;font-family:'Inter',sans-serif;font-weight:400;font-size:3.8462cqw;letter-spacing:-0.1154cqw;line-height:5.6410cqw;color:#FFFFFF;text-wrap:pretty}
+.row{display:flex;flex-direction:column;gap:1.5385cqw;padding:4.1026cqw 0;border-top:1px solid rgba(255,255,255,.12);font-family:'Inter',sans-serif;font-size:3.8462cqw;letter-spacing:-0.1154cqw;line-height:5.6410cqw;text-wrap:pretty}
+.row.in{padding-left:3.0769cqw}
+.rl{margin:0;font-weight:500;color:#FFFFFF}
+.rl.b{font-weight:700}
+.rt{margin:0;font-weight:400;color:rgba(255,255,255,.65)}
+.tags{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:2.0513cqw}
+.tags > div{display:flex;flex-wrap:wrap;gap:2.0513cqw}
+.tag{padding:0.5128cqw 2.0513cqw;background:rgba(255,255,255,.2);font-family:'Inter',sans-serif;font-size:3.3333cqw;letter-spacing:-0.1000cqw;line-height:5.6410cqw;color:#FFFFFF;white-space:nowrap}
+.tag.plain{background:transparent;padding-left:0}
+.kq-row{display:grid;grid-template-columns:repeat(3,1fr);gap:2.0513cqw}
+.kq{aspect-ratio:1;box-sizing:border-box;padding:3.5897cqw 2.5641cqw;display:flex;flex-direction:column;gap:2.0513cqw;font-family:'Inter',sans-serif;color:#FFFFFF}
+.kq b{font-weight:600;font-size:5.6410cqw;letter-spacing:-0.1692cqw;line-height:1}
+.kq span{font-weight:400;font-size:3.0769cqw;letter-spacing:-0.0923cqw;line-height:1.25;opacity:.75}
+.blk{display:flex;flex-direction:column;gap:1.5385cqw;padding:3.5897cqw 0 3.5897cqw 3.0769cqw;border-left:1px solid rgba(255,255,255,.18)}
+.blk.g20 > .bb{display:flex;flex-direction:column;gap:4.1026cqw}
+.bh{margin:0;font-family:'Inter',sans-serif;font-weight:500;font-size:4.1026cqw;letter-spacing:-0.1231cqw;line-height:5.6410cqw;color:#FFFFFF}
+.bh.dot{display:block;margin-left:0}
+.blk .tx{padding:0}
+.blk .row{border-top:0;padding:2.5641cqw 0}
+.fig{display:block;width:calc(100% + 3.0769cqw);height:auto;margin-left:-3.0769cqw}
+.sec > .fig{width:calc(100% + 20.5128cqw);margin-left:-10.2564cqw}
+.ul{margin:0;padding-left:5.1282cqw;font-family:'Inter',sans-serif;font-weight:400;font-size:3.8462cqw;letter-spacing:-0.1154cqw;line-height:5.6410cqw;color:rgba(255,255,255,.65)}
+.sumwrap{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.6,0,.2,1),margin .5s cubic-bezier(.6,0,.2,1);margin-bottom:-12.3077cqw}
+.sumwrap.open{grid-template-rows:1fr;margin-bottom:0}
+.sumwrap > .summary{overflow:hidden;min-height:0}
+.summary{border-left:1px solid #FFFFFF;padding:0 3.5897cqw;display:flex;flex-direction:column;gap:3.5897cqw;font-family:'Inter',sans-serif;font-size:3.8462cqw;letter-spacing:-0.1154cqw;line-height:5.6410cqw;color:#FFFFFF}
+.summary .lead{margin:0;color:rgba(255,255,255,.65);line-height:1.3}
+.srow{display:flex;flex-direction:column;gap:1.0256cqw}
+.srow b{font-weight:600}
+.srow span{color:rgba(255,255,255,.65);text-wrap:pretty}
+.livechip{display:inline-flex;align-items:center;gap:2.0513cqw;padding:0.5128cqw 2.0513cqw;background:rgba(255,255,255,.2);font-family:'Inter',sans-serif;font-size:3.3333cqw;line-height:5.6410cqw;color:#FFFFFF}
+.livechip i{width:2.0513cqw;height:2.0513cqw;border-radius:50%;background:#3FD16B;box-shadow:0 0 1.5385cqw rgba(63,209,107,.6)}
+@media (prefers-reduced-motion: reduce){.ov,.ov.open,.sumwrap{transition:none}}
+</style>
+</helmet>
+<div ref="{{ setRoot }}" style="position: relative; container-type: inline-size; width: 100%; background: #0D0D0D; color: #FFFFFF; overflow-x: clip">
+<header style="position: sticky; top: 0; z-index: 40; height: 14.3590cqw; box-sizing: border-box; padding: 0 9.2308cqw 0 10.2564cqw; display: flex; align-items: center; justify-content: space-between; background: #0D0D0D">
+<a href="index.html" aria-label="Ana sayfa" style="display: flex; align-items: center; justify-content: center; width: 11.2821cqw; height: 11.2821cqw; margin-left: -2.0513cqw"><svg viewBox="0 0 88 92" aria-hidden="true" style="width: 7.6923cqw; height: 7.9487cqw; display: block"><path d="M37.0069 5.57392C38.3846 -1.85799 49.0335 -1.85799 50.4112 5.57391V5.57391C51.3967 10.8902 57.8831 12.9978 61.8053 9.27607V9.27607C67.2882 4.07332 75.9034 10.3326 72.6496 17.1549V17.1549C70.322 22.0351 74.3309 27.5528 79.6915 26.8473V26.8473C87.1854 25.861 90.4761 35.9887 83.8336 39.5956V39.5956C79.0821 42.1756 79.0821 48.9959 83.8336 51.576V51.576C90.4761 55.1828 87.1854 65.3105 79.6915 64.3242V64.3242C74.3309 63.6187 70.322 69.1364 72.6496 74.0166V74.0166C75.9034 80.8389 67.2882 87.0982 61.8053 81.8954V81.8954C57.8831 78.1738 51.3967 80.2813 50.4112 85.5976V85.5976C49.0335 93.0295 38.3846 93.0295 37.0069 85.5976V85.5976C36.0214 80.2813 29.535 78.1738 25.6128 81.8954V81.8954C20.1299 87.0982 11.5147 80.8389 14.7685 74.0166V74.0166C17.096 69.1364 13.0872 63.6187 7.7266 64.3242V64.3242C0.232716 65.3105 -3.05799 55.1828 3.58444 51.576V51.576C8.33598 48.9959 8.33598 42.1756 3.58444 39.5956V39.5956C-3.05798 35.9887 0.232716 25.861 7.7266 26.8473V26.8473C13.0872 27.5528 17.096 22.0351 14.7685 17.1549V17.1549C11.5147 10.3326 20.1299 4.07332 25.6128 9.27607V9.27607C29.535 12.9978 36.0214 10.8902 37.0069 5.57392V5.57392Z" fill="#255FFF"></path></svg></a>
+<button type="button" class="menu-btn" onClick="{{ openMenu }}" aria-expanded="{{ menuOpen }}" aria-controls="mmenu"><i></i>menu</button>
+</header>
+<div id="mmenu" class="{{ ovCls }}" role="dialog" aria-modal="true" aria-label="Menü">
+<div style="display: flex; justify-content: space-between; align-items: center; height: 8.2051cqw"><span class="mm" style="font-size: 3.8462cqw; letter-spacing: -0.1923cqw">umay kaya</span><button type="button" class="menu-btn" onClick="{{ closeMenu }}">close</button></div>
+<nav aria-label="Ana menü"><a href="index.html#hikaye" onClick="{{ backAbout }}"><i></i>about</a><a href="index.html#musteriler" onClick="{{ backClients }}"><i></i>clients</a><a href="index.html#isler" onClick="{{ backWorks }}" class="cur"><i></i>works</a><a href="#iletisim" onClick="{{ goContact }}"><i></i>contact</a></nav>
+<div class="meta"><p class="it" style="margin: 0; font-size: 3.5897cqw">Located in Istanbul, Turkey.</p><div style="display: flex; gap: 3.0769cqw"><a href="https://www.linkedin.com/in/umaykaya/" target="_blank" rel="noopener" class="lnk">linkedin</a><a href="#iletisim" class="lnk">resume</a></div></div>
+</div>
+<div style="padding: 3.0769cqw 10.2564cqw 0"><a href="index.html#isler" onClick="{{ backWorks }}" class="lnk" style="margin-left: -1.0256cqw">← back</a><div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 4.1026cqw; margin-top: 5.1282cqw"><div><p style="margin: 0; font-family: 'Martian Mono', monospace; font-weight: 600; font-size: 4.3590cqw; letter-spacing: -0.1308cqw; line-height: 1.2">2026</p><svg data-draw="1" data-id="ul" aria-hidden="true" viewBox="1104 224 62 13" fill="none" style="display: block; width: 12.3077cqw; height: 2.5641cqw; overflow: visible; margin-top: 0.5128cqw">
+<g transform="translate(1105.18 226.31) rotate(2.608)"><path d="M1 1.50145C1.01292 1.50086 1.02584 1.50027 4.51166 1.3512C7.99747 1.20212 14.9558 0.904582 25.0919 1.03019C35.228 1.15579 48.3309 1.71357 61.831 2.28824" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FEFEFE"></path></g>
+<g transform="translate(1108.36 229.52) rotate(2.608)"><path d="M55.2119 2.26851C55.224 2.26796 55.2362 2.26741 50.7503 2.44484C46.2645 2.62227 37.2803 2.97771 29.6621 2.78321C22.044 2.58871 16.0641 1.83351 11.5145 1.43532C6.96499 1.03713 4.02701 1.01884 1 1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FEFEFE"></path></g>
+</svg></div></div><h1 class="mm" style="margin-top: 4.6154cqw; font-size: 7.6923cqw; letter-spacing: -0.3846cqw; line-height: 1.04; text-wrap: balance">I-FRame Portal<br>UI/UX REDESIGN</h1><p style="margin: 4.1026cqw 0 0; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 4.1026cqw; letter-spacing: -0.1231cqw; line-height: 5.6410cqw; color: #FFFFFF; text-wrap: pretty">A database portal only developers could use, redesigned for everyone.</p><div class="livechip" style="margin-top: 3.5897cqw"><i aria-hidden="true"></i>LIVE</div></div><img src="images/ff5629489a4a6da3285f7ceed9283540.jpg" alt="Redesigned i-Frame portal screens: navigation menu, object editor with fields, forms and tables, a data table and a query panel" style="display: block; width: 100%; height: auto; aspect-ratio: 658 / 392; margin-top: 7.1795cqw">
+<nav class="tabs" aria-label="Proje bölümleri" style="margin-top: 9.2308cqw"><a href="#ctx" onClick="{{ go0 }}" class="{{ tc0 }}"><i></i>Overview</a><a href="#two" onClick="{{ go1 }}" class="{{ tc1 }}"><i></i>Two Languages</a><a href="#easy" onClick="{{ go2 }}" class="{{ tc2 }}"><i></i>What Changed</a><a href="#del" onClick="{{ go3 }}" class="{{ tc3 }}"><i></i>Delivery</a></nav>
+<main class="col">
+
+<div class="{{ sumWrapCls }}" ref="{{ setSumWrap }}"><section id="summary" class="summary" aria-label="Summary"><h2>Summary</h2><p class="lead">That’s okay. We’re all down to a 20 second attention span. Here’s the deal. The whole project in four lines.</p><div class="srow"><b>Problem</b><span>i-Frame was built for developers, but sold to people who aren’t. Every sale came with training sessions just to explain the portal.</span></div><div class="srow"><b>What I Did</b><span>I translated it into the everyday user’s language: tools that work like the ones they already know, plain words instead of code terms, and every change made right where you are.</span></div><div class="srow"><b>Result</b><span>Shipped in 10 months: 70 screens, 17 flows, 29 components. It went live without problems, and the client hears no negative feedback from its users.</span></div></section></div>
+<section id="ctx" data-spy="0" aria-labelledby="ctx-h" class="sec"><h2 id="ctx-h">Context</h2><div class="tags"><div><span class="tag">Product Design</span><span class="tag">UX/UI</span><span class="tag">Design System</span></div><span class="tag plain">Nov 2025 - Sep 2026</span></div><p class="tx">i-Frame lets companies build their own database: objects, forms, tables, dashboards and workflows. The people meant to use it every day aren’t developers, yet the portal spoke only to developers. It was so technical that after each sale, i-Frame had to run training sessions and hold regular sessions to answer its customers’ questions. I redesigned it so that people with no technical background can find their way on their own, with no training to sit through and no sessions needed to ask questions.</p><div class="row"><p class="rl">Who it was hard for.</p><p class="rt">Anyone who doesn’t write code. The screens followed the code’s logic, used code words, and sent you across several pages for one small change.</p></div><div class="row"><p class="rl">What I changed.</p><p class="rt">I translated the product from the developer’s way of thinking into the everyday user’s: familiar patterns, plain words, and fixing things where you already are.</p></div><div class="row"><p class="rl">Results</p><p class="rt">It went live without problems, and the client hears no negative feedback from its users.</p></div><div class="row"><p class="rl">What I Shipped in 10 Months.</p><div class="kq-row"><div class="kq" style="background: #2A7031"><b>94+</b><span>Screens plus edge cases.</span></div><div class="kq" style="background: #C1243B"><b>17</b><span>Flows from login to code editor.</span></div><div class="kq" style="background: #255FFF"><b>29+</b><span>Ready for Dev Components</span></div></div></div></section>
+<section id="two" data-spy="1" aria-labelledby="two-h" class="sec"><h2 id="two-h">Speaking both their languages.</h2><p class="tx">I studied software engineering before design, so I could follow how i-Frame’s developers built the system. With them, I mapped its logic before drawing a screen. Then, flow by flow, I asked: what does this mean to a developer, and how would an everyday user say it?</p><img class="fig" src="images/0de010df24db39696e2c2e627fc62a4b.png" alt="Diagram: the object is the core of the database. Forms add entries, tables show them, elements are the entries, and objects link through 1-n, n-n or 1-1 relationships." style="aspect-ratio: 1298 / 557" loading="lazy"></section>
+<section id="easy" data-spy="2" aria-labelledby="easy-h" class="sec"><h2 id="easy-h">How it got easier for everyday user.</h2><div class="blk g20"><p class="bh dot">Work like the tools you already know</p><div class="bb"><p class="tx">In Airtable, you add a column right where you see the table. In the old i-Frame, adding a “last name” meant creating the field in the object, then the column in the table, then the input in the form: three pages. Now fields, forms and tables sit side by side, and a new field updates the form and table automatically.</p><img class="fig" src="images/012cbd7ee5bc51470dee6b5d3bead25e.png" alt="Before and after: adding one field took three pages (object, table, form); now it is added on the object page and the table and form update automatically." style="aspect-ratio: 1250 / 540" loading="lazy"></div></div><div class="blk"><p class="bh dot">Fix it where you are.</p><p class="tx">Before, you had to know which page, under which menu, held the thing you wanted to change. Now the change opens in a side panel on the right of the page you’re on, instead of sending you elsewhere or stacking pop-ups, so you never lose your place. I mapped everywhere a user might need to go from each screen and added a shortcut for every one, so you get there without the menu. Following them also shows how the system fits together underneath, which makes its technical side easier to learn.</p></div><div class="blk g20"><p class="bh dot">Learn one screen, know them all</p><div class="bb"><p class="tx">Before, much of the portal had no real editor at all: you set things up almost as if you were writing code, which left anyone who isn’t a developer guessing. Yet those screens were really doing an editor’s job, so I gave each part a visual editor, and every editor works the same way: add on the left, edit in the middle, adjust on the right. Learn the form editor once, and the workflow and menu editors feel familiar.</p><img class="fig" src="images/eaa8b1bc60132114b23834755745822f.png" alt="Every editor shares one layout: what you can add on the left, the editor in the middle, the selected item’s properties on the right." style="aspect-ratio: 1250 / 524" loading="lazy"></div></div><div class="blk"><p class="bh dot">No code needed.</p><div class="row in g16"><p class="rl">Closing the gap between developers and everyone else</p><p class="rt">Before, a nice-looking form required CSS. People who knew code were the privileged class: they could do anything. Everyone else was stuck with a limited, outdated look and a narrower set of functions. Now you drag and drop fields and layout pieces, and an AI mode can add all fields at once or split a long form into two columns. Now, the gap is gone: everyone gets the same look and the same functions, code or not.</p></div><div class="row in"><p class="rl">The system understands your language</p><p class="rt">Before, you drew every arrow by hand onto tiny dots, and even had to add the starting point yourself. Now the editor asks where the flow should start and connects each new step on its own. What used to take a piece of code now takes almost a single sentence, and that sentence can be a button, a toggle or a checkbox.</p></div></div><div class="blk"><p class="bh dot">Plain words, visible choices.</p><div class="row in"><p class="rl">Relationships.</p><p class="rt">In software, a relationship is a 1–n, n–n or 1–1 link between objects; for any of us, it simply means how two things are connected. So I turned a technical diagram you had to follow by eye into a map you click: links light up in colour, and plain labels replace code terms.</p></div><div class="row in"><p class="rl">Permissions</p><p class="rt">Developers see permissions as a three-way table of groups, actions and views. Everyone else just asks: who can do what, and when? That question became a list of groups, with simple rules like “X can do this when Y is true”.</p></div><div class="row in"><p class="rl">Widgets</p><p class="rt">To a developer, a widget is a component with technical needs to be displayed, while the rest of us just see a calendar, a table or a map on the screen. Instead of a long list of names, there’s now a visual library, where you pick a widget by seeing it.</p></div></div></section>
+<section id="del" data-spy="3" aria-labelledby="del-h" class="sec"><h2 id="del-h">Delivery</h2><p class="tx">Over 10 months, 3 sprints and 15 sessions, I delivered more than 70 screens across 17 flows, plus every edge case and state, each one in both light and dark mode. Beneath them sits a custom design system of 29 components, every state covered, and its own icon set.</p><p class="tx">I didn’t hand off and step away: I reviewed each build alongside the developers, right up to launch, and gave them a report of every error, down to the pixel and the colour code. From login to the workflow editor, the outdated i-Frame look is gone across all 17 flows, and a portal that once spoke only to developers now speaks to everyone.</p><p class="q">In i-Frame’s words: “Our system is live now and all our customers use it. We haven’t received any negative feedback.”</p></section>
+</main>
+<footer id="iletisim" style="padding: 24.6154cqw 10.2564cqw 10.2564cqw; text-align: center">
+<h2 class="mm" style="font-size: 7.6923cqw; letter-spacing: -0.3846cqw; text-wrap: balance">you have questıons?</h2>
+<p class="it" style="margin: 4.1026cqw auto 0; width: 76.9231cqw; font-size: 4.3590cqw; text-wrap: balance">I am more than happy to walk you through in the aisles of design system island.</p>
+<a href="mailto:umaykaya.dev@gmail.com" class="btn" style="margin-top: 8.2051cqw">get in touch</a>
+<div style="display: flex; justify-content: center; gap: 6.1538cqw; margin-top: 10.2564cqw"><a href="https://www.linkedin.com/in/umaykaya/" target="_blank" rel="noopener" class="lnk">linkedin</a><a href="#iletisim" class="lnk">resume</a></div>
+<div class="it" style="margin-top: 10.2564cqw; font-size: 3.3333cqw; opacity: .8"><p style="margin: 0">Located in Istanbul, Turkey.</p><p style="margin: 0.7692cqw 0 0">2026</p></div>
+</footer>
+</div>
+</template>
+<script type="text/plain" id="js-mobile">class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { active: 0, open: true, menu: false }; this.ids = ['ctx', 'two', 'easy', 'del']; }
+  componentDidMount() {
+    this.alive = true;
+    this.reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (this.root) {
+      this.root.querySelectorAll('svg[data-draw] path').forEach((p) => {
+        const L = p.getTotalLength ? p.getTotalLength() : 0;
+        if (this.reduced || !L) return;
+        p.style.strokeDasharray = L + ' ' + L; p.style.strokeDashoffset = String(L);
+        p.setAttribute('data-len', String(L));
+      });
+      if (this.reduced) this.root.querySelectorAll('.lt').forEach((l) => { l.style.visibility = 'visible'; });
+    }
+    if (!this.reduced) this.intro();
+    const tick = () => {
+      if (!this.alive) return;
+      this.spy();
+      this.raf = requestAnimationFrame(tick);
+    };
+    this.raf = requestAnimationFrame(tick);
+  }
+  componentWillUnmount() { this.alive = false; cancelAnimationFrame(this.raf); }
+  async intro() {
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    await wait(500);
+    for (const p of (this.root ? Array.from(this.root.querySelectorAll('svg[data-id="ul"] path')) : [])) {
+      const L = parseFloat(p.getAttribute('data-len') || '0');
+      p.style.transition = 'stroke-dashoffset ' + Math.round(Math.max(160, L * 6)) + 'ms ease'; p.getBoundingClientRect(); p.style.strokeDashoffset = '0';
+      await wait(Math.round(Math.max(160, L * 6)));
+    }
+    for (const id of ['m0', 'm2']) {
+      const ws = this.root ? Array.from(this.root.querySelectorAll('.wd[data-n="' + id + '"]')) : [];
+      if (!ws.length) continue;
+      await wait(250);
+      for (const w of ws) {
+        for (const l of Array.from(w.querySelectorAll('.lt'))) { if (!this.alive) return; l.style.visibility = 'visible'; await wait(34 + Math.random() * 26); }
+        await wait(50 + Math.random() * 40);
+      }
+    }
+  }
+  spy() {
+    if (!this.root) return;
+    const lim = (this.root.getBoundingClientRect().width / 390) * 140;
+    let a = 0;
+    this.ids.forEach((id, k) => { const el = this.root.querySelector('#' + id); if (el && el.getBoundingClientRect().top <= lim) a = k; });
+    if (a !== this.state.active) {
+      this.setState({ active: a });
+      const tb = this.root.querySelectorAll('.tb')[a];
+      const bar = this.root.querySelector('.tabs');
+      if (tb && bar) bar.scrollTo({ left: tb.offsetLeft - 20, behavior: this.reduced ? 'auto' : 'smooth' });
+    }
+  }
+  jump(id) {
+    const el = this.root && this.root.querySelector('#' + id);
+    if (!el) return;
+    const off = (this.root.getBoundingClientRect().width / 390) * 120;
+    window.scrollTo(0, el.getBoundingClientRect().top + (window.scrollY || 0) - (id === 'iletisim' ? 0 : off));
+  }
+  back(id) { return () => { try { sessionStorage.setItem('uk-return', id); } catch (e) {} }; }
+  renderVals() {
+    const open = this.state.open, menu = this.state.menu, v = {
+      setRoot: (el) => { this.root = el; },
+      menuOpen: menu ? 'true' : 'false', ovCls: menu ? 'ov open' : 'ov',
+      openMenu: () => this.setState({ menu: true }), closeMenu: () => this.setState({ menu: false }),
+      goContact: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ menu: false }); setTimeout(() => this.jump('iletisim'), 60); },
+      backAbout: this.back('hikaye'), backClients: this.back('musteriler'), backWorks: this.back('isler'),
+      sumOpen: open ? 'true' : 'false', sumLabel: open ? 'close summary' : 'summarize',
+      sumBtnCls: open ? 'btn on' : 'btn', sumWrapCls: open ? 'sumwrap open' : 'sumwrap', setSumWrap: () => {},
+      toggleSum: () => this.setState({ open: !open })
+    };
+    this.ids.forEach((id, k) => {
+      v['go' + k] = (e) => { if (e && e.preventDefault) e.preventDefault(); this.jump(id); };
+      v['tc' + k] = k === this.state.active ? 'tb on' : 'tb';
+    });
+    return v;
+  }
+}
+</script>
+</body>
+</html>
